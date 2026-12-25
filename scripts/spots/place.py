@@ -70,6 +70,12 @@ def main():
             if not s.get('drawn'):
                 for m in (s['map'], s['map'] + '_snow'):
                     points.setdefault(m, set()).add(tuple(s['at']))
+    review = folder / 'review.json'
+    for key, r in (json.loads(review.read_text('utf8')) if review.exists() else {}).items():
+        if r.get('at'):  # a place the review moved
+            m = key.split(':')[0].split('~')[0]
+            for name in (m, m + '_snow'):
+                points.setdefault(name, set()).add(tuple(r['at']))
     missions = Missions(args.datamine)
     zones = json.loads((args.public / 'data' / 'zones.json').read_text('utf8'))
     jobs = [(m, layouts(missions, m) or saved(m, zones[m['id']]), args, water_level(args.datamine, m['id']), sorted(points[m['id']]))

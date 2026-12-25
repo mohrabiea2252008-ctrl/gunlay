@@ -149,6 +149,21 @@ for (const list of groups.values()) {
     mine.push(s); kept.push(s)
   }
 }
+// review.json: someone looked at the source of every position again. Only what held up stays, with the corrections.
+if (existsSync(`${dir}/review.json`)) {
+  const review = read(`${dir}/review.json`), spot = (s, map) => `${map}${s.layout ? `~${s.layout}` : ''}:${s.at.map((v) => Math.floor(v + 0.5)).join()}:${s.kind}`
+  const checked = kept.splice(0).sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn))
+  for (const s of checked) {
+    if (s.drawn) { kept.push(s); continue }
+    const r = review[spot(s, s.map)] ?? review[spot(s, s.map.replace(/_snow$/, ''))]
+    if (r?.verdict !== 'real' && r?.verdict !== 'fix') { drop(r ? `review: ${r.verdict}` : 'not reviewed'); continue }
+    const { verdict: _, why: __, ...change } = r, o = { ...s, ...change }
+    if (change.at) { const to = ground[`${s.map}:${change.at.map((v) => Math.round(v)).join()}`]; if (to === null) { drop('no way there'); continue } if (to) o.at = to; o.precision = Math.min(o.precision, 25) }
+    if (o.side === null) delete o.side
+    if (kept.some((k) => k.map === o.map && k.layout === o.layout && gap(k.at, o.at) < (!k.side || !o.side || k.side === o.side ? 60 : 40))) { drop('said twice'); continue }
+    kept.push(o)
+  }
+}
 kept.sort((a, b) => a.map.localeCompare(b.map) || (a.layout ?? '').localeCompare(b.layout ?? '') || Number(!!b.drawn) - Number(!!a.drawn) || Number(!!b.seen) - Number(!!a.seen) || Number(b.origin === 'player') - Number(a.origin === 'player'))
 writeFileSync('public/data/spots.json.tmp', JSON.stringify(kept.map((s) => ({ ...s, title: heading(s.title), note: plain(s.note), ...(s.flank ? { flank: plain(s.flank) } : {}), ...(s.beat ? { beat: plain(s.beat) } : {}) })))); renameSync('public/data/spots.json.tmp', 'public/data/spots.json')
 const count = {}

@@ -1,0 +1,4 @@
+[
+{"map":"avg_ardennes","at":[1113,2905],"precision":15,"kind":"flank","title":"Field north of C, behind the town","note":"Go round the west side of the town and stop at the edge of the field. You look along the houses at tanks near C, from the side they don’t expect. Back up a few metres and the ground hides you.","layout":"small","side":1,"origin":"player","marked":true},
+{"map":"avg_mozdok","at":[1808,3582],"precision":15,"kind":"flank","title":"North edge of the map","note":"Follow the road along the north edge, then turn south. You hit tanks from the side when they drive between B and C. The nearest cover is about 60 m behind you, to the east, so shoot and leave.","layout":"small","side":2,"origin":"player","marked":true}
+]
