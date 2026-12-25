@@ -1,0 +1,88 @@
+f-15c | File:144th FW F-15 Eagle.JPG | F-15C Eagle, California Air National Guard | .5,.42 | top | 1 | ^f_15c_(golden_eagle|msip2)$
+f-15ex | File:Kadena welcomes first permanently assigned F-15EX Eagle II aircraft (10095268).jpg | F-15EX Eagle II landing at Kadena | .52,.52 | bottom | 1 | ^f_15(ex|ia)$
+f-35a-italy | File:AIr Policing Iceland 2019 191010-FRAF-8646EB-150 (50393187683).jpg | F-35A Lightning II, Italian Air Force | .5,.5 | bottom | 1.2 | ^f_35a_italy$
+f-35a-japan | File:AX-1 First Flight, CO-1 Flight Aerials.jpg | F-35A Lightning II, the first for Japan | .5,.45 | left | 1 | ^f_35a_japan$
+gripen-c | File:Exercise Ramstein Flag 2026 (9762015).jpg | JAS 39C Gripen, Swedish and Czech Air Force | .5,.5 | top | 1 | ^saab_jas39(c|d|a)$
+gripen-e | File:49th Wing F-16s integrate with partner nations during Exercise Salitre 2026 (9803912).jpg | Gripen E, Brazilian Air Force | .5,.53 | top | 1.5 | ^saab_jas39e$
+gripen-hungary | File:Gripen - RIAT 2009 (3793317200).jpg | JAS 39C Gripen, Hungarian Air Force | .5,.5 | bottom | 1 | ^saab_jas39c_hungary$
+gripen-south-africa | File:SAAF-Gripen-001.jpg | JAS 39C Gripen, South African Air Force | .42,.5 | right | 1.2 | ^saab_jas39c_south_africa.*
+typhoon-raf | File:1st Fighter Wing hosts coalition aerial exercise (4).jpg | Typhoon FGR4, Royal Air Force | .45,.47 | bottom | 1 | ^ef_2000_(typhoon_aesa|fgr4)$
+typhoon-germany | File:Three German Luftwaffe Eurofighter Typhoon of TaktLwG 71 in flight over Germany on 18 March 2021 (210318-F-TF218-1018).JPG | Eurofighter, German Air Force | .52,.35 | top | 1.3 | ^ef_2000_(aesa|block_10)$
+typhoon-italy | File:Royal International Air Tattoo day 2 and 3 photos (9238780).jpg | F-2000A Typhoon, Italian Air Force | .5,.5 | top | 1 | ^ef_2000a(_aesa)?$
+su-30sm | File:SU-30SM (25174333305).jpg | Su-30SM, Russian Navy | .48,.5 | left | 1 | ^su_30sm2?$
+su-30mkm | File:141st Air Refueling Wing Makes Military History by Refueling Russian Made SU-30MKM (8809655).jpg | Su-30MKM, Royal Malaysian Air Force | .5,.45 | bottom | 1 | ^su_30mkm$
+su-35s | File:Su-35S - MAKS-2013Firstpixflights08.jpg | Su-35S | .5,.5 | bottom | 1 | ^su_35s$
+su-34 | File:VVS 100th IMG 0729 (7727465190).jpg | Su-34 | .5,.5 | left | 1 | ^su_34$
+su-27 | File:SU27 Flanker - RIAT 2018 (42642464470).jpg | Su-27P, Ukrainian Air Force | .52,.5 | bottom | 1 | ^su_27$
+su-27sm | File:VVO 0403 (8585531814).jpg | Su-27SM | .5,.5 | bottom | 1 | ^su_27sm$
+su-33 | File:Sukhoi Su-33 launching from the Admiral Kuznetsov.jpg | Su-33 leaving the carrier Admiral Kuznetsov | .48,.5 | top | 1 | ^su_33$
+j-11 | File:J-11B at China's Air Force Aviation Open Day 20250921.jpg | J-11B | .5,.45 | top | 1 | ^j_11.*
+j-15 | File:J-15.jpg | J-15T Flying Shark, two J-15T and a J-15D | .62,.45 | left | 1 | ^j_15t?$
+j-16 | File:J-16 at CCAS2023 (20230724102737).jpg | J-16 | .5,.5 | bottom | 1 | ^j_16$
+j-10 | File:August 1st Chengdu J-10 at Zhuhai Airshow 20181107.jpg | J-10A of the August 1st display team | .55,.45 | left | 1 | ^j_10a.*
+j-10c | File:J-10C at Changchun Air Show 20250921.jpg | J-10C | .45,.4 | top | 1 | ^j_10c$
+rafale-c | File:Rafale C 113 5D4 0596 (53075664521).jpg | Rafale C, French Air and Space Force | .45,.5 | right | 1 | ^rafale_c_f3$
+rafale-m | File:RAFALES MARINE 14 JUILLET 2018 (42589501335).jpg | Rafale M, French Navy | .5,.5 | top | 1.2 | ^rafale_m_f3r$
+rafale-greece | File:HAF 453 (53699673547).jpg | Rafale EG, Hellenic Air Force | .5,.55 | top | 1 | ^rafale_eg_greece$
+fa-18e | File:‘Golden Warriors’ Super Hornet pair, Oceana NAS. 14-5-2015 (23744467909).jpg | F/A-18E Super Hornet, US Navy | .5,.5 | bottom | 1 | ^fa_18e_block_2$
+fa-18f-raaf | File:RAAF F-18F Super Hornet (IMG7072).jpg | F/A-18F Super Hornet, Royal Australian Air Force | .5,.5 | right | 1 | ^fa_18f_block_2_raaf$
+fa-18c | File:VFA-147 FA-18.jpg | F/A-18C Hornet leaving USS John C. Stennis | .5,.45 | top | 1 | ^fa_18c_(late|early)$
+fa-18d | File:F-18D launching AGM-65E at China Lake.jpg | F/A-18D Hornet firing an AGM-65 Maverick | .5,.4 | bottom | 1 | ^fa_18d_late$
+fa-18-finland | File:F-18 Hornet (Finnish Air Force) (8854989717).jpg | F-18D Hornet, Finnish Air Force | .5,.5 | top | 1 | ^fa_18c(_mlu_2)?_finland$
+fa-18a | File:US Navy 080921-N-6274M-001 An F-A-18A Hornet approaches the Nimitz-class aircraft carrier USS Theodore Roosevelt (CVN 71).jpg | F/A-18A Hornet, US Navy | .3,.38 | right | 1 | ^fa_18a$
+fa-18-raaf | File:F-18A Hornet (RAAF) banking.jpg | F/A-18A Hornet, Royal Australian Air Force | .55,.5 | left | 1 | ^fa_18a_(hug_2_)?raaf$
+fa-18-swiss | File:Swiss Air Force Jet Accompanies Secretary Kerry's Plane (27900666646).jpg | F/A-18C Hornet, Swiss Air Force | .52,.55 | top | 1 | ^fa_18c(_late)?_switzerland$
+fa-18-malaysia | File:FA-18 LIMA 2023.jpg | F/A-18D Hornet, Royal Malaysian Air Force | .5,.5 | top | 1 | ^fa_18d_late_malaysia$
+f-15e | File:150817-F-ER377-273 (20136502814).jpg | F-15E Strike Eagle | .5,.45 | left | 1 | ^f_15e$
+f-15i | File:F15I.jpg | F-15I Ra'am, Israeli Air Force | .5,.5 | bottom | 1 | ^f_15i_raam$
+f-15-baz | File:Blue Flag November 2019 (191105-F-YU906-0398).jpg | F-15 Baz, Israeli Air Force | .5,.5 | left | 1 | ^(f_15c_baz_msip|f_15a_iaf)$
+f-16a-block-5 | File:F-16A 4th TFS near Nellis AFB 1980.JPEG | F-16A Fighting Falcon, 4th Tactical Fighter Squadron, 1980 | .5,.5 | top | 1 | ^f_16a_block_10$
+f-16a-adf | File:F-16A North Dakota ANG launches AIM-7 2003.JPEG | F-16A, North Dakota Air National Guard, firing a Sparrow | .5,.5 | top | 1 | ^f_16a_block_15_adf$
+f-16c-usaf | File:USAF F-16CJ.jpg | F-16CJ, US Air Force | .5,.5 | top | 1 | ^f_16c_block_50$
+f-14a | File:F-14 Tomcat VF-2.jpg | F-14 Tomcat, squadron VF-2 | .5,.5 | top | 1 | ^f_14a_early$
+f-14b | File:F-14B VF-103 OIF 2004 -DF-SD-07-05564.jpg | F-14B Tomcat, squadron VF-103, 2004 | .5,.5 | top | 1 | ^f_14b$
+f-14d | File:F-14D Tomcat VF-213 with LANTIRN.jpg | F-14D Tomcat, squadron VF-213 | .5,.5 | top | 1 | ^f_14d(_vf_11)?$
+a-10a | File:107th Fighter Squadron - A-10 80-255 Selfridge ANGB.jpg | A-10 Thunderbolt II, Michigan Air National Guard | .5,.5 | top | 1 | ^a_10a_late$
+a-10-normandy | File:107th Fighter Squadron Returns to Normandy (4444021).jpg | A-10 Thunderbolt II, 107th Fighter Squadron, in invasion stripes | .5,.5 | top | 2.2 | ^a_10c$
+f-2a | File:A Japan Air Self-Defense Force F-2 aircraft flies in formation with a U.S. Air Force B-52H Stratofortress.jpg | F-2, Japan Air Self-Defense Force | .5,.5 | top | 1 | ^f_2a(_adtw)?$
+mig-29k | File:An Indian Navy MIG-29K Fulcrum flies over the aircraft carrier USS Nimitz (CVN 68) during Exercise Malabar 2017.jpg | MiG-29K, Indian Navy, over USS Nimitz | .5,.5 | top | 1 | ^mig_29k_india$
+mirage-2000-5-greece | File:HAF Mirage 2000-5 - Low Pass.jpg | Mirage 2000-5, Hellenic Air Force | .5,.5 | top | 1 | ^mirage_2000_5eg_mk2_greece$
+mirage-2000-5f | File:Mirage 2000-5F (10065929254).jpg | Mirage 2000-5F, French Air Force | .5,.5 | top | 1 | ^mirage_2000_5f$
+mirage-2000d | File:M2000D spa 102.JPG | Mirage 2000D, French Air Force, over the mountains | .52,.4 | top | 1 | ^mirage_2000d_(r1|rmv)$
+mirage-2000c | File:SkyShow 2008 - Cergy Pontoise - Mirage 2000C (17-5-OZ).jpg | Mirage 2000C, French Air Force | .5,.5 | top | 1 | ^mirage_2000c_s[45]$
+mirage-2000-taiwan | File:ROCAF Mirage 2000-5EI 2014 Flight Demonstration in Ching Chuang Kang AFB 20140719a.jpg | Mirage 2000-5EI, Republic of China Air Force | .5,.48 | top | 1.4 | ^mirage_2000_5ei$
+su-25 | File:Lipetsk Air Base (434-15).jpg | Su-25, Russian Air Force | .5,.5 | top | 1 | ^su_25$
+f-16c-barak | File:F16C.jpg | F-16C Barak, Israeli Air Force | .45,.5 | top | 1.3 | ^f_16c_block_40_barak_2$
+f-16i | File:F-16I Soufa 1.jpg | F-16I Sufa, Israeli Air Force | .5,.5 | top | 1 | ^f_16i_sufa$
+f-35i | File:IAF-F-35I-and-F-16I.jpg | F-35I Adir, Israeli Air Force, with an F-16I behind | .24,.55 | top | 1.9 | ^f_35i_adir$
+f-16am-norway | File:291 F-16AM Royal Norwegian AF (4543623546).jpg | F-16AM, Royal Norwegian Air Force | .5,.52 | top | 1 | ^f_16am_block_20_mlu_norway$
+f-16am-netherlands | File:EGVA - General Dynamics F-16AM Fighting Falcon - Royal Netherlands Air Force - J-646 (48381161836).jpg | F-16AM, Royal Netherlands Air Force | .5,.5 | top | 1 | ^f_16am_block_20_mlu_netherlands$
+f-16am-belgium | File:10 Wing F-16AM FA-134 of the Belgian Air Force (3935316822).jpg | F-16AM, Belgian Air Force | .45,.55 | right | 1.4 | ^f_16am_block_15_mlu_belgium$
+f-16a-taiwan | File:Taiwan F-16 Debate - Flickr - Al Jazeera English (3).jpg | F-16A, Republic of China Air Force, taking off from Chiayi | .52,.45 | top | 1 | ^f_16a_block_20_mlu$
+f-15j | File:52-8850 a Japanese built F-15J of 304 Hikotai (5228845421).jpg | F-15J, 304th Squadron, Japan Air Self-Defense Force | .45,.5 | top | 1 | ^f_15j(_kai)?$
+f-35a-usaf | File:130516-F-BU402-566 (8793397581).jpg | F-35A Lightning II, US Air Force, off the coast of Florida | .53,.4 | right | 1.4 | ^f_35a$
+f-35a-australia | File:Australian F-35As before taking off during Cope North 2025.jpg | F-35A Lightning II, Royal Australian Air Force | .6,.55 | top | 1 | ^f_35a_raaf$
+av-8b-usmc | File:AFSOC joint air refueling during Emerald Warrior 25.1 (8870142).jpg | AV-8B Harrier II, US Marine Corps | .48,.5 | top | 1 | ^av_8b_plus$
+av-8b-italy | File:AV-8B (53338986907).jpg | AV-8B Harrier II, Italian Navy | .5,.5 | top | 1 | ^av_8b_plus_italy$
+tornado-gr4 | File:Panavia Tornado GR4 01 (4828625350).jpg | Tornado GR4, 15 Squadron, Royal Air Force | .5,.5 | top | 1 | ^tornado_gr4$
+tornado-f3 | File:Panavia Tornado F3 (28758915977).jpg | Tornado F3, Royal Air Force | .5,.5 | top | 1 | ^tornado_f3(_late)?$
+tornado-germany | File:German Luftwaffe Panavia Tornado in flight over Holloman Air Force Base, New Mexico (USA), 24 October 2009 (091024-F-0000F-006).JPG | Tornado, German Air Force, over Holloman | .52,.5 | left | 1 | ^tornado_ids_de_assta1$
+tornado-germany-51 | File:German Panavia Tornado of TaktLwG 51 at Spangdhalem Air Base, Germany, 22 May 2024 (240522-F-AC305-1205).jpg | Tornado, German Air Force wing 51, 2024 | .5,.5 | top | 1 | ^tornado_ids_de_assta3_sle$
+tornado-italy | File:Italian Panavia Tornado of 6º Stormo in flight over Germany, 23 May 2024 (240523-F-HH678-1084).JPG | Tornado, 6th Wing, Italian Air Force | .5,.45 | top | 1.6 | ^tornado_ids_it(_mod95|_ret8)?$
+mig-21bis-finland | File:Verkkokauppa 3.jpg | MiG-21bis, Finnish Air Force, on display in Helsinki | .5,.5 | top | 1 | ^mig_21_bis_finland$
+mig-23mld | File:MiG-23MLD.jpg | MiG-23MLD, Soviet Air Forces, 1986 | .5,.5 | top | 1 | ^mig_23mld$
+mig-29-poland | File:MiG-29 4103 Krzesiny RB10.jpg | MiG-29 (9-12A), Polish Air Force | .5,.55 | top | 1 | ^mig_29_9_12$
+mig-29s-swifts | File:Mikoyan-Gurevich MiG-29S ‘30 blue’ (37083683470).jpg | MiG-29S, Swifts display team | .5,.5 | top | 1 | ^mig_29_9_13$
+mig-29smt | File:Mikoyan MiG-29SMT Fulcrum RF-92234 01 red (8510608271).jpg | MiG-29SMT, Russian Air Force | .5,.5 | top | 1 | ^mig_29smt_9_19$
+mig-29m2 | File:VVS 100th IMG 0477 (7727456422).jpg | MiG-29M2, near Moscow, 2012 | .5,.5 | top | 1 | ^mig_29m2_egypt$
+ka-52 | File:98 Yellow Kamov Ka-52 Russian Air Force (8131768116).jpg | Ka-52, Russian Air Force | .5,.45 | top | 1.4 | ^ka_52$
+mi-28n | File:Aviamix2015-21.jpg | Mi-28N, Russian Air Force | .55,.5 | top | 1.4 | ^mi_28n$
+mi-24d-hungary | File:Mi-24D HuAF Szolnok 2.jpg | Mi-24D, Hungarian Air Force | .5,.5 | top | 1 | ^mi_24d(_hungary)?$
+mi-24v-soviet | File:Mi-24V Soviet1.jpg | Mi-24V, Soviet Air Forces, 1983 | .5,.45 | top | 1 | ^mi_24v$
+ah-64d-uk | File:AH-64D Apache (19317295054).jpg | AH-64D Apache, British Army Air Corps | .48,.5 | top | 1.3 | ^ah_64d$
+ah-64d-netherlands | File:Apache - RIAT 2010 (5434094799).jpg | AH-64D Apache, Royal Netherlands Air Force | .5,.5 | top | 1 | ^ah_64d_netherlands$
+ah-64e | File:101st CAB conducts port operations 05.jpg | AH-64E Apache, 101st Combat Aviation Brigade | .68,.3 | left | 1.7 | ^ah_64e$
+tiger-france | File:Airbus Helicopter Tiger BJJ at Paris Air Show 2019 (2).jpg | Tiger, French Army Light Aviation | .5,.5 | top | 1 | ^tiger_had_france$
+jf-17 | File:PAC JF-17 (48098292637).jpg | JF-17 Thunder, Pakistan Air Force | .5,.5 | top | 1 | ^jf_17$
+ajs37 | File:Saab AJS37 Viggen 37098 52 (SE-DXN) (8427484239).jpg | AJS37 Viggen, Swedish Air Force Historic Flight | .52,.45 | top | 1.2 | ^saab_ajs?37(_early)?$
+ja37 | File:FVMF.000217.jpg | JA37 Viggen, Swedish Air Force | .5,.55 | top | 1 | ^saab_ja37$

@@ -1,0 +1,19 @@
+/* Structure only. Colours follow the page and can be set per place with the --ascii-* variables. */
+.ascii {
+  --ascii-bg: var(--ink, #161714);
+  --ascii-me: var(--text, #eeece2);
+  --ascii-foe: #9db6b6;
+  --ascii-world: #8b8d80;
+  --ascii-smoke: #c4c3b6;
+  --ascii-accent: var(--accent, #f0874a);
+  display: grid; gap: 8px; margin: 0; min-width: 0; width: 100%;
+}
+.ascii-canvas { display: block; width: 100%; aspect-ratio: 100 / 42; background: var(--ascii-bg); }
+/* All lines share one cell, so the height never changes and a screen reader can read them all. */
+.ascii-captions { display: grid; }
+.ascii-caption { grid-area: 1 / 1; margin: 0; opacity: 0; transition: opacity 160ms; pointer-events: none; }
+.ascii-caption[data-on] { opacity: 1; }
+.ascii-controls { display: flex; align-items: center; gap: 8px; }
+.ascii-play { flex: none; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; }
+.ascii-scrub { flex: 1; min-width: 0; height: 40px; margin: 0; padding: 0; accent-color: var(--ascii-me); cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .ascii-caption { transition: none; } }

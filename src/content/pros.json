@@ -1,0 +1,397 @@
+[
+  {
+    "id": "pros-first-two-minutes",
+    "branch": "tanks",
+    "title": "The first two minutes",
+    "summary": "Look at the map, then get into cover for the first shot.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Look before you drive",
+        "body": [
+          "Work out where the enemy will drive before you choose a tank and a lane."
+        ],
+        "steps": [
+          "Open the map and find the points that are active.",
+          "Name the two roads the enemy will use to reach them.",
+          "See where your team is going, then take the lane that’s short of guns."
+        ]
+      },
+      {
+        "title": "Take the first shot",
+        "body": [
+          "Drive to a place that looks across a road the enemy must use, stop behind cover and shoot tanks from the side as they pass. Watch one road only."
+        ],
+        "avoid": "Don’t stay on the first spot out of habit. If nobody appears, move on.",
+        "scene": "ambush"
+      },
+      {
+        "title": "Leave the point alone for a moment",
+        "body": [
+          "A capture point draws every gun that can see it. Wait for team-mates before you go in."
+        ],
+        "scene": "wait-listen"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "pros-positions",
+    "branch": "tanks",
+    "title": "Choosing a position",
+    "summary": "What a good firing position gives you.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Match the place to the tank",
+        "body": [
+          "Stand where your strong points count. A missile carrier belongs on a hill or behind rubble. A fast, thin vehicle sets ambushes. A slow, armoured one fights close in."
+        ]
+      },
+      {
+        "title": "Five questions for any position",
+        "body": [
+          "If most answers are no, keep driving."
+        ],
+        "steps": [
+          "Does it protect you?",
+          "Does it suit your vehicle?",
+          "Can you see something that matters from it?",
+          "Can you leave without crossing open ground?",
+          "Can you be attacked from only a few directions?"
+        ]
+      },
+      {
+        "title": "Watch the enemy’s road from the side",
+        "body": [
+          "Pick a place hidden from the enemy spawn that looks at the road from the side. Side armour is thin, and a tank driving to a point looks ahead, away from you."
+        ],
+        "scene": "flank"
+      },
+      {
+        "title": "Use the low ground",
+        "body": [
+          "Drive below the crest of a hill, never along it, and use dead ground. Dead ground is a dip or valley the enemy can’t see into from where they are. Every few hundred metres, stop, look and listen before you go on."
+        ],
+        "avoid": "Don’t cross a skyline to save ten seconds. Your outline against the sky is the easiest target on the map.",
+        "scene": "hull-down"
+      },
+      {
+        "title": "Have a second place ready",
+        "body": [
+          "Prepare two or three positions. Each should cover a different angle and have a way back."
+        ],
+        "scene": "move-after-shots"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "pros-push-or-leave",
+    "branch": "tanks",
+    "title": "Push, hold or leave",
+    "summary": "When a position stops being good.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Hold when even, push when winning",
+        "body": [
+          "If the match is even or going badly, stay put and be the gun the enemy has to get past."
+        ],
+        "steps": [
+          "Count team-mates on the minimap.",
+          "Check that the side you’re leaving is still held.",
+          "Pick the next piece of cover before you start the engine."
+        ],
+        "scene": "stay-with-team"
+      },
+      {
+        "title": "Leave after a few kills",
+        "body": [
+          "Each kill tells the enemy where you are. Move up after a kill, then pull back after a couple more, before revenge arrives."
+        ],
+        "scene": "peek-reverse"
+      },
+      {
+        "title": "Know the signs that it’s over",
+        "body": [
+          "Leave when one of these happens."
+        ],
+        "steps": [
+          "You hear engines on a side you can’t see.",
+          "The team-mate covering your flank has just died.",
+          "A shell came from a new direction.",
+          "An enemy aircraft has seen you."
+        ],
+        "avoid": "Don’t stay for one more kill with your way back closed. The next tank comes from the side you stopped watching.",
+        "scene": "leave-two"
+      },
+      {
+        "title": "Push a worn-down side",
+        "body": [
+          "Use the low ground and keep cover between you and the enemy spawn. Stop short of the spawn itself. Tanks there are protected for a short time and there are many of them."
+        ],
+        "scene": "side-only"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "pros-staying-alive",
+    "branch": "tanks",
+    "title": "Staying alive",
+    "summary": "Corners, peeking and the first hit.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Be hard to find first",
+        "body": [
+          "Stay off the skyline and sit still when you’re hidden, because movement catches the eye. A bush hides you. A wall stops a shell."
+        ],
+        "scene": "near-cover"
+      },
+      {
+        "title": "Control the corner",
+        "body": [
+          "A barrel past the corner gives you away before you see anyone. Keep it moving while you reload, so it’s harder to shoot."
+        ],
+        "steps": [
+          "Stop with the barrel behind the corner.",
+          "Look at the worst angle first.",
+          "Come out, fire, and reverse at once.",
+          "Reload in cover and check the map."
+        ],
+        "scene": "peek-reverse"
+      },
+      {
+        "title": "Peek when they can’t shoot back",
+        "body": [
+          "If you know the reload time of the tank in front of you, wait for its shot, then move."
+        ],
+        "scene": "wait-their-shot"
+      },
+      {
+        "title": "Make the first hit count",
+        "body": [
+          "If you have a sure kill, aim for the crew or the ammunition. Against a vehicle with no turret, stop the engine first, because it has to turn its whole hull to aim."
+        ],
+        "avoid": "Don’t fire a hopeful shot at the front of a tank that hasn’t seen you. Wait for the side.",
+        "scene": "shoot-breech"
+      },
+      {
+        "title": "Expect aircraft",
+        "body": [
+          "Move after each kill, since that’s where the pilot will look. Keep machine-gun fire to short bursts. Carry less ammunition."
+        ],
+        "scene": "anti-air"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "pros-awareness",
+    "branch": "tanks",
+    "title": "Minimap and sound",
+    "summary": "Find enemies before they find you.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What the minimap tells you",
+        "body": [
+          "The minimap shows team-mates all the time and enemies for a short while after someone scouts or hits them. The empty parts tell you as much as the marks do."
+        ],
+        "steps": [
+          "Glance at the map during every reload.",
+          "Look for the side with no friendly marks.",
+          "Note which point has just changed hands.",
+          "Turn the gun that way before you need it."
+        ],
+        "scene": "stay-with-team"
+      },
+      {
+        "title": "Other free information",
+        "body": [
+          "The kill feed, engine noise and lost team-mates each give half an answer. Put two together and you often have a position."
+        ]
+      },
+      {
+        "title": "Use your ears",
+        "body": [
+          "Stop the engine and listen. You hear more and they hear less."
+        ],
+        "scene": "wait-listen"
+      },
+      {
+        "title": "Get the range without a rangefinder",
+        "body": [
+          "The minimap prints the size of one grid square in a corner. Count squares to the target."
+        ],
+        "avoid": "Don’t learn one map's grid size by heart and use it everywhere. Read the number each match.",
+        "scene": "range-first"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "pros-light-vehicles",
+    "branch": "tanks",
+    "title": "Light vehicles",
+    "summary": "Scouting, flanks and ambushes.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What they’re for",
+        "body": [
+          "Scouting marks an enemy for the whole team and pays you spawn points."
+        ],
+        "scene": "side-only"
+      },
+      {
+        "title": "Keep something between you and their spawn",
+        "body": [
+          "Without cover on that side, every tank that respawns gets a free shot at you."
+        ],
+        "steps": [
+          "Take the outside road and stay below the crests.",
+          "Stop short of the place you want and listen.",
+          "Scout first. Shoot only if you have the side.",
+          "Move after the shot, even if nobody answered."
+        ],
+        "scene": "flank"
+      },
+      {
+        "title": "Hold a flank",
+        "body": [
+          "Watching a quiet flank often saves the point. A light vehicle does it well."
+        ],
+        "avoid": "Don’t drive a light tank on to a point first and sit there. You’ll meet every gun that covers it.",
+        "scene": "ambush"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "pros-line-up",
+    "branch": "tanks",
+    "title": "Line-up and spawn points",
+    "summary": "What to bring and when to spawn it.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "How the cost works",
+        "body": [
+          "Every spawn in a realistic ground battle costs spawn points. The price depends on the type of vehicle and on its rating compared with the top of the match."
+        ]
+      },
+      {
+        "title": "Build around one rating",
+        "body": [
+          "One vehicle above the rest drags every other vehicle into harder matches."
+        ],
+        "steps": [
+          "First spawn: the vehicle you know best.",
+          "Second spawn: something mobile that can reach the fight quickly.",
+          "Third spawn: an anti-air vehicle.",
+          "One light tank for up-tiers.",
+          "One fighter to answer enemy aircraft."
+        ]
+      },
+      {
+        "title": "Bring an answer to each problem",
+        "body": [
+          "Bring something for heavy tanks, something for aircraft and something fast. A fighter with many heavy machine guns also deals with light vehicles."
+        ],
+        "scene": "anti-air"
+      },
+      {
+        "title": "Don’t leave after one death",
+        "body": [
+          "A cheap second vehicle on a flank still changes the match. Ask what killed you, and take the route that would have avoided it."
+        ],
+        "avoid": "Don’t spawn in the same tank on the same road to get even. The player who killed you is expecting it."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "pros-nuclear-strike",
+    "branch": "tanks",
+    "title": "Nuclear strike",
+    "summary": "How to earn one, drop it, or stop the enemy’s.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "The rule in 2.63",
+        "body": [
+          "You need 2,500 spawn points in a realistic ground battle rated 6.7 or higher. The option appears at 2,000 points and opens at 2,500."
+        ]
+      },
+      {
+        "title": "What you’ll fly",
+        "body": [
+          "The aircraft depends on the rating of the match and on your nation. It doesn’t have to be in your line-up."
+        ]
+      },
+      {
+        "title": "How the points build up",
+        "body": [
+          "Kills are the largest part. Captures, assists, scouting and damage all pay too."
+        ],
+        "avoid": "Don’t count kills. Watch your spawn point total, because that’s the number that opens the strike."
+      },
+      {
+        "title": "Plan for one long life",
+        "body": [
+          "Every respawn costs points, so the quickest way there’s to stay alive in your first tank. Choose a tank that doesn’t draw aircraft."
+        ],
+        "steps": [
+          "Start in the vehicle you die in least.",
+          "Clear a point first, then capture it.",
+          "Hunt single tanks that haven’t seen you.",
+          "Watch your ammunition and restock at a point if you hold one.",
+          "For the last 500 points, play safe. Fire, mark and leave."
+        ],
+        "scene": "peek-reverse"
+      },
+      {
+        "title": "Decide when to go",
+        "body": [
+          "Look at the tickets first. If either side is almost out, go at once or don’t go at all. If there’s time, check whether enemy aircraft are up."
+        ],
+        "avoid": "Don’t hold back a capture that would win the match just to buy time for the bomb. Your team pays for that choice."
+      },
+      {
+        "title": "Fly it to the target",
+        "body": [
+          "The blast is large, so you don’t need to aim at one tank."
+        ],
+        "steps": [
+          "Tell the team the bomb is coming.",
+          "Keep a hill between you and the enemy side.",
+          "Pass over friendly anti-air on the way."
+        ],
+        "scene": "cas-dive"
+      },
+      {
+        "title": "Two carriers at once",
+        "body": [
+          "Attackers go for the leader and the other gets through. Only the first bomb counts, so the second is there as cover."
+        ]
+      },
+      {
+        "title": "Stop an enemy one",
+        "body": [
+          "A carrier in the air is the most important target in the match."
+        ],
+        "steps": [
+          "Watch for a large lone aircraft flying straight at the map.",
+          "Spawn a fighter or an anti-air vehicle at once.",
+          "Mark it and tell your team.",
+          "Attack the leader and the follower if there are two."
+        ],
+        "scene": "anti-air"
+      }
+    ],
+    "sources": []
+  }
+]

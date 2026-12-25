@@ -1,0 +1,657 @@
+[
+  {
+    "id": "brawling",
+    "branch": "tanks",
+    "title": "How to brawl",
+    "summary": "Whoever is ready first usually wins a close fight. How to set one up, get the first shot and finish it.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Decide whether you should",
+        "body": [
+          "A brawl is a fight at close range, where almost every gun goes through almost every side. You want a quick turret, a quick reload, or a front the enemy can’t get through. Slow turret and thin armour? Stay further back and let them come into your sights."
+        ],
+        "scene": "wait-their-shot"
+      },
+      {
+        "title": "Set up the first shot",
+        "body": [
+          "The tank that’s already stopped and aimed usually wins. A gun without a stabiliser swings about after you brake, and the first half-second is wasted waiting for it."
+        ],
+        "steps": [
+          "Stop one tank length before the corner and switch off the engine with I. Listen.",
+          "Point the gun at the place where the enemy's side will appear, at hull height.",
+          "Have the right shell loaded before you meet anyone. There’s no time to swap in a close fight.",
+          "Let them drive into your sights. Whoever moves round the corner has to find you first."
+        ],
+        "scene": "brawl"
+      },
+      {
+        "title": "Someone is pushing you",
+        "body": [
+          "You have a few seconds to make their shot harder and yours easier."
+        ],
+        "steps": [
+          "Turn the hull to an angle if your armour allows it. Otherwise keep the front square.",
+          "Reverse while you aim, so that they have to chase you into your sights.",
+          "Shoot a track first if you can’t get through the front. A tank that can’t turn can’t angle.",
+          "If they have fired, count their reload. That gap is when you step out and shoot the side."
+        ],
+        "scene": "angle",
+        "avoid": "Don’t turn round and drive off. The rear is your thinnest plate, and the engine and often the ammunition sit behind it."
+      },
+      {
+        "title": "Finish it",
+        "body": [
+          "In realistic a destroyed breech or barrel stops the tank from firing, and a destroyed engine or transmission stops it from moving."
+        ],
+        "steps": [
+          "Hit the gun first if it’s still pointing at you, then the ammunition or the crew.",
+          "Keep shooting until the game confirms the kill. A quiet tank may be repairing.",
+          "Move at least one building away before you repair."
+        ],
+        "scene": "track-then-side"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "angling",
+    "branch": "tanks",
+    "title": "How to angle your armour",
+    "summary": "When turning the hull saves you, how far to turn it, and the tanks that should never do it.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Why it works",
+        "body": [
+          "A shell that meets a plate at a slant has more metal to go through. At 60 degrees from square, a plate is twice as thick along the shell's path: 100 mm becomes 200 mm. A steep hit can also bounce off. Turning the hull does this to the front plate. The price is that you begin to show your side."
+        ]
+      },
+      {
+        "title": "Find your angle",
+        "body": [
+          "The best angle is where front and side become equally hard to get through. Any further and the side becomes the weak plate. The thicker your side, the further you can turn."
+        ],
+        "steps": [
+          "Open protection analysis in the hangar and pick a gun you often meet.",
+          "Turn the tank in small steps and watch the front and the side together.",
+          "Stop where both still hold, and remember how that looks from the driver's view.",
+          "In battle, turn the hull to that angle and keep the turret on the enemy."
+        ],
+        "scene": "angle"
+      },
+      {
+        "title": "When to stay square",
+        "body": [
+          "Keep the front square in most modern main battle tanks. Their front holds the composite armour, their sides are very thin, and modern shells punish the smallest mistake. Do the same in tanks with a pike nose, the pointed front of the later Soviet IS heavies."
+        ],
+        "avoid": "Don’t angle against several enemies who are far apart. An angle that’s right for one of them hands your side to the next.",
+        "scene": "keep-front"
+      },
+      {
+        "title": "Make weak spots harder to hit",
+        "body": [
+          "Machine-gun ports, the driver's hatch and the ring under the turret stay weak at any angle. Move the hull a little left and right between shots at longer range. The enemy has to guess where the weak spot will be when the shell lands."
+        ],
+        "scene": "shoot-breech"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "hull-down-and-side-scraping",
+    "branch": "tanks",
+    "title": "Hull-down and side-scraping",
+    "summary": "Two ways to let the ground or a wall take the hits for you.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Hull-down",
+        "body": [
+          "Hull-down means the ground hides your hull and only the turret shows. The enemy gets a smaller target, and often a better armoured one."
+        ],
+        "steps": [
+          "Stop below the ridge and look over it with the binoculars, B.",
+          "Creep up until the gunner's sight just clears the ground, then stop.",
+          "Shoot, then reverse until the turret is hidden as well.",
+          "Come up again somewhere else along the ridge."
+        ],
+        "scene": "hull-down",
+        "avoid": "Don’t drive over the top to see better. On the crest you show the thin floor of the tank, and your gun points at the sky."
+      },
+      {
+        "title": "Make your own cover",
+        "body": [
+          "Some tanks carry a dozer blade, researched as a modification. On soft ground you can dig a bank with it. The default PC keys are Left Ctrl and T. Lower the blade, drive forward, and repeat two or three times. It doesn’t work on roads or rock. Dig before the enemy arrives. You’re slow while you do it."
+        ],
+        "scene": "near-cover"
+      },
+      {
+        "title": "Side-scraping",
+        "body": [
+          "Side-scraping is for corners. You back out from behind a wall so that the enemy sees only your side, at a very sharp angle."
+        ],
+        "steps": [
+          "Stand close to the wall, hull almost parallel to it, front hidden.",
+          "Reverse a little until your gun clears the corner.",
+          "Shoot, then drive forward into cover to reload."
+        ],
+        "scene": "side-scrape",
+        "avoid": "Don’t swing the hull out while you aim. A few degrees too many and the shell meets a flat, thin side."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "peek-and-reverse",
+    "branch": "tanks",
+    "title": "Peek and reverse",
+    "summary": "Come out for one shot, then get out of sight while you reload.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "The idea",
+        "body": [
+          "Nobody can shoot you while you’re out of sight. So come out when your gun is loaded and hide while it isn’t. Reverse speed matters more here than top speed, so check it on the vehicle card. If your tank backs up at walking pace, show a lot less of it."
+        ],
+        "scene": "near-cover"
+      },
+      {
+        "title": "How to do it",
+        "body": [
+          "Practise this until you do it without thinking."
+        ],
+        "steps": [
+          "Wait in cover until the gun is loaded.",
+          "Aim roughly at the place you expect the enemy before you move.",
+          "Roll out just far enough for the gun to clear, and stop.",
+          "Fire, then reverse at once. Watch the result from behind cover.",
+          "Next time, come out in a different place or wait twice as long."
+        ],
+        "scene": "peek-reverse"
+      },
+      {
+        "title": "Use their reload",
+        "body": [
+          "If you know the enemy has just fired, you have their whole reload to aim. Let a shot hit the wall, then go. Watch your own ready rack too. That’s the ammunition the loader reaches first. When it’s empty, each reload takes longer, and an autoloader stops until it’s refilled."
+        ],
+        "scene": "wait-their-shot"
+      },
+      {
+        "title": "Wait for them instead",
+        "body": [
+          "If the enemy has to come to you, stay hidden and point the gun at the gap they must cross. Engine off, no shots at things you can’t hurt."
+        ],
+        "scene": "ambush",
+        "avoid": "Don’t peek three times from the same corner. By the third time, a loaded gun is already aimed at it."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "sniping-and-ranging",
+    "branch": "tanks",
+    "title": "Sniping and finding the range",
+    "summary": "How to hit at long distance when the sight gives you no help, and how to stay alive while you do it.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Choose the place first",
+        "body": [
+          "A good position has a long view, cover for the hull and a way out behind you. It also looks at a road the enemy needs to use. Cover comes before view. If you can’t reverse out of sight, pick another place."
+        ],
+        "scene": "ambush"
+      },
+      {
+        "title": "Measure the distance",
+        "body": [
+          "Shells drop on the way. At long range you must know the distance and aim above the target by the right amount."
+        ],
+        "steps": [
+          "Measure with the rangefinder, or use the squares on the map if you have none. The map shows how wide a square is.",
+          "Set the sight distance to that value, or place the matching mark on the target.",
+          "Fire one shell and watch where it lands.",
+          "Correct by what you saw. Too short means aim higher."
+        ],
+        "scene": "range-first"
+      },
+      {
+        "title": "Moving targets",
+        "body": [
+          "The shell needs time to arrive, so aim ahead of the target. Faster targets and slower shells need more lead. Wait for a tank to stop or drive straight at you if you can."
+        ],
+        "scene": "lead"
+      },
+      {
+        "title": "Which shell for distance",
+        "body": [
+          "Armour-piercing shells lose penetration on the way, and APCR loses it faster than full-size shells. APDS and APFSDS fly fast and flat, so they forgive a wrong distance. Shaped-charge HEAT keeps the same penetration at any range, but the slower ones drop a lot."
+        ]
+      },
+      {
+        "title": "After the shot",
+        "body": [
+          "The muzzle flash and your tracer show where you are. Fire once or twice and move to a second place you picked beforehand."
+        ],
+        "avoid": "Don’t sit at the back all battle. If your team loses the points, your kills won’t save it. Move up when the front moves.",
+        "scene": "move-after-shots"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "flanking-light-tanks",
+    "branch": "tanks",
+    "title": "Flanking with light tanks",
+    "summary": "Go round the side, look before you move, and mark targets for your team.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What a light tank is for",
+        "body": [
+          "You’re fast and nearly anything can destroy you. So you win by being where nobody looks. The side and rear of a heavy tank are within reach of guns that can’t scratch its front."
+        ],
+        "scene": "side-only"
+      },
+      {
+        "title": "The route",
+        "body": [
+          "Speed gets you there. After that, staying quiet is what keeps you alive."
+        ],
+        "steps": [
+          "Look at the map and choose the outer edge that the fewest team-mates are taking.",
+          "Drive fast while you’re behind cover, and slow down before you leave it.",
+          "Stop, engine off, and look through the binoculars for ten seconds.",
+          "Wait until your target is busy with someone else, then shoot its side.",
+          "Shoot the last tank in a column first. The ones ahead may not notice."
+        ],
+        "scene": "flank"
+      },
+      {
+        "title": "Scouting",
+        "body": [
+          "Light tanks from rank two on can mark enemies for the team. It pays RP and SL, and more if a team-mate destroys the target while it’s marked."
+        ],
+        "steps": [
+          "Look through the binoculars or the gunner's sight.",
+          "Put the crosshair exactly on the vehicle and press V, the default PC key.",
+          "Stay hidden. The mark works without you being seen."
+        ],
+        "avoid": "Don’t press V when the crosshair is beside the target. In realistic a miss puts scouting on a long wait."
+      },
+      {
+        "title": "Getting out",
+        "body": [
+          "After one or two shots someone will turn round. Leave by a different way from the one you came by. A light tank that lives keeps half the enemy team looking over its shoulder."
+        ],
+        "scene": "smoke-and-leave"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "which-shell",
+    "branch": "tanks",
+    "title": "Which shell to load and when",
+    "summary": "Every ammunition type in plain words, what it’s good at, and when to swap.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "The short rule",
+        "body": [
+          "Out of the shells that will go through, load the one that does the most damage."
+        ],
+        "steps": [
+          "If you have APHE and it goes through, use it.",
+          "If it bounces, change to APCR or APDS, or drive to a better angle.",
+          "Against thin or open vehicles, load HE.",
+          "At high rank, load APFSDS for tanks and keep a few HEAT or HE rounds for light vehicles."
+        ]
+      },
+      {
+        "title": "Solid and explosive armour-piercing: AP and APHE",
+        "body": [
+          "AP is a solid steel shot. It sends metal splinters forward, so aim it at the crew or the ammunition. APHE carries a small explosive charge that goes off after the shell is inside. One good hit can take out the whole crew."
+        ]
+      },
+      {
+        "title": "Small hard cores: APCR, APDS and APFSDS",
+        "body": [
+          "APCR has high penetration up close and on flat plates. It bounces easily on slopes, fades with distance and does little damage inside. APDS is faster, handles slopes and distance better, and also does little damage inside. Expect to need two hits."
+        ]
+      },
+      {
+        "title": "Shaped charges: HEAT and missiles",
+        "body": [
+          "HEAT burns a narrow jet through armour. It has the same penetration at every distance. The damage follows a tight line, so aim at something behind the plate. The fuse is sensitive: a bush or a fence sets it off. Composite and reactive armour also take a lot away from it."
+        ],
+        "avoid": "Don’t fire HEAT or missiles through trees. Look along the whole path before you fire."
+      },
+      {
+        "title": "Explosives: HE and HESH",
+        "body": [
+          "HE is for open vehicles, trucks and anything with thin plates. Large calibres can also destroy tanks through the roof. If the blast breaks into the crew compartment, the pressure injures everyone in it. HESH flattens on the plate and breaks splinters off the inside."
+        ]
+      },
+      {
+        "title": "How much to carry",
+        "body": [
+          "Every rack you fill is another thing that can explode. Take little more than the ready rack holds. Hover over the gun breech in X-ray to see that number. Carry about two thirds of your main shell and split the rest."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "where-to-aim",
+    "branch": "tanks",
+    "title": "Where to aim at a tank you don’t know",
+    "summary": "A fixed order of targets that works on almost anything, from the side and from the front.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "From the side",
+        "body": [
+          "The side is thinner than the front on nearly every tank. Most of the crew sits below and just in front of the turret, and ammunition is often stored there too."
+        ],
+        "steps": [
+          "Aim at the hull below the turret, a little above the tracks.",
+          "If that didn’t finish it, shoot the rear third. The engine and transmission are usually there.",
+          "In realistic a tank with a destroyed engine can’t move, so you can take your time with the next shot."
+        ],
+        "scene": "flank"
+      },
+      {
+        "title": "From the front",
+        "body": [
+          "Look for plates that are flat or thin. Steep ones bounce shells."
+        ],
+        "steps": [
+          "Try the lower front plate. It’s often thinner than the upper one.",
+          "Look for a machine-gun port or a driver's hatch in the hull.",
+          "Aim where the turret meets the hull.",
+          "Aim at the base of the gun. A shell there can wreck the breech, and in realistic the tank then can’t fire."
+        ],
+        "scene": "shoot-breech"
+      },
+      {
+        "title": "Nothing goes through",
+        "body": [
+          "You can still break its gun or its tracks."
+        ],
+        "steps": [
+          "Shoot the barrel. A destroyed barrel can’t fire in realistic.",
+          "Shoot the front wheel and track. The tank stops or turns its side to you.",
+          "Mark it for the team, then move to its side while it repairs."
+        ],
+        "avoid": "Don’t fire the same shell at the same plate a third time. If it bounced twice, change the shell, the spot or your position.",
+        "scene": "track-then-side"
+      },
+      {
+        "title": "Learn from each loss",
+        "body": [
+          "After the battle, open protection analysis with the tank that beat you and your own gun. Two minutes there will teach you its weak spot for good."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "stock-grind",
+    "branch": "tanks",
+    "title": "Grinding a stock tank",
+    "summary": "What to research first, and how to earn while your shells are bad and your tank is slow.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What stock means",
+        "body": [
+          "A stock tank has none of its modifications. It turns slowly, aims poorly, can’t repair in the field and often has a weak shell. Each battle in it earns research for its own modifications."
+        ]
+      },
+      {
+        "title": "The order",
+        "body": [
+          "Experienced players mostly agree on the first two and then choose by what the tank lacks. High-rank tanks make the start cheap."
+        ],
+        "steps": [
+          "Parts, so that you can repair anywhere.",
+          "FPE, so that a fire doesn’t end the battle.",
+          "The better shell, if the first one can’t get through what you meet. If it can, leave this for later.",
+          "Whatever hurts most: tracks and engine on a slow tank, turret and gun aiming on one that misses.",
+          "Artillery, smoke and the rest."
+        ]
+      },
+      {
+        "title": "Earn without a good gun",
+        "body": [
+          "Captures, assists, scouting and repairs for others all count. You don’t need to beat a heavy tank from the front."
+        ],
+        "steps": [
+          "Take the stock tank out as a second spawn, when the enemy has already moved and shows its sides.",
+          "Stay near team-mates. Track and damage what they’re shooting at.",
+          "Capture and hold a point. You can also repair there without Parts.",
+          "Shoot sides and light vehicles only, and leave the rest to others."
+        ],
+        "scene": "stock-grind",
+        "avoid": "Don’t put a stock tank at the top of a line-up of lower tanks. It drags all of them into harder battles."
+      },
+      {
+        "title": "Make it shorter",
+        "body": [
+          "Finish a whole tier when you can. It gives extra RP for vehicles equal to 20 percent of that tier's cost. Use an RP booster in a stock tank, and take the daily tasks that fit what you’re driving."
+        ],
+        "scene": "stay-with-team"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "shooting-down-aircraft",
+    "branch": "tanks",
+    "title": "How to shoot down aircraft and helicopters",
+    "summary": "Where to park an anti-air vehicle, when to open fire, and what an ordinary tank can do.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Where to stand",
+        "body": [
+          "Aircraft attack the tanks at the front. Guns with no radar should stay a short way behind that front, because close targets need less lead."
+        ],
+        "steps": [
+          "Leave the spawn. Pilots attack it first.",
+          "Find a dip or a yard with open sky and cover on the sides.",
+          "Face the side where enemy aircraft come in.",
+          "Keep away from other anti-air vehicles, so that one bomb doesn’t take you both."
+        ],
+        "scene": "stay-with-team"
+      },
+      {
+        "title": "Guns against planes",
+        "body": [
+          "Aim ahead of the plane, at the place it will be when the shells arrive. Let it fly into your fire. The best moment is the dive."
+        ],
+        "steps": [
+          "Watch it, but hold your fire while it’s far away. Early tracers tell the pilot where you are.",
+          "Wait until it commits to an attack.",
+          "Fire a short burst ahead of the nose, watch the tracers, and correct.",
+          "Drive to a new spot once it’s down or gone."
+        ],
+        "scene": "anti-air",
+        "avoid": "Don’t empty the belt at a plane that’s flying away. You’ll be reloading when the next one dives."
+      },
+      {
+        "title": "Radar",
+        "body": [
+          "Radar finds targets, and once it’s locked on it shows a lead marker. The default PC keys are Alt and R for search, Alt and T to choose a target, and Alt and F to lock. Many later aircraft have a radar warning receiver, which tells the pilot that a radar is looking at them."
+        ]
+      },
+      {
+        "title": "Helicopters",
+        "body": [
+          "A helicopter rises from behind a hill, fires and sinks again. It often comes back to the same hill."
+        ],
+        "steps": [
+          "Remember where it went down and aim just above that spot.",
+          "Fire when it stops to aim. A hovering helicopter is an easy target.",
+          "With a proximity fuse, a near miss is enough. The shell goes off as it passes.",
+          "If you have been seen, move behind something solid before its missile arrives."
+        ],
+        "scene": "heli-popup"
+      },
+      {
+        "title": "With an ordinary tank",
+        "body": [
+          "You can shoot back. Machine guns hurt light aircraft that dive at you, and Space is the default key for them. The main gun can hit a hovering helicopter. Measure the distance first and use a fast shell. Some Abrams tanks carry HEAT-MP, a round that goes off near an aircraft."
+        ],
+        "scene": "lead",
+        "avoid": "Don’t stop in the open to do this. Shoot from cover, or while you’re already moving to it."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "surviving-air-attack",
+    "branch": "tanks",
+    "title": "Surviving close air support",
+    "summary": "How to stop pilots picking you, and what to do when one does.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Be hard to find",
+        "body": [
+          "Close air support, or CAS, means aircraft that attack ground vehicles. A pilot only has seconds to choose a target, so they go for the tank sitting still, alone and out in the open."
+        ],
+        "steps": [
+          "Stop beside a building or under trees, never in the middle of a field.",
+          "Move after every few shots.",
+          "Keep distance from the next tank, so that one bomb doesn’t take both."
+        ],
+        "scene": "near-cover"
+      },
+      {
+        "title": "A plane is diving at you",
+        "body": [
+          "A dive can’t be changed much in the last seconds. Move late and the pilot has no time to follow."
+        ],
+        "steps": [
+          "Look up and find it. The engine tells you the direction.",
+          "Drive across its path, not towards it and not away from it.",
+          "Turn or brake hard when it’s close.",
+          "Get a solid wall between you and the bomb."
+        ],
+        "scene": "cas-dive",
+        "avoid": "Don’t freeze and repair when you hear a dive. A tank that stands still is the easiest target there is."
+      },
+      {
+        "title": "Helicopters and guided weapons",
+        "body": [
+          "Guided weapons need someone or something to keep seeing you. Break that view. A house or a hill is best. Smoke is the next best. If your tank warns you of a laser, fire smoke and leave at once. The default key for smoke grenades is G."
+        ],
+        "scene": "heli-popup"
+      },
+      {
+        "title": "Do something about it",
+        "body": [
+          "Look at the score table to see what the enemy is flying. If the sky is theirs, your next spawn should be an anti-air vehicle. It’s the cheapest type to spawn, and one good one changes the battle."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "nuclear-strike",
+    "branch": "tanks",
+    "title": "Earning and using a nuclear strike",
+    "summary": "The rules for realistic ground battles, and what to do on either side of one.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "The rules",
+        "body": [
+          "In realistic battles rated 6.7 or higher, 2,500 spawn points buy an aircraft that carries a nuclear bomb. Drop it on the battlefield and your team wins at once. The game picks the aircraft by the rating of the battle."
+        ]
+      },
+      {
+        "title": "Getting there",
+        "body": [
+          "Points come from captures, kills, assists and scouting. Staying alive for a long time gets you to 2,500 more often than rushing for kills."
+        ],
+        "steps": [
+          "Capture early and stay alive.",
+          "Don’t buy aircraft on the way. Every spawn takes points off the total.",
+          "Before you spend the points, look at how much enemy anti-air is still alive."
+        ]
+      },
+      {
+        "title": "Flying it, and stopping one",
+        "body": [
+          "Everyone knows you’re coming. Ask your team to cover you, avoid the known anti-air positions and drop as soon as you can. If the enemy has one, everything else can wait. Spawn a fighter or an anti-air vehicle and bring it down before it drops."
+        ],
+        "avoid": "Don’t spend the points when your team is a few tickets from losing. The battle can end before you arrive."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "top-tier-basics",
+    "branch": "tanks",
+    "title": "Top-tier basics",
+    "summary": "What thermals, laser rangefinders, warning receivers and smoke do, and how they give you away.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What changes",
+        "body": [
+          "Modern tanks fire accurately on the move, see heat and go through each other's sides with ease. Whoever sees first usually shoots first. Keep your front towards the enemy. Angling a modern tank shows a thin side."
+        ]
+      },
+      {
+        "title": "Thermals",
+        "body": [
+          "A thermal sight shows warm things bright or dark against the ground, by day and by night. A tank in a bush stands out."
+        ],
+        "steps": [
+          "Switch it on with Left Alt and C, the default PC keys.",
+          "Try both colour settings and keep the one that stands out more on this map.",
+          "Sweep the far edge first, then closer. Look for engines, which are the hottest part.",
+          "Assume the enemy sees you the same way. Bushes no longer hide you, but hills and walls do."
+        ]
+      },
+      {
+        "title": "Laser rangefinder and warning receiver",
+        "body": [
+          "The laser gives you the exact distance. The default PC keys are Left Alt and X. A laser warning receiver, or LWS, tells a crew that a laser is pointing at them."
+        ],
+        "steps": [
+          "Aim first, measure second, and shoot at once.",
+          "At short range skip the laser. The shell flies flat enough.",
+          "If your own warning sounds, reverse into cover before you look for the source."
+        ],
+        "avoid": "Don’t measure a target you can’t shoot yet. You have told it to hide and gained nothing.",
+        "scene": "range-first"
+      },
+      {
+        "title": "Smoke",
+        "body": [
+          "Modern smoke grenades cover you in about two seconds and last about twenty. The default key is G. The better types also disturb thermal sights and guided missiles."
+        ],
+        "steps": [
+          "Fire smoke when you’re hit or warned, then reverse. Don’t sit in the cloud.",
+          "Leave to one side. The enemy will shoot into the middle.",
+          "Save one salvo for a repair in the open."
+        ],
+        "scene": "smoke-and-leave"
+      },
+      {
+        "title": "A simple plan",
+        "body": [
+          "Take a hull-down position with a way out, search with thermals, shoot once and back off. Peek from a new spot."
+        ],
+        "scene": "peek-reverse"
+      }
+    ],
+    "sources": []
+  }
+]

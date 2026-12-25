@@ -1,0 +1,174 @@
+ship-lorraine | File:80-G-202752 French battleship Lorraine.jpg | Lorraine | .5,.5 | top | 1 | ^(fr_battleship_bretagne_class_lorraine)$
+ship-courbet | File:Courbet Q 22265 (cropped).jpg | Courbet | .5,.5 | top | 1 | ^(fr_battleship_courbet_class_courbet)$
+ship-paris | File:FMIB 37118 Cuirasse Faris.jpeg | Paris | .5,.42 | top | 1.05 | ^(fr_battleship_courbet_class_paris)$
+ship-dunkerque | File:Dunkerque-1.jpg | Dunkerque | .5,.5 | top | 1 | ^(fr_battleship_dunkerque)$
+ship-richelieu | File:French battleship Richelieu underway in the Atlantic Ocean on 26 August 1943 (80-G-78789).jpg | Richelieu | .5,.5 | top | 1 | ^(fr_battleship_richelieu_class_richelieu)$
+ship-algerie | File:Algerie.png | Algérie | .5,.5 | top | 1 | ^(fr_cruiser_algerie_class)$
+ship-emile-bertin | File:NH 80985 EMILE BERTIN (cropped).tif | Émile Bertin | .5,.5 | top | 1 | ^(fr_cruiser_emile_bertin)$
+ship-suffren | File:French heavy cruiser Suffren in Hampton Roads on 15 October 1931.jpg | Suffren | .5,.5 | top | 1 | ^(fr_cruiser_suffren_class_suffren)$
+ship-aigle | File:Dunkerque - lancement du contre-torpilleur Aigle.jpg | Aigle | .5,.5 | top | 1 | ^(fr_destroyer_aigle_class_aigle)$
+ship-bourrasque | File:3Fi079-174 - MARINE DE GUERRE - CONTRE-TORPILLEUR " BOURRASQUE".jpg | Bourrasque | .5,.5 | top | 1.2 | ^(fr_destroyer_bourrasque_class_bourrasque)$
+ship-verdun | File:Le contre-torpilleur Verdun quitte Nantes, 5 avril 1930 (cropped).jpg | Verdun | .5,.5 | top | 1 | ^(fr_destroyer_guepard_class_verdun)$
+ship-chacal | File:Chacal-1.jpg | Chacal | .5,.5 | top | 1 | ^(fr_destroyer_jaguar_class_chacal)$
+ship-leopard | File:Free French destroyer Léopard on 6 June 1942.jpg | Léopard | .5,.5 | top | 1 | ^(fr_destroyer_jaguar_class_leopard)$
+ship-panthere | File:Contre-torpilleur Panthère à Marseille, 25 avril 1927 (cropped).jpg | Panthère | .5,.5 | top | 1 | ^(fr_destroyer_jaguar_class_panthere)$
+ship-mitragliere | File:Mitragliere 1942 USMM.jpg | Mitragliere, later Jurien de la Gravière | .5,.5 | top | 1 | ^(fr_destroyer_jurien_de_la_graviere_class_duchaffault)$
+ship-le-malin | File:French destroyer Le Malin underway c1940.jpg | Le Malin | .5,.5 | top | 1 | ^(fr_destroyer_le_fantasque_class_le_malin)$
+ship-sms-derfflinger | File:SMS Derfflinger.PNG | SMS Derfflinger | .5,.5 | top | 1 | ^(germ_battlecruiser_derfflinger)$
+ship-sms-von-der-tann | File:SMS von der Tann LOC 16927u.jpg | SMS Von der Tann | .5,.5 | top | 1 | ^(germ_battlecruiser_von_der_tann)$
+ship-sms-baden | File:Bundesarchiv Bild 183-R17062, Linienschiff "Baden".jpg | SMS Baden | .5,.5 | top | 1 | ^(germ_battleship_baden)$
+ship-bismarck | File:Bundesarchiv Bild 193-04-1-26, Schlachtschiff Bismarck.jpg | Bismarck | .5,.5 | top | 1 | ^(germ_battleship_bismarck)$
+ship-gneisenau | File:Bundesarchiv DVM 10 Bild-23-63-21, Schlachtschiff "Gneisenau".jpg | Gneisenau | .5,.5 | top | 1 | ^(germ_battleship_gneisenau_380mm)$
+ship-sms-nassau | File:German battleship SMS Nassau NH 46827.jpg | SMS Nassau | .5,.5 | top | 1 | ^(germ_battleship_nassau)$
+ship-sms-ostfriesland | File:Bundesarchiv DVM 10 Bild-23-61-25, Linienschiff "SMS Ostfriesland".jpg | SMS Ostfriesland | .5,.5 | top | 1 | ^(germ_battleship_ostfriesland)$
+ship-scharnhorst | File:Bundesarchiv DVM 10 Bild-23-63-07, Schlachtschiff "Scharnhorst".jpg | Scharnhorst | .5,.5 | top | 1 | ^(germ_battleship_scharnhorst)$
+ship-sms-westfalen | File:SMS Westfalen LOC 25466u.jpg | SMS Westfalen | .5,.5 | top | 1 | ^(germ_battleship_westfalen)$
+ship-admiral-graf-spee | File:Bundesarchiv DVM 10 Bild-23-63-06, Panzerschiff "Admiral Graf Spee".jpg | Admiral Graf Spee | .5,.5 | top | 1 | ^(germ_cruiser_admiral_graf_spee)$
+ship-admiral-hipper | File:Bundesarchiv DVM 10 Bild-23-63-24, Schwerer Kreuzer "Admiral Hipper".jpg | Admiral Hipper | .5,.5 | top | 1 | ^(germ_cruiser_admiral_hipper)$
+ship-admiral-scheer | File:Admiral Scheer in Gibraltar.jpg | Admiral Scheer | .5,.5 | top | 1 | ^(germ_cruiser_admiral_scheer)$
+ship-karlsruhe | File:Bundesarchiv Bild 102-12746, Kaiser-Wilhelm-Kanal, Kreuzer "Karlsruhe".jpg | Karlsruhe | .5,.5 | top | 1 | ^(germ_cruiser_karlsruhe)$
+ship-leipzig | File:Lot-2275-77 (26867167495).jpg | Leipzig | .5,.5 | top | 1 | ^(germ_cruiser_leipzig)$
+ship-nurnberg | File:Bundesarchiv DVM 10 Bild-23-63-69, Leichter Kreuzer "Nürnberg".jpg | Nürnberg | .5,.5 | top | 1 | ^(germ_cruiser_nurnberg)$
+ship-prinz-eugen | File:PE Atomtest 1.jpg | Prinz Eugen | .5,.5 | top | 1 | ^(germ_cruiser_prinz_eugen)$
+ship-lutjens | File:D185 Lütjens.jpg | Lütjens | .5,.5 | top | 1 | ^(germ_destroyer_lutjens_class_lutjens)$
+ship-andrea-doria | File:Italian battleship Andrea Doria.jpg | Andrea Doria | .5,.5 | top | 1 | ^(it_battleship_andrea_doria)$
+ship-duilio | File:Duilio 1948.jpg | Duilio | .5,.5 | top | 1 | ^(it_battleship_caio_duilio)$
+ship-conte-di-cavour | File:RNConte di Cavour-Original.jpg | Conte di Cavour | .5,.5 | top | 1 | ^(it_battleship_conte_di_cavour)$
+ship-dante-alighieri | File:Italian battleship Dante Alighieri.jpg | Dante Alighieri | .5,.5 | top | 1 | ^(it_battleship_dante_alighieri)$
+ship-giulio-cesare | File:Battleship Giulio Cesare.jpg | Giulio Cesare, later Novorossiysk | .5,.5 | top | 1 | ^(it_battleship_giulio_cesare|ussr_battleship_novorossiysk)$
+ship-bolzano | File:Italian cruiser Bolzano NH-85912.jpg | Bolzano | .5,.5 | top | 1 | ^(it_cruiser_bolzano)$
+ship-luigi-cadorna | File:Italian light cruiser Luigi Cadorna surrendering at Malta on 9 September 1943.jpg | Luigi Cadorna | .5,.5 | top | 1 | ^(it_cruiser_cadorna_class_cadorna)$
+ship-armando-diaz | File:Armando Diaz AllenGren3.jpg | Armando Diaz | .5,.5 | top | 1 | ^(it_cruiser_cadorna_class_diaz)$
+ship-chateaurenault | File:Chateaurenault10.jpg | Châteaurenault, the former Attilio Regolo | .5,.5 | top | 1 | ^(it_cruiser_capitani_romani_class_attilio_regolo)$
+ship-luigi-di-savoia-duca-degli-abruzzi | File:Duca-degli-Abruzzi.jpg | Luigi di Savoia Duca degli Abruzzi | .5,.5 | top | 1 | ^(it_cruiser_garibaldi_class_abruzzi)$
+ship-raimondo-montecuccoli | File:Italian cruiser Raimondo Montecuccoli by Allan C. Green.jpg | Raimondo Montecuccoli | .5,.5 | top | 1 | ^(it_cruiser_montecuccoli)$
+ship-trento | File:Italian cruiser Trento NH 86592.jpg | Trento | .5,.5 | top | 1 | ^(it_cruiser_trento)$
+ship-zara | File:Italian cruiser Zara NH 111457.jpg | Zara | .5,.5 | top | 1 | ^(it_cruiser_zara_class)$
+ship-saetta | File:RCT Saetta USMM.jpg | Saetta | .5,.5 | top | 1 | ^(it_destroyer_saetta)$
+ship-ikoma | File:IJN Ikoma.jpg | Ikoma | .5,.5 | top | 1 | ^(jp_armoredcruiser_ikoma)$
+ship-kurama | File:Japanese cruiser Kurama.jpg | Kurama | .5,.5 | top | 1 | ^(jp_armoredcruiser_kurama)$
+ship-haruna | File:Haruna 1934.jpg | Haruna | .5,.5 | top | 1 | ^(jp_battlecruiser_haruna)$
+ship-hiei | File:Hiei Tsukugewan.jpg | Hiei | .5,.5 | top | 1 | ^(jp_battlecruiser_hiei)$
+ship-kirishima | File:Kirishima Tsukumowan 1937.jpg | Kirishima | .5,.5 | top | 1 | ^(jp_battlecruiser_kirishima)$
+ship-kongo | File:The Japanese battleship Kongō on sea trials, off the coast of Tateyama, 14 November 1936 (cropped).jpg | Kongō | .5,.5 | top | 1 | ^(jp_battlecruiser_kongo)$
+ship-fuso | File:Fuso Trial Heading Left.jpg | Fusō | .5,.5 | top | 1 | ^(jp_battleship_fuso)$
+ship-ise | File:Ise03cropped.jpg | Ise | .5,.5 | top | 1 | ^(jp_battleship_ise)$
+ship-musashi | File:Japanese battleship Musashi underway in 1944 (NH 63473) (cropped).jpg | Musashi | .5,.5 | top | 1 | ^(jp_battleship_musashi)$
+ship-mutsu | File:Mutsu20.jpg | Mutsu | .5,.5 | top | 1 | ^(jp_battleship_mutsu)$
+ship-nagato | File:Nagato01cropped.jpg | Nagato | .5,.5 | top | 1 | ^(jp_battleship_nagato)$
+ship-settsu | File:Settsu.jpg | Settsu | .5,.5 | top | 1 | ^(jp_battleship_settsu)$
+ship-yamashiro | File:Yamashiro at Tateyama.jpg | Yamashiro | .5,.5 | top | 1 | ^(jp_battleship_yamashiro)$
+ship-yamato | File:Japanese battleship Yamato running trials off Bungo Strait, 20 October 1941.jpg | Yamato | .5,.5 | top | 1 | ^(jp_battleship_yamato)$
+ship-agano | File:Japanese cruiser Agano.jpg | Agano | .5,.5 | top | 1 | ^(jp_cruiser_agano)$
+ship-aoba | File:AobaTrial.jpg | Aoba | .5,.5 | top | 1 | ^(jp_cruiser_aoba)$
+ship-furutaka | File:NH 75481 Furutaka.jpg | Furutaka | .5,.5 | top | 1 | ^(jp_cruiser_furutaka)$
+ship-haguro | File:Haguro-2.jpg | Haguro | .5,.5 | top | 1 | ^(jp_cruiser_haguro)$
+ship-isuzu | File:Japanese cruiser Isuzu 1944.jpg | Isuzu | .5,.5 | top | 1 | ^(jp_cruiser_isuzu)$
+ship-kako | File:H48204 Kako cropped.jpg | Kako | .5,.5 | top | 1 | ^(jp_cruiser_kako)$
+ship-tama | File:Japanese cruiser Tama in 1942.jpg | Tama | .5,.5 | top | 1 | ^(jp_cruiser_kuma)$
+ship-mikuma | File:Mikuma1939.jpg | Mikuma | .5,.5 | top | 1 | ^(jp_cruiser_mogami_mikuma)$
+ship-myoko | File:Myoko after surrender.jpg | Myōkō | .5,.5 | top | 1 | ^(jp_cruiser_myoko)$
+ship-oyodo | File:OyodoJun43.jpg | Ōyodo | .5,.5 | top | 1 | ^(jp_cruiser_oyodo)$
+ship-yubari | File:Yubari - 19-N-9957.jpg | Yūbari | .5,.5 | top | 1 | ^(jp_cruiser_yubari)$
+ship-jds-akizuki-1960 | File:JS Akiduki(DD-161).jpg | JDS Akizuki | .5,.5 | top | 1 | ^(jp_destroyer_akizuki1959)$
+ship-jds-harukaze | File:JapanesedestroyerHarukaze001.JPG | JDS Harukaze | .55,.55 | top | 1.2 | ^(jp_destroyer_harukaze)$
+ship-hatsuzuki | File:IJN Hatsuzuki 1942.jpg | Hatsuzuki | .5,.5 | top | 1 | ^(jp_destroyer_hatsuzuki)$
+ship-hayanami | File:GfGBZuabcAAmqku.jpg | Hayanami | .5,.5 | top | 1 | ^(jp_destroyer_hayanami)$
+ship-kiyoshimo | File:Japanese destroyer Kiyoshimo 1944.jpg | Kiyoshimo | .5,.5 | top | 1 | ^(jp_destroyer_kiyoshimo)$
+ship-jds-murasame | File:JS Murasame.jpg | JDS Murasame | .5,.5 | top | 1 | ^(jp_destroyer_murasame)$
+ship-mutsuki | File:Mutsuki.jpg | Mutsuki | .5,.5 | top | 1 | ^(jp_destroyer_mutsuki)$
+ship-tade | File:Japanese destroyer Tade.jpg | Tade | .5,.5 | top | 1 | ^(jp_destroyer_tade)$
+ship-uss-richard-p-leary | File:USS Richard P. Leary (DD-664) underway, circa in April 1944 (80-G-222379).jpg | USS Richard P. Leary, later JDS Yūgure | .5,.5 | top | 1 | ^(jp_destroyer_yugure)$
+ship-hms-hood | File:HMS Hood (51) - March 17, 1924.jpg | HMS Hood | .5,.5 | top | 1 | ^(uk_battlecruiser_hood)$
+ship-hms-queen-mary | File:QueenMary.jpg | HMS Queen Mary | .5,.5 | top | 1 | ^(uk_battlecruiser_queen_mary)$
+ship-hms-belfast | File:London November 2013-14a.jpg | HMS Belfast | .5,.5 | top | 1 | ^(uk_cruiser_belfast)$
+ship-hms-fiji | File:HMS FIJI, 28 August 1940 FL13125.jpg | HMS Fiji | .5,.5 | top | 1 | ^(uk_cruiser_fiji_class_fiji)$
+ship-hms-hawkins | File:HMS Hawkins.jpg | HMS Hawkins | .5,.5 | top | 1 | ^(uk_cruiser_hawkins)$
+ship-hms-leander | File:British light cruiser HMS Leander (75) underway at sea in 1945.jpg | HMS Leander, 1945 | .5,.5 | top | 1 | ^(uk_cruiser_leander)$
+ship-uss-wickes | File:Wickes dd75.jpg | USS Wickes, later HMS Montgomery | .5,.5 | top | 1 | ^(uk_destroyer_clemson_montgomery_g95)$
+ship-hms-garland | File:Polish Destroyer ORP Garland (H37) Near Scapa Flow 7th April 1945. (49038777887) (cropped).jpg | HMS Garland | .5,.45 | top | 1 | ^(uk_destroyer_g_garland)$
+ship-hmcs-haida | File:HMCS Haida Hamilton Ontario 1.jpg | HMCS Haida | .5,.5 | top | 1 | ^(uk_destroyer_haida)$
+ship-hms-brissenden | File:HMS Brissenden FL2913.jpg | HMS Brissenden | .5,.45 | top | 1.1 | ^(uk_destroyer_hunt_4series)$
+ship-hms-jervis | File:Jervis NH.JPG | HMS Jervis | .5,.5 | top | 1 | ^(uk_destroyer_j_class)$
+ship-hms-kelvin | File:HMS Kelvin.JPG | HMS Kelvin | .5,.5 | top | 1 | ^(uk_destroyer_k_class)$
+ship-hmcs-terra-nova | File:HMCS Terra Nova (DDE 259) at Pearl Harbor 1986.JPEG | HMCS Terra Nova | .5,.5 | top | 1 | ^(uk_destroyer_restigouche_class_terranova)$
+ship-hms-verdun | File:HMS Verdun.jpg | HMS Verdun | .5,.5 | top | 1 | ^(uk_destroyer_v_class_verdun)$
+ship-uss-alaska | File:USS Alaska (CB-1) off the Philadelphia Navy Yard on 30 July 1944.jpg | USS Alaska | .5,.5 | top | 1 | ^(us_battlecruiser_alaska_class)$
+ship-uss-arizona | File:Arizona (BB39) Port Bow, Underway - NARA - 5900075 - 1930.jpg | USS Arizona | .5,.5 | top | 1 | ^(us_battleship_arizona_1931)$
+ship-uss-arkansas | File:USS Arkansas (BB-33) 1918.jpg | USS Arkansas | .5,.5 | top | 1 | ^(us_battleship_arkansas)$
+ship-uss-colorado | File:USS Colorado (BB-45) New York 1932.jpg | USS Colorado | .5,.5 | top | 1 | ^(us_battleship_colorado_class_colorado)$
+ship-uss-maryland | File:USS Maryland (BB-46) underway in 1935.jpg | USS Maryland | .5,.5 | top | 1 | ^(us_battleship_colorado_class_maryland)$
+ship-uss-iowa | File:BB61 USS Iowa BB61 broadside USN.jpg | USS Iowa | .6,.45 | top | 1 | ^(us_battleship_iowa_class_iowa)$
+ship-uss-mississippi | File:USS Mississippi (BB-41) operating at sea during the later 1930s.jpg | USS Mississippi | .5,.5 | top | 1 | ^(us_battleship_mississippi)$
+ship-uss-nevada | File:Uss nevada.jpg | USS Nevada | .5,.5 | top | 1 | ^(us_battleship_nevada)$
+ship-uss-north-carolina | File:USS North Carolina NYNY 11306-6-46.jpg | USS North Carolina | .5,.5 | top | 1 | ^(us_battleship_north_carolina_class)$
+ship-uss-north-dakota | File:USS North Dakota BB-29.jpg | USS North Dakota | .5,.5 | top | 1 | ^(us_battleship_north_dakota)$
+ship-uss-oklahoma | File:USS Oklahoma BB-37.jpg | USS Oklahoma | .5,.5 | top | 1 | ^(us_battleship_oklahoma)$
+ship-uss-south-dakota | File:USS South Dakota (BB-57) off the Norfolk Naval Shipyard on 20 August 1943 (NH 97264).jpg | USS South Dakota | .5,.5 | top | 1 | ^(us_battleship_south_dakota)$
+ship-uss-tennessee | File:USS Tennessee BB43.jpg | USS Tennessee | .5,.5 | top | 1 | ^(us_battleship_tennessee)$
+ship-uss-texas | File:USS Texas-2.jpg | USS Texas | .5,.5 | top | 1 | ^(us_battleship_texas)$
+ship-uss-wyoming | File:USS Wyoming BB-32 circa 1912-13.jpg | USS Wyoming | .5,.5 | top | 1 | ^(us_battleship_wyoming_class)$
+ship-uss-atlanta | File:USS Atlanta (CL-51) steaming at high speed, circa in November 1941 (NH 57455).jpg | USS Atlanta | .5,.5 | top | 1 | ^(us_cruiser_atlanta_class_atlanta)$
+ship-uss-baltimore | File:USS Baltimore (CA-68) off the Mare Island Naval Shipyard on 18 October 1944 (NH 91462) (cropped).jpg | USS Baltimore | .5,.5 | top | 1 | ^(us_cruiser_baltimore_class)$
+ship-uss-pittsburgh | File:USS Pittsburgh (CA-72) underway on 11 October 1955 (NH 98248).jpg | USS Pittsburgh | .5,.5 | top | 1 | ^(us_cruiser_baltimore_class_pittsburgh)$
+ship-uss-brooklyn | File:USS Brooklyn (CL-40) in the Hudson River, in 1939 (80-G-1023215).jpg | USS Brooklyn | .5,.5 | top | 1 | ^(us_cruiser_brooklyn_class_brooklyn)$
+ship-uss-helena | File:USS Helena NH 95812.jpg | USS Helena | .5,.5 | top | 1 | ^(us_cruiser_brooklyn_class_helena)$
+ship-uss-cleveland | File:USS Cleveland (CL-55) underway at sea in late 1942 (NH 55173).jpg | USS Cleveland | .5,.5 | top | 1.2 | ^(us_cruiser_cleveland_class_cleveland)$
+ship-uss-des-moines | File:CA 134 Des Moines (19-NN-CA 134 Des Moines-133136) - DPLA - 094e44882fa7c3fec3bef0d99c8535c5.jpg | USS Des Moines | .5,.52 | top | 1.3 | ^(us_cruiser_des_moines_class)$
+ship-uss-newport-news | File:USS Newport News (CA-148) underway in the Mediterranean Sea on 9 September 1957.jpg | USS Newport News | .5,.5 | top | 1 | ^(us_cruiser_des_moines_class_newport_news)$
+ship-uss-fargo | File:USS Fargo (CL-106) underway at sea on 8 May 1946 (NH 98918).jpg | USS Fargo | .5,.55 | top | 1.3 | ^(us_cruiser_fargo_class)$
+ship-uss-juneau | File:USS Juneau (CLAA-119) underway on 1 July 1951 (NH 96890).jpg | USS Juneau | .5,.5 | top | 1 | ^(us_cruiser_juneau_class)$
+ship-uss-new-orleans | File:USS New Orleans (CA-32) underway in Puget Sound on 30 July 1943 (NH 94847).jpg | USS New Orleans | .5,.5 | top | 1 | ^(us_cruiser_new_orleans_class)$
+ship-uss-northampton | File:USS Northampton (CA-26) at Brisbane on 5 August 1941 (NH 94596).jpg | USS Northampton | .5,.5 | top | 1 | ^(us_cruiser_northampton_class)$
+ship-uss-detroit | File:USS Detroit (CL-8) off Port Angeles, Washington (USA), on 14 April 1944 (19-N-63828).jpg | USS Detroit | .5,.5 | top | 1 | ^(us_cruiser_omaha_class_detroit)$
+ship-uss-raleigh | File:USS Raleigh (CL-7) off the Mare Island Naval Shipyard on 6 July 1942 (19-N-30916).jpg | USS Raleigh | .5,.5 | top | 1 | ^(us_cruiser_omaha_class_raleigh)$
+ship-uss-trenton | File:USS Trenton (CL-11) underway at sea on 23 October 1935.jpg | USS Trenton | .5,.5 | top | 1 | ^(us_cruiser_omaha_class_trenton)$
+ship-uss-oregon-city | File:USS Oregon City (CA-122) underway at sea on 17 June 1946 (80-G-262557).jpg | USS Oregon City | .5,.5 | top | 1 | ^(us_cruiser_oregon_class)$
+ship-uss-pensacola | File:Pensacola CA-24 Louis Claes.jpg | USS Pensacola | .5,.5 | top | 1 | ^(us_cruiser_pensacola_class)$
+ship-uss-portland | File:USS Portland (CA-33) at Pearl Harbor 1942.jpg | USS Portland | .5,.5 | top | 1 | ^(us_cruiser_portland_class)$
+ship-uss-roanoke | File:USS Roanoke (CL-145) underway at slow speed, circa the early 1950s (NH 106501).jpg | USS Roanoke | .5,.5 | top | 1 | ^(us_cruiser_worcester_class_roanoke)$
+ship-uss-bagley | File:BagleyDD386.jpg | USS Bagley | .5,.5 | top | 1 | ^(us_destroyer_bagley_class_bagley)$
+ship-uss-helm | File:USS Helm (DD-388) NH67686.jpg | USS Helm | .5,.5 | top | 1 | ^(us_destroyer_bagley_class_helm)$
+ship-uss-charles-f-adams | File:USS Charles F. Adams (DDG-2) underway at high speed while running trials, on 31 August 1960 (NH 106724).jpg | USS Charles F. Adams | .5,.5 | top | 1 | ^(us_destroyer_cf_adams_class_cf_adams)$
+ship-uss-barker | File:USS Barker (DD-213) at anchor 1928.jpg | USS Barker | .5,.5 | top | 1 | ^(us_destroyer_clemson_barker)$
+ship-uss-litchfield | File:USS Litchfield (DD-336) underway before World War II.jpg | USS Litchfield | .5,.5 | top | 1 | ^(us_destroyer_clemson_litchfield)$
+ship-uss-welborn-c-wood | File:USCGD Welborn C. Wood (CG-19) at anchor c1932.jpg | USS Welborn C. Wood | .5,.5 | top | 1 | ^(us_destroyer_clemson_welborn_c_wood)$
+ship-uss-aylwin | File:USSAylwinDD355.jpg | USS Aylwin | .5,.5 | top | 1 | ^(us_destroyer_farragut_1942)$
+ship-uss-fletcher | File:USS Fletcher (DD-445) underway at sea, circa the 1960s (NH 68912).jpg | USS Fletcher | .5,.5 | top | 1 | ^(us_destroyer_fletcher)$
+ship-uss-bennion | File:USS Bennion (DD-662) underway on 13 January 1945.jpg | USS Bennion | .5,.5 | top | 1 | ^(us_destroyer_fletcher_bennion)$
+ship-uss-cowell | File:USS Cowell (DD-547) underway, circa in September 1951 (NH 99191).jpg | USS Cowell | .5,.5 | top | 1 | ^(us_destroyer_fletcher_cowell)$
+ship-uss-forrest-sherman | File:USS Forrest Sherman (DD-931) at sea c1978.jpg | USS Forrest Sherman | .5,.5 | top | 1 | ^(us_destroyer_forrestsherman_class)$
+ship-uss-gearing | File:USS Gearing (DD-710) in the Mediterranean Sea in 1960.jpg | USS Gearing | .5,.5 | top | 1 | ^(us_destroyer_gearing)$
+ship-uss-frank-knox | File:USS Frank Knox (DD-742) underway off Hawaii in 1969.jpg | USS Frank Knox | .5,.5 | top | 1 | ^(us_destroyer_gearing_frank_knox)$
+ship-uss-gridley | File:USSGridleyDD380.jpg | USS Gridley | .5,.5 | top | 1 | ^(us_destroyer_gridley)$
+ship-uss-mahan | File:USSMahanDD364.jpg | USS Mahan | .5,.5 | top | 1 | ^(us_destroyer_mahan_class)$
+ship-uss-mitscher | File:USS Mitscher (DDG-35) underway at sea in the 1970s.jpg | USS Mitscher | .5,.5 | top | 1 | ^(us_destroyer_mitscher)$
+ship-uss-porter | File:USS Porter (DD-356) off Yorktown, Virginia (USA), on 19 April 1939 (NH 66338).jpg | USS Porter | .5,.5 | top | 1 | ^(us_destroyer_porter_1941)$
+ship-uss-moffett | File:USS Moffett (DD-362) underway on 26 March 1944 (80-G-233588).jpg | USS Moffett | .5,.5 | top | 1 | ^(us_destroyer_porter_1942)$
+ship-uss-phelps | File:USS Phelps (DD-360) underway, circa in November 1944 (19-N-73964).jpg | USS Phelps | .5,.5 | top | 1 | ^(us_destroyer_porter_1944)$
+ship-uss-somers | File:USS Somers (DD-381) underway c1944.jpg | USS Somers | .5,.5 | top | 1 | ^(us_destroyer_somers)$
+ship-uss-davis | File:USS Davis (DD-395), circa in 1939 (80-G-20389).jpg | USS Davis | .5,.5 | top | 1 | ^(us_destroyer_somers_davis)$
+ship-uss-coolbaugh | File:USS Coolbaugh (DE-217) underway at sea, in 1959 (USN 1038488).jpg | USS Coolbaugh | .5,.5 | top | 1 | ^(us_frigate_buckley_class_coolbaugh)$
+ship-uss-dealey | File:USS Dealey (DE-1006) underway in the Atlantic Ocean on 28 May 1954.jpg | USS Dealey | .5,.5 | top | 1 | ^(us_frigate_dealey)$
+ship-uss-hoquiam | File:USS Hoquiam (PF 5).jpg | USS Hoquiam | .5,.5 | top | 1 | ^(us_frigate_tacoma)$
+ship-uss-cachalot | File:USS Cachalot - 19-N-14689.jpg | USS Cachalot | .5,.5 | top | 1 | ^(us_sub_cachalot)$
+ship-uss-dolphin | File:USSDolphinSS169.jpg | USS Dolphin | .5,.5 | top | 1 | ^(us_sub_dolphin)$
+ship-uss-plunger | File:USS Plunger (SS-179).jpg | USS Plunger | .5,.5 | top | 1 | ^(us_sub_plunger)$
+ship-uss-porpoise | File:USS Porpoise (SS-172), 20 July 1944.jpg | USS Porpoise | .5,.5 | top | 1 | ^(us_sub_porpoise)$
+ship-sevastopol | File:Sevastopol battleship.jpg | Sevastopol, later Parizhskaya Kommuna | .5,.5 | top | 1 | ^(ussr_battlecruiser_sevastopol|ussr_battleship_parizhskaya_kommuna)$
+ship-hms-royal-sovereign | File:HMS Royal Sovereign FL18403.jpg | HMS Royal Sovereign, later Arkhangelsk | .5,.5 | top | 1 | ^(ussr_battleship_arhangelsk)$
+ship-imperatritsa-mariya | File:ImperatritsaMariya1911-1916Sevastopol.jpg | Imperatritsa Mariya | .5,.5 | top | 1 | ^(ussr_battleship_imperatritsa_mariya)$
+ship-petropavlovsk | File:Petropavlovsk-Helsingfors.jpg | Petropavlovsk, later Marat | .5,.5 | top | 1 | ^(ussr_battleship_marat)$
+ship-gangut | File:Gangut battleship.jpg | Gangut, later Oktyabrskaya Revolutsiya | .5,.5 | top | 1 | ^(ussr_battleship_oktyabrskaya_revolutsiya)$
+ship-kirov | File:Kirov1941-2.jpg | Kirov | .5,.5 | top | 1 | ^(ussr_cruiser_kirov)$
+ship-krasny-kavkaz | File:KrasnyyKavkaz1930s1.jpg | Krasny Kavkaz | .5,.5 | top | 1 | ^(ussr_cruiser_krasnyi_kavkaz)$
+ship-krasny-krym | File:Krasnyy Krym 01.jpg | Krasny Krym | .5,.5 | top | 1 | ^(ussr_cruiser_krasnyi_krim)$
+ship-maxim-gorky | File:MaksimGor'kiy1941.jpg | Maxim Gorky | .5,.5 | top | 1 | ^(ussr_cruiser_maxim_gorky)$
+ship-mikhail-kutuzov | File:Mikhail Kutuzov (cruiser).jpg | Mikhail Kutuzov | .5,.5 | top | 1 | ^(ussr_cruiser_mikhail_kutuzov)$
+ship-sverdlov | File:Soviet cruiser Sverdlov in 1974.jpeg | Sverdlov | .5,.5 | top | 1 | ^(ussr_cruiser_sverdlov)$
+ship-besposhchadny | File:Besposhchadny.jpg | Besposhchadny | .5,.5 | top | 1 | ^(ussr_destroyer_7_besposhchadny)$
+ship-frunze | File:Frunze 01.jpg | Frunze | .5,.5 | top | 1 | ^(ussr_destroyer_frunze)$
+ship-moskva | File:Destroyer Moskva.jpg | Moskva | .5,.5 | top | 1 | ^(ussr_destroyer_moskva)$
+ship-tashkent | File:Tashkent1937.jpg | Tashkent | .5,.5 | top | 1 | ^(ussr_destroyer_pr20_tashkent)$
+ship-neustrashimy | File:Neutrashimyy at anchor 1955 NH 79990.jpg | Neustrashimy | .5,.5 | top | 1 | ^(ussr_destroyer_pr41_neustrashimy)$
+ship-regina-maria | File:ReginaMaria1944.tif | Regina Maria, later Letuchiy | .5,.5 | top | 1 | ^(ussr_destroyer_regele_ferdinand_class_letuchiy)$

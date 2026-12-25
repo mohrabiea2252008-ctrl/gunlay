@@ -1,0 +1,228 @@
+tiger-h1 | File:Bundesarchiv Bild 101I-698-0038-04, Russland-Nord, Panzer VI (Tiger I).jpg | Tiger I on the northern Eastern Front | .5,.55 | top | 1 | ^germ_pzkpfw_vi_ausf_h1_tiger(_east|_west)?$
+tiger-e | File:Bundesarchiv Bild 101I-299-1804-04, Frankreich, Panzer VI (Tiger I) in Ortschaft.jpg | Tiger I in a French village, 1944 | .5,.55 | top | 1 | ^(germ|it)_pzkpfw_vi_ausf_e_tiger$
+t-34 | File:RIAN archive 613694 Red Army men are on offensive near Bryansk.jpg | T-34s of the 10th Guards Tank Brigade near Bryansk, 1943 | .33,.6 | top | 1.7 | ^ussr_t_34_194(1|2)$
+sherman-firefly | File:The British Army in Normandy 1944 B8370.jpg | Sherman Firefly near Aunay-sur-Odon, 1944 | .55,.5 | left | 1 | ^(uk|it)_sherman_vc_firefly(_kit_3rank)?$
+m4a1 | File:Bundesarchiv Bild 101I-313-1004-4A, Italien, amerikanischer Panzer M4 Sherman.jpg | M4A1 Sherman in Italy | .55,.6 | left | 1 | ^(us_m4a1_1942_sherman|fr_m4a1_sherman|uk_sherman_ii)$
+m4a2 | File:Indian Armoured Corps in the Middle East 1944.jpg | Sherman III (M4A2), Indian Armoured Corps, 1944 | .5,.6 | top | 1 | ^us_m4a2_sherman$
+m4a2-76 | File:M4A2 Lend-Lease Tank at Grabow Germany May 1945.jpg | M4A2 (76) W in Soviet service, Grabow, May 1945 | .5,.5 | top | 1 | ^(us|ussr)_m4a2_76w_sherman$
+m4a4 | File:M4A4 Sherman tank in Chinese service IBT-45-86465.jpg | M4A4 Sherman in Chinese service, 1945 | .5,.53 | bottom | 1.2 | ^(fr_m4a4_sherman|cn_m4a4_sherman|it_m4a4_sherman)$
+m4a3e8 | File:Sherman-korea.jpg | M4A3E8 firing at Napalm Ridge, Korea | .6,.58 | top | 1.2 | ^us_m4a3e8_76w_sherman(_kit_3rank)?$
+tiger-2 | File:Bundesarchiv Bild 101I-680-8282A-03A, Budapest, Panzer VI (Tiger II, Königstiger).jpg | Tiger II (production turret), Budapest, October 1944 | .62,.5 | left | 1 | ^germ_pzkpfw_vi_ausf_b_tiger_iih$
+tiger-2p | File:Bundesarchiv Bild 101I-721-0397-34, Frankreich, Panzer VI (Tiger II, Königstiger).jpg | Tiger II with the early turret, France 1944 | .52,.55 | top | 1.15 | ^germ_pzkpfw_vi_ausf_b_tiger_iip$
+panther-a | File:Bundesarchiv Bild 101I-300-1876-02A, Frankreich-Belgien, Panzer V (Panther).jpg | Panther Ausf. A in a town on the French-Belgian border | .62,.6 | left | 1 | ^germ_pzkpfw_v_ausf_a_panther$
+panther-d | File:Bundesarchiv Bild 101I-571-1721-13, Russland, Panzer V (Panther).jpg | Panther Ausf. D | .5,.5 | bottom | 1 | ^germ_pzkpfw_v_ausf_d_panther$
+panther-g | File:Bundesarchiv Bild 183-P0213-501, Westwall, Panzer V (Panther) durchquert Panzersperren.jpg | Panther Ausf. G among tank obstacles | .52,.52 | bottom | 1 | ^germ_pzkpfw_v_ausf_g_panther$
+pz-iv-h | File:Bundesarchiv Bild 101I-240-2142-21, Russland, Panzer IV in Ortschaft.jpg | Panzer IV Ausf. H with side skirts | .52,.5 | bottom | 1 | ^germ_pzkpfw_iv_ausf_h$
+pz-iv-g | File:PzKw IV (Panzer Kampf Wagen 4)..jpg | Panzer IV Ausf. G | .5,.5 | top | 1 | ^(germ|it)_pzkpfw_iv_ausf_g$
+pz-iv-f | File:Bundesarchiv Bild 146-1979Anh.-001-10, Panzer IV, Ausf. F-1.jpg | Panzer IV Ausf. F1 with the short 75 mm gun | .5,.6 | top | 1 | ^germ_pzkpfw_iv_ausf_f$
+pz-iii | File:Bundesarchiv Bild 101I-217-0492-22, Russland, Panzer III in Dorf.jpg | Panzer III Ausf. J with the 50 mm L/42 gun, Russia | .55,.6 | top | 1 | ^germ_pzkpfw_iii_ausf_j_l42$
+pz-ii | File:Bundesarchiv Bild 101I-382-0248-33A, Im Westen, Panzer II und Panzer I.jpg | Panzer II, Ausf. A to C series, France 1940 | .42,.6 | top | 1 | ^germ_pzkpfw_ii_ausf_c(_dak|_td)?$
+pz-38t | File:Pz Kpfw 38(t) Ausf F - IWM (STT 988).jpg | Panzer 38(t) Ausf. F | .45,.45 | top | 1.12 | ^germ_pzkpfw_38t_ausf_f$
+stug-iii-g | File:Bundesarchiv Bild 101I-087-3675A-10, Russland, Sturmgeschütz III.jpg | StuG III Ausf. G, Russia | .62,.52 | top | 1 | ^(germ|it)_stug_iii_ausf_g$
+kv-1 | File:RIAN archive 669663 Soviet troops head to front lines after 1941 Red Square parade.jpg | KV-1 leaving Moscow for the front, November 1941 | .3,.6 | top | 1.35 | ^ussr_kv_1_(l_11|zis_5)$
+kv-2 | File:Lida, Čyhunačnaja. Ліда, Чыгуначная (06.1941).jpg | Abandoned KV-2 at Lida, June 1941 | .45,.65 | top | 1.1 | ^ussr_kv_2_1940$
+is-2 | File:RIAN archive 611869 Armored breakthrough at the Visla beachhead.jpg | IS-2 at the Vistula bridgehead | .3,.5 | top | 1.3 | ^(ussr|cn)_is_2_194(3|4)$
+is-3 | File:Budapest VI., Andrássy út a Munkácsy Mihály utca felé nézve. Jobbról balra, típus szerint- egy ISZ-3 nehéz, egy T-34-85 közepes és egy PT-76 úszó harckocsi látható a képen. Fortepan 24349.jpg | IS-3 (right) in Budapest, 1956 | .95,.5 | left | 1.5 | ^ussr_is_3$
+m18 | File:SC 201509 - In the background, behind the U.S. soldier and tank destroyer, the town of Irsch, Germany, burns. 27 February, 1945. (53006389446).jpg | M18 Hellcat near Irsch, Germany, February 1945 | .3,.55 | top | 1.4 | ^(us|cn|it)_m18_hellcat$
+m26 | File:M26-Pershing-Korea-19500904.JPG | M26 Pershing of the US Marines in Korea, September 1950 | .55,.5 | left | 1.1 | ^(us|fr)_m26_pershing$
+m10 | File:M10 1943.jpg | M10 tank destroyer, 1943 | .5,.5 | top | 1 | ^(us|cn|fr)_m10$
+t-34-85 | File:Tankovske enote med boji za Slovensko primorje in Trst.jpg | Yugoslav T-34-85s during the fighting for Trieste, 1945 | .62,.6 | top | 1.5 | ^(ussr_t_34_85_(d_5t|zis_53(_kit_3rank)?)|sw_t_34_85_zis_53)$
+churchill-7 | File:Tanks and Afvs of the British Army 1939-45 STT6073.jpg | Churchill VII | .5,.6 | top | 1 | ^uk_a_22f_mk_7_churchill_1944$
+cromwell | File:1 Dywizja Pancerna - ćwiczenia przed inwazją na kontynent (18-328-45).jpg | Cromwell VII of the Polish 1st Armoured Division | .55,.62 | left | 1.15 | ^uk_a27m_cromwell_(1|5)$
+centurion-3 | File:Centurion tanks and infantry of the Gloucestershire Regiment advancing to attack Hill 327 in Korea, March 1951. BF454.jpg | Centurion advancing in Korea, March 1951 | .8,.55 | top | 1.4 | ^uk_centurion_mk_3$
+chieftain | File:Landmacht beproeft tanks op Leusderheide. De Engelse tank Chieftain in aktie, Bestanddeelnr 921-1130.jpg | Chieftain on trial in the Netherlands, February 1968 | .42,.5 | top | 1.1 | ^uk_chieftain_mk_3$
+chieftain-79 | File:British Chieftain Tanks at Canadian Army Trophy Competition in 1979.jpg | Chieftains at the 1979 Canadian Army Trophy | .4,.55 | top | 1.15 | ^uk_chieftain_mk_(5|10)$
+t-54 | File:Nyugati (Marx) tér, Népbüfé (Ilkovics). A szovjet csapatok ideiglenes kivonulása 1956. október 31-én. T-54-es harckocsi. Fortepan 18629.jpg | T-54 in Budapest, October 1956 | .9,.62 | left | 1.4 | ^(ussr_t_54_1951|sw_t_54_1951)$
+t-72a | File:A right front view of a Soviet T74 main battle tank in a dug-in and camouflaged position. The welded-on armor panels on the turret roof that distinguish the later T-74 models from earlier T-74 and T-72 models can be clearly seen.jpg | T-72A in a dug-in position | .55,.6 | top | 1.1 | ^ussr_t_72a$
+leopard-1 | File:Leopard 1 1979.jpg | Early Leopard 1 of the Dutch Army, 1979 | .5,.6 | top | 1.05 | ^germ_leopard_(i|i_a1)$
+m60a1 | File:Egyptian Army M60A1 tank.jpg | Egyptian Army M60A1, Exercise Bright Star, 1994 | .45,.55 | top | 1.1 | ^us_m60a1$
+m1a1-usmc | File:'Tanks' for stopping by 130301-M-PE262-001.jpg | M1A1 of the US Marines, 2013 | .5,.6 | top | 1.05 | ^us_m1a1_hc_usmc(_sm)?$
+m1a2-sepv2 | File:Active duty, National Guard relearn Total Force Policy together 140814-A-ET795-746.jpg | M1A2 SEP of the Idaho Army National Guard, 2014 | .5,.6 | top | 1.05 | ^us_m1a2_sep2_abrams$
+chi-ha | File:Japanese Armor in Malaya 1942.jpg | Type 97 Chi-Ha in Malaya, 1942 | .35,.55 | top | 1.2 | ^(jp|cn)_type_97_chi_ha$
+strv-103 | File:Stridsvagn 103 Tank (GMSF.000564).jpg | Stridsvagn 103B | .5,.5 | top | 1 | ^sw_strv_103a$
+strv-103c | File:Stridsvagn 103 Revinge 2012-2.jpg | Stridsvagn 103C at Revinge, 2012 | .5,.6 | top | 1.05 | ^sw_strv_103c$
+leopard-2a6 | File:German Army Leopard 2A6 tank in Oct. 2012.jpg | German Leopard 2A6 at Hohenfels, October 2012 | .5,.55 | top | 1.05 | ^(germ_leopard_2a6|fr_leopard_2a6nl|sw_leopard_2a6nl|il_leopard_2a6_hel)$
+merkava-4m | File:Flickr - Israel Defense Forces - Storming Ahead.jpg | Merkava Mk. 4 with the Trophy system | .52,.5 | top | 1 | ^il_merkava_mk_4m$
+type-90 | File:JGSDF type90 Tank higashi fuji Firing Space.JPG | Type 90 at the East Fuji training area, 2015 | .5,.55 | top | 1.05 | ^jp_type_90b?$
+challenger-1 | File:Challenger I ‘34KA11’ “FLYING FOX” (49917468751).jpg | Challenger 1 of the British Army | .5,.55 | top | 1.05 | ^uk_challenger_(1|mk_3)$
+challenger-1-gulf | File:Challenger-ODS-1.JPEG | Challenger 1 in the Gulf, 1991 | .5,.55 | top | 1.05 | ^uk_challenger_1_mk_3_gulf$
+challenger-2 | File:Challenger 2 "Amazon".jpg | Challenger 2 of the British Army | .5,.55 | top | 1.05 | ^uk_challenger_(ii(_yt_cup_2019)?|2e|2_tes|2_megatron(_sm)?|2_dorchester|2_bn)$
+t-80u | File:4thTankBrigade - T-80U -09.jpg | T-80U of the 4th Tank Brigade | .5,.55 | top | 1.05 | ^(ussr_t_80(u|u_race|u_yt_cup_2019|uk|ud|ue1|ue1_sm|um2)|sw_t_80u|cn_t_80ud_478be)$
+t-80bvm | File:MoscowVictoryDayParade2020-06-24 5.jpg | T-80BVM in Moscow, June 2020 | .5,.55 | top | 1.05 | ^ussr_t_80(bvm|bv_rm)$
+t-80b | File:Russian T-80BV.jpg | T-80BV, the T-80B with reactive armour, Moscow, 2010 | .5,.5 | top | 1.05 | ^ussr_t_80b$
+leopard-2a4 | File:Leopard 2A4 Singapore Airshow 2008 rectified.jpg | Leopard 2A4 at the Singapore Airshow, 2008 | .5,.55 | top | 1.05 | ^(germ_leopard_2a4(_pzbtl_123)?|it_leopard_2a4|sw_leopard_2a4_fin|fr_leopard_2a4nl(_les)?|sw_strv_121|sw_strv121b_christian2)$
+leopard-2a5 | File:Een Leopard 2A5 gevechtstank op snelheid 1999 2155 501335.jpg | Dutch Leopard 2A5 at speed, 1999 | .5,.55 | top | 1.05 | ^(germ_leopard_2a5(_pso|_yt_cup_2019)?|fr_leopard_2a5nl)$
+leopard-2a7v | File:Noble Jump 23 230427-M-D0455-244.jpg | Leopard 2A7V before Noble Jump, 2023 | .5,.6 | top | 1.05 | ^(germ_leopard_2a(7v|8)|it_leopard_2a7_hungary|sw_leopard_2a8no)$
+m1-abrams | File:A U.S. Army M1 Abrams tanks kicks up a cloud of dust in the German countryside while participating in REFORGER '82, the multi-national military training exercise.jpg | M1 Abrams with the 105 mm gun | .5,.55 | top | 1.05 | ^us_m1_(abrams(_kvt)?|ip_abrams)$
+m1a1 | File:1st Arm Div Bagdad.jpg | M1A1 Abrams of the 1st Armored Division in Baghdad | .5,.55 | top | 1.05 | ^us_m1a1_abrams(_yt_cup_2019)?$
+m1a1-hc | File:"Star Lord" blasts through Desert Scimitar 150410-M-PC317-009.jpg | M1A1 Abrams on exercise, 2015 | .5,.55 | top | 1.05 | ^(us_m1a1_(hc|aim)_abrams|uk_m1a1_aim_abrams)$
+m1a2 | File:160724-Z-NT152-004 (28880048705).jpg | M1A2 Abrams in the field, 2016 | .5,.55 | top | 1.05 | ^(us_m1a2_(abrams|sep_abrams|sep3_abrams)|cn_m1a2t|uk_m1a2_sep3_abrams)$
+m1a2-trophy | File:18th MP Brigade Installs ARAT Tiles (6278418).jpg | M1 Abrams arriving to be fitted with reactive armour tiles | .5,.55 | top | 1.05 | ^us_m1a2_sep2_abrams_trophy$
+type-10 | File:JGSDF Type10 tank 20140112-02.JPG | Type 10 of the Japan Ground Self-Defense Force | .5,.55 | top | 1 | ^jp_(type_10(_prototype)?|tkx_prot)$
+type-74 | File:JGSDF Type74 Tank(20080113).JPG | Type 74 of the Japan Ground Self-Defense Force, 2008 | .5,.55 | top | 1.05 | ^jp_type_74(_|$)
+t-90s | File:T-90S next to a T-80U.jpg | T-90S beside a T-80U | .5,.55 | top | 1.05 | ^uk_t_90s_bheeshma$
+t-90a | File:2013 Moscow Victory Day Parade (28).jpg | T-90A in Moscow, May 2013 | .5,.55 | top | 1.05 | ^ussr_t_90a$
+t-90m | File:Zapad 2017 (Proving Ground Luzhsky) 02.jpg | T-90M at the Luzhsky range, 2017 | .5,.55 | top | 1.05 | ^ussr_t_90m_(2020|arena_m)$
+t-72b | File:2014 Stepanakert, Czołg T-72 (03).jpg | T-72 in Stepanakert, 2014 | .5,.55 | top | 1.05 | ^ussr_t_72(b|b_1989|av_turms)$
+t-72b3 | File:Army2016demo-038.jpg | T-72B3 | .5,.55 | top | 1.05 | ^ussr_t_72b3_(2011|2017_race|arena)$
+t-72b3-2016 | File:Alabino05042017-46.jpg | T-72B3, 2016 upgrade | .5,.55 | top | 1.05 | ^ussr_t_72b3_arena_m$
+t-72m1 | File:Iraqi T-72 tank in San Diego.jpg | Iraqi T-72 on display in San Diego | .5,.55 | top | 1.05 | ^(germ_kpz|it|sw)_t_?72m1$
+t-84 | File:Strong Europe Tank Challenge 2018 (42054365704) (cropped).jpg | T-84 at the Strong Europe Tank Challenge, 2018 | .45,.6 | top | 1.05 | ^(cn_oplot_t|jp_oplot_t)$
+ariete | File:USAREUR-AF International Tank Challenge - Vehicle Identification (8869333).jpg | Ariete during vehicle identification, February 2025 | .5,.55 | top | 1.05 | ^it_(c1_ariete(_certezza|_preserie|_pso)?|ariete_amv_pt1)$
+leopard-2pl | File:02022 0614 Leopard 2PL tank.jpg | Leopard 2PL, June 2022 | .5,.55 | top | 1.05 | ^germ_leopard_2pl$
+leopard-1a5 | File:Blindados em Rosário do Sul - RS (9919078884).jpg | Leopard 1A5 of the Brazilian Army | .5,.55 | top | 1.05 | ^(germ|it|fr|sw)_leopard_1a5(be|no)?$
+arjun | File:Arjun MBT bump track test 2.JPG | Arjun on the bump track during tests | .5,.55 | top | 1.05 | ^uk_arjun_mk1$
+type-96 | File:ZTZ-96 MBT 20131004.JPG | Type 96 at the Chinese Tank Museum, 2013 | .5,.55 | top | 1.05 | ^cn_ztz_96(a|a_prot|a_race|b)?$
+type-99a | File:ZTZ-99A tank front right 20170902.jpg | Type 99A at the Beijing Military Museum, 2017 | .5,.55 | top | 1.05 | ^cn_ztz_99a$
+ztz-99 | File:Type 99 MBT front left.jpg | Type 99 at the Beijing Military Museum | .5,.55 | top | 1.05 | ^cn_ztz_99(_w)?$
+vt-4 | File:NORINCO VT-4 at IDEX 2017.jpg | VT-4 at IDEX, 2017 | .5,.55 | top | 1.05 | ^cn_vt_4b?$
+leclerc | File:Bastille Day 2014 Paris - Motorised troops 058.jpg | Leclerc on the Champs-Élysées, July 2014 | .5,.55 | top | 1.05 | ^fr_leclerc_(azur|s1|s2|sxxi)$
+strv-122 | File:Stridsvagn 122 01.jpg | Stridsvagn 122 at the Arsenalen museum | .5,.55 | top | 1.05 | ^sw_strv_122(b_plss|b_plus)?$
+m60a2 | File:M60A2 tanks during a field exercise.jpg | M60A2 on a field exercise, 1975 | .5,.55 | top | 1.05 | ^us_m60a2$
+m60a1-rise | File:DM-SC-92-03658.jpg | M60A1 with reactive armour | .5,.55 | top | 1.05 | ^us_m60a1_rise_(mod|passive_era)$
+m60a3 | File:American M60A3 tank Lake Charles, Louisiana April 2005.jpg | M60A3 in Lake Charles, Louisiana | .5,.55 | top | 1.05 | ^(us|cn|jp)_m60a3_tts$
+t-55 | File:20170830001427!T-55 4.jpg | T-55A | .5,.55 | top | 1.05 | ^ussr_t_55a$
+t-62 | File:20170830001335!ParkPatriot2015part10-1.jpg | T-62 of 1972 at Patriot Park | .6,.55 | top | 1 | ^(ussr|cn)_t_62$
+t-64bv | File:Ostukraine (15925017444).jpg | T-64 in eastern Ukraine | .5,.55 | top | 1.05 | ^ussr_t_64_b_1984$
+amx-30 | File:AMX-30.JPG | AMX-30 | .5,.55 | top | 1.05 | ^fr_amx_30(_1972|_b2)?$
+merkava-1 | File:The first Israeli made Merkava 1 tanks in action on the Golan heights (FL45820868).jpg | Merkava Mk. 1 on the Golan Heights | .5,.55 | top | 1.05 | ^(il|us)_merkava_mk_1b?$
+merkava-2 | File:Golani Brigade perfoming a large scale exercise including armour, air support and helicopters (FL45946655).jpg | Merkava on a Golani Brigade exercise | .5,.55 | top | 1.05 | ^(il|us)_merkava_mk_2
+merkava-3 | File:Flickr - Israel Defense Forces - 188th Brigade Training Day, March 2008-cropped.jpg | Merkava Mk. 3D firing, 2008 | .4,.55 | top | 1.05 | ^(il|us)_merkava_mk_3
+merkava-4 | File:2006 Lebanon War. CLXVII.jpg | Merkava Mk. 4, 2006 | .55,.55 | top | 1.05 | ^il_merkava_mk_4(b|_lic)$
+mbt-70 | File:Model of the final design MBT-70.JPG | Model of the final MBT-70 design | .5,.5 | top | 1.05 | ^(us_mbt_70|germ_kpz_70)$
+magach-7 | File:חומת מגן 45.jpg | Magach 7 in service | .3,.45 | top | 1.05 | ^il_magach_7c$
+jagdpanther | File:Jagpanther Ausf.G2 ‘411 yellow’ (49898931172).jpg | Jagdpanther | .5,.55 | top | 1.05 | ^germ_.*jagdpanther
+bmp-2 | File:BMP-2 tank at the Open landmachtdagen 2010.jpg | BMP-2 at a Dutch army open day, 2010 | .5,.55 | top | 1.05 | ^ussr_bmp_2$
+tank-bt-5 | File:BT tank in the Breakthrough of the Siege of Leningrad Museum 2.jpg | BT-5 | .5,.55 | top | 1 | ^(cn_bt_5|ussr_bt_5)$
+tank-isu-122 | File:ISU-122 skos RB.jpg | ISU-122 | .42,.5 | top | 1.15 | ^(cn_isu_122|ussr_isu_122)$
+tank-isu-152 | File:ISU-152@Kubinka.jpg | ISU-152 | .4,.5 | top | 1 | ^(cn_isu_152|ussr_isu_152)$
+tank-m24-chaffee | File:M24 Chaffee tankfest 2023.JPG | M24 Chaffee | .5,.62 | top | 1 | ^(cn_m24_chaffee|it_m24_chaffee|jp_m24_chaffee|us_m24_chaffee|us_m24_chaffee_tl)$
+tank-m36-in-the-battle-of-the-bulge | File:American tank destroyers.jpg | M36 in the Battle of the Bulge | .6,.55 | top | 1 | ^(cn_m36|us_m36)$
+tank-m3a1-stuart | File:Stuart tankfest 2023.JPG | M3A1 Stuart | .5,.6 | top | 1 | ^(us_m3a1_stuart)$
+tank-m41-walker-bulldog | File:M41 Bulldog Fort Meade.jpg | M41 Walker Bulldog | .5,.55 | top | 1 | ^(cn_m41_a3_walker_bulldog|jp_m41_walker_bulldog|us_m41_walker_bulldog)$
+tank-m48a2-c | File:Kampfpanzer M 48 A2 C.JPG | M48A2 C | .5,.55 | top | 1 | ^(germ_mkpz_m48a2c)$
+tank-m8-howitzer-motor-carriage | File:M8GMC-Saumur.0004z89h67.jpg | M8 Howitzer Motor Carriage | .5,.55 | top | 1 | ^(cn_m8_scott|us_m8_scott)$
+tank-al-khalid | File:Al-Khalid IDEAS 2012.jpg | Al-Khalid, the Pakistani MBT-2000 | .5,.55 | top | 1 | ^(cn_mbt2000)$
+tank-pt-76 | File:Verkhnyaya Pyshma Tank Museum 2012 0181.jpg | PT-76 | .5,.55 | top | 1 | ^(cn_pt_76|sw_pt_76b|ussr_pt_76b)$
+tank-zsl-92b | File:PLA Hong Kong Garrison ZSL92B.JPG | ZSL-92B | .5,.55 | top | 1 | ^(cn_zsl_92)$
+tank-type-59 | File:Type 59 tank in Military Museum of the Chinese People's Revolution 20180219.jpg | Type 59 | .5,.55 | top | 1 | ^(cn_type_59)$
+tank-su-100 | File:Su-100 - TankBiathlon2013-07.jpg | SU-100 | .5,.55 | top | 1 | ^(cn_su_100_1945|ussr_su_100_1945)$
+tank-su-76m | File:Su76 nn.jpg | SU-76M | .5,.55 | top | 1 | ^(cn_su_76m_1943|ussr_su_76m_1943|ussr_su_76m_5st_kav_corps)$
+tank-t-26 | File:T-26 in Kirovsk.JPG | T-26, model 1933 | .5,.55 | top | 1 | ^(cn_t_26_1940|ussr_t_26_1940|ussr_t_26_1940_1st_gvtbr)$
+tank-tor-m1 | File:Tor-M1 SAM (2).jpg | Tor-M1 | .5,.55 | top | 1 | ^(cn_tor_m1|il_tor_m1|ussr_tor_m1)$
+tank-type-62 | File:Type 62 tank - above.jpg | Type 62 | .5,.55 | top | 1 | ^(cn_type_62|ussr_type_62)$
+tank-type-63 | File:Type 63 tank - above.jpg | Type 63 | .5,.55 | top | 1 | ^(cn_type_63_i)$
+tank-type-64 | File:Type 64 Display at Tanks Park, Armor School Side View 20130302.jpg | Type 64 | .5,.55 | top | 1 | ^(cn_type_64)$
+tank-type-69-ii | File:Type 69-II Iraq.jpg | Type 69-II | .5,.55 | top | 1 | ^(cn_type_69)$
+tank-zbd-86 | File:TankBiathlon2016opening-33.jpg | ZBD-86 | .5,.55 | top | 1 | ^(cn_type_86)$
+tank-type-95-ha-go | File:Ha-Go Moscow (cropped).jpg | Type 95 Ha-Go | .5,.55 | top | 1 | ^(cn_type_95_ha_go|jp_type_95_ha_go)$
+tank-type-97-chi-ha-kai | File:Type-97-Shinhoto-ChiHa-Aberdeen.0003dtwq.jpg | Type 97 Chi-Ha Kai | .5,.55 | top | 1 | ^(cn_type_97_kai|jp_type_97_kai)$
+tank-vn20 | File:VN20 heavy duty IFV.jpg | VN20 | .5,.55 | top | 1 | ^(cn_vn_20)$
+tank-amx-10p | File:AMX-10P in the Musée des Blindés, France, pic-2.JPG | AMX-10P | .5,.55 | top | 1 | ^(fr_amx_10p)$
+tank-amx-10rc | File:AMX-10 RC, nouvelles couleurs Armée de terre (14 juillet 2021) (2).jpg | AMX-10RC | .5,.55 | top | 1 | ^(fr_amx_10rc)$
+tank-amx-13 | File:Amx-13 tankfest 2023.JPG | AMX-13 | .5,.6 | top | 1 | ^(fr_amx_13_75|il_amx_13_75|us_amx_13_75)$
+tank-amx-30-auf1 | File:GCT 155mm AUF1, French army licence registration '6854 0068', St Mihiel 1894, photo-1 (cropped).JPG | AMX-30 AuF1 | .45,.55 | top | 1 | ^(fr_amx_30_auf_1)$
+tank-amx-32 | File:AMX-32 img 2369.jpg | AMX-32 | .5,.55 | top | 1 | ^(fr_amx_32|fr_amx_32_105)$
+tank-amx-40 | File:AMX-40, Tanks in the Musée des Blindés, France, pic-2.JPG | AMX-40 | .5,.55 | top | 1 | ^(fr_amx_40)$
+tank-arl-44 | File:ARL-44 at Mourmelon le Grand.JPG | ARL-44 | .5,.55 | top | 1 | ^(fr_arl_44)$
+tank-ebrc-jaguar | File:E20iPMrXMAUFTsh.jpg | EBRC Jaguar | .5,.55 | top | 1 | ^(fr_jaguar_ebrc)$
+tank-lorraine-37l | File:Chernogolovka Military-Technical Museum 2013.01.06 71.jpg | Lorraine 37L | .5,.55 | top | 1 | ^(fr_lorraine_37l)$
+tank-panther | File:Bundesarchiv Bild 183-H26258, Panzer V "Panther".jpg | Panther | .5,.62 | top | 1 | ^(fr_pzkpfw_v_panther_dauphine)$
+tank-vbci | File:VBCI, nouvelles couleurs Armée de Terre (14 juillet 2021) (4).jpg | VBCI | .5,.55 | top | 1 | ^(fr_vbci)$
+tank-vextra-105 | File:VEXTRA TML 105.jpg | Vextra 105 | .5,.55 | top | 1 | ^(fr_vextra_105)$
+tank-osa-akm | File:ParkPatriot2015part8-28.jpg | Osa-AKM | .5,.5 | top | 1 | ^(germ_9a33bm3|il_9a33bm3|it_9a33bm3|uk_9a33bm2|ussr_9a33bm3)$
+tank-a7v-mephisto | File:Mephisto A7V in AWM front view.jpg | A7V Mephisto | .5,.55 | top | 1 | ^(germ_a7v)$
+tank-wirbelwind | File:Wirbelwind, CFB Borden, 1.jpg | Wirbelwind | .5,.55 | top | 1 | ^(germ_flakpanzer_iv_wirbelwind)$
+tank-jaguar-2 | File:Panzermuseum Munster 2010 0934.JPG | Jaguar 2 | .5,.55 | top | 1 | ^(germ_jaguar_2)$
+tank-jagdpanzer-iv | File:Panzermuseum Munster 2010 0449.JPG | Jagdpanzer IV | .5,.55 | top | 1 | ^(germ_jgdpz_iv_l48)$
+tank-panther-ii | File:Panther II US Army Armor & Cavalry Collection.jpg | Panther II | .5,.55 | top | 1 | ^(germ_panther_ii)$
+tank-panzerjager-i-in-north-africa | File:Bundesarchiv Bild 101I-782-0041-31, Nordafrika, Panzerjäger 1.jpg | Panzerjäger I in North Africa | .5,.55 | top | 1 | ^(germ_panzerjager_1)$
+tank-nashorn | File:Nashorn ‘131 red’ – Patriot Museum, Kubinka (26518901069).jpg | Nashorn | .6,.55 | top | 1 | ^(germ_panzerjager_nashorn)$
+tank-jagdtiger | File:Jagdtiger at Aberdeen proving grounds 2008.jpg | Jagdtiger | .5,.55 | top | 1 | ^(germ_panzerjager_tiger)$
+tank-pzh-2000 | File:Lithuanian PzH 2000 (2).jpg | PzH 2000 | .5,.55 | top | 1 | ^(germ_pzh_2000|it_pzh_2000)$
+tank-panzer-35-t | File:Panzer-35.jpg | Panzer 35(t) | .5,.55 | top | 1 | ^(germ_pzkpfw_35t|germ_pzkpfw_35t_romania_mare)$
+tank-panzer-38-t | File:Panzer 38(t) Ausf. S.jpg | Panzer 38(t) | .5,.55 | top | 1 | ^(germ_pzkpfw_38t_ausf_a)$
+tank-panzer-ii | File:Panzer II Saumur.JPG | Panzer II | .5,.55 | top | 1 | ^(germ_pzkpfw_ii_ausf_f)$
+tank-panzer-iii-f | File:PzKpfwIIIF.Saumur.000a1y8q.jpg | Panzer III F | .5,.55 | top | 1 | ^(germ_pzkpfw_iii_ausf_f)$
+tank-panzer-iv-with-the-long-gun | File:Panzermuseum Munster 2010 0128 b.jpg | Panzer IV with the long gun | .5,.55 | top | 1 | ^(germ_pzkpfw_iv_ausf_f2)$
+tank-maus | File:Maus 2025 b.jpg | Maus | .5,.55 | top | 1 | ^(germ_pzkpfw_maus)$
+tank-tiger-ii-in-france | File:Bundesarchiv Bild 101I-721-0398-21A, Frankreich, Panzer VI (Tiger II, Königstiger).jpg | Tiger II in France | .5,.55 | top | 1 | ^(germ_pzkpfw_vi_ausf_b_tiger_iih_sla)$
+tank-dicker-max | File:Dicker-max-snow.jpg | Dicker Max | .5,.55 | top | 1 | ^(germ_pzsfl_iva_dickermax)$
+tank-sturer-emil | File:VK30.01(H) “Sturer Emil” (37840913651).jpg | Sturer Emil | .42,.55 | top | 1 | ^(germ_pzsflk40_sturer_emil)$
+tank-brummbar | File:Sturmpanzer.Saumur.0008gkp7.jpg | Brummbär | .5,.55 | top | 1 | ^(germ_sturmpanzer_iv_brummbar)$
+tank-hunter-afv | File:Hunter AFV of the Singapore Army.jpg | Hunter AFV | .5,.55 | top | 1 | ^(il_hunter_afv)$
+tank-zsu-57-2 | File:ZSU-57-2 Hun 2010 02.jpg | ZSU-57-2 | .5,.55 | top | 1 | ^(il_zsu_57_2|it_zsu_57_2|sw_zsu_57_2|ussr_zsu_57_2)$
+tank-2s1-gvozdika | File:6742 - Moscow - Poklonnaya Hill - Tank.JPG | 2S1 Gvozdika | .5,.55 | top | 1 | ^(it_2s1|ussr_2s1)$
+tank-zrinyi-ii | File:40-43M Zrínyi II - Hungarian Assault gun (23946901978).jpg | Zrínyi II | .5,.55 | top | 1 | ^(it_40_43m_zrinyi_2)$
+tank-turan-i | File:Mátyásföld, Újszász utca 41-43. Magyar Királyi Honvéd gépkocsiszertár udvara, Turán típusú harckocsik. Fortepan 72260 crop.jpg | Turán I | .5,.55 | top | 1 | ^(it_40m_turan_1)$
+tank-l6-40 | File:Fiat L6 40 05.jpg | L6/40 | .5,.55 | top | 1 | ^(it_l6|it_l6_leone)$
+tank-m13-40 | File:Museum at El Alamein - Flickr - heatheronhertravels (9) (cropped).jpg | M13/40 | .5,.55 | top | 1 | ^(it_m13_40_serie_1|it_m13_40_serie_2|it_m13_40_serie_3)$
+tank-m14-41 | File:M14 slash 41 Bovington museum.jpg | M14/41 | .5,.55 | top | 1 | ^(it_m14_41|it_m14_41_47_40)$
+tank-m15-42 | File:M15-42-Saumur.0004yfcp.jpg | M15/42 | .5,.55 | top | 1 | ^(it_m15_42)$
+tank-m60 | File:M60 Patton Tank Fort Lewis Military Museum.jpg | M60 | .5,.5 | top | 1 | ^(us_m60)$
+tank-bmp-3 | File:Army2016demo-011.jpg | BMP-3 | .5,.55 | top | 1 | ^(ussr_bmp_3)$
+tank-harimau | File:Harimau Medium Tank, 13th Cavalry Battalion, Indonesian Army. 4.jpg | Harimau | .5,.55 | top | 1 | ^(jp_harimau)$
+tank-type-25-rcv | File:JGSDF Type 25 Reconnaissance Combat Vehicle (25-7001) left side view at Camp Fuji October 5, 2025.jpg | Type 25 RCV | .5,.55 | top | 1 | ^(jp_icv_prototype)$
+tank-m163-vads | File:M163 VADS.JPEG | M163 VADS | .5,.55 | top | 1 | ^(jp_m163_vulcan|us_m163_vulcan)$
+tank-type-3-chi-nu | File:Japanese Type 3 Chi-Nu tank 1.jpg | Type 3 Chi-Nu | .5,.55 | top | 1 | ^(jp_type_3_chi_nu)$
+tank-type-5-chi-ri | File:Chi-Ri.JPG | Type 5 Chi-Ri | .5,.55 | top | 1 | ^(jp_type_5_chi_ri)$
+tank-type-75-sph | File:JGSDF Type75 15HSP.jpg | Type 75 SPH | .5,.55 | top | 1 | ^(jp_type_75)$
+tank-type-87-rcv | File:JGSDF Type 87 Reconnaissance Vehicle(25-2669) right front view at JMSDF Maizuru Naval Base July 29, 2017 01.jpg | Type 87 RCV | .5,.55 | top | 1 | ^(jp_type_87_rcv|jp_type_87_rcv_prot)$
+tank-type-90 | File:Firing Type 90 tank.jpg | Type 90 | .4,.65 | top | 1 | ^(jp_type_90b_camo)$
+tank-type-98-ke-ni | File:Type 98A Ke-Ni.jpg | Type 98 Ke-Ni | .5,.55 | top | 1 | ^(jp_type_98_ke_ni)$
+tank-bt-42 | File:Bt42 parola 2.jpg | BT-42 | .5,.55 | top | 1 | ^(sw_bt_42)$
+tank-ikv-103 | File:19-58-27-1502989283 ikv-102-2.jpg | Ikv 103 | .5,.55 | top | 1 | ^(sw_ikv_103)$
+tank-pbv-301 | File:Pansarbandvagn 301 Revinge 2013-1 (cropped).jpg | Pbv 301 | .5,.55 | top | 1 | ^(sw_pbv_301)$
+tank-sav-m-43 | File:Stormartillerivagn m43 Strängnäs 12.08.11.JPG | Sav m/43 | .5,.55 | top | 1 | ^(sw_sav_m43_1944|sw_sav_m43_1946)$
+tank-strv-74 | File:Stridsvagn 74.jpg | Strv 74 | .5,.55 | top | 1 | ^(sw_strv_74)$
+tank-t-50 | File:T-50 in the Kubinka Museum.jpg | T-50 | .5,.55 | top | 1 | ^(sw_t_50_fin|ussr_t_50)$
+tank-tortoise | File:IWM-MH-9865-Tortoise.jpg | Tortoise | .5,.55 | top | 1 | ^(uk_a39_tortoise)$
+tank-a13-cruiser-mk-iva | File:British Tanks and Armoured Fighting Vehicles 1939-45 KID716.jpg | A13 Cruiser Mk IVA | .5,.55 | top | 1 | ^(uk_a_13_mk2)$
+tank-churchill-crocodile | File:Flamethrowers in Action, August 1944 TR2313.jpg | Churchill Crocodile, 1944 | .5,.55 | top | 1 | ^(uk_a_22f_mk_7_churchill_crocodile)$
+tank-ajax | File:AJAX, the Future Armoured Fighting Vehicle for the British Army MOD 45159441.jpg | Ajax | .5,.55 | top | 1 | ^(uk_ajax)$
+tank-as90 | File:AS90 (52931434897).jpg | AS90 | .5,.55 | top | 1 | ^(uk_as_90_mk_2)$
+tank-conqueror | File:Conqueror front-left 2017 Bovington.jpg | Conqueror | .5,.55 | top | 1 | ^(uk_conqueror_mk_2)$
+tank-crusader-iii | File:Crusader MkIII ‘T126272’ (36590905746).jpg | Crusader III | .5,.55 | top | 1 | ^(uk_crusader_mk_3)$
+tank-scimitar | File:Scimitar Light Tank MOD 45149231.jpg | Scimitar | .5,.55 | top | 1 | ^(uk_fv107_scimitar)$
+tank-olifant-mk-2 | File:Olifant Mk 2 Tank (9689832846).jpg | Olifant Mk 2 | .5,.55 | top | 1 | ^(uk_olifant_mk_2)$
+tank-stormer-hvm | File:Exercise MedMan in BATUS, Canada. Stormer Combat Vehicles MOD 45148088.jpg | Stormer HVM | .5,.55 | top | 1 | ^(uk_stormer_hvm)$
+tank-tog-ii | File:TOG 2 front-left 2017 Bovington.jpg | TOG II | .5,.55 | top | 1 | ^(uk_tog_2)$
+tank-vijayanta | File:Yoddhasthal Permanent Exhibition Southern command Indian Army Bhopal (80).jpg | Vijayanta | .5,.55 | top | 1 | ^(uk_vijayanta)$
+tank-expeditionary-fighting-vehicle | File:Expeditionary Fighting Vehicle.jpg | Expeditionary Fighting Vehicle | .5,.55 | top | 1 | ^(us_efv_p1)$
+tank-m3-gmc | File:Front left, M3 GMC, AHM, 2024-04-28.jpg | M3 GMC | .5,.55 | top | 1 | ^(us_halftrack_m3_75mm_gmc)$
+tank-m10-booker | File:M10 Booker at its unveiling June 2023 - 7.jpg | M10 Booker | .5,.55 | top | 1 | ^(us_m10_booker_late)$
+tank-m1128-stryker-mgs | File:Exercise Allied Spirit I, Day 5 150117-A-EM105-337.jpg | M1128 Stryker MGS | .5,.55 | top | 1 | ^(us_m1128_mgs)$
+tank-m247-sergeant-york | File:M247-sergeant-york-tn1.jpg | M247 Sergeant York | .5,.55 | top | 1 | ^(us_m247)$
+tank-m3-bradley | File:M3 Bradley Hohenfels (cropped).jpg | M3 Bradley | .5,.55 | top | 1 | ^(us_m3_bradley)$
+tank-m3-lee | File:AlfredPalmerM3tank1942b crop2.jpg | M3 Lee, 1942 | .5,.55 | top | 1 | ^(us_m3_lee|ussr_m3c)$
+tank-m551-sheridan | File:Yuma Proving Ground, Arizona (42188342504).jpg | M551 Sheridan | .5,.55 | top | 1 | ^(us_m551)$
+tank-m901-itv | File:M901 TOW missile vehicle (1985).JPEG | M901 ITV | .5,.55 | top | 1 | ^(us_m901_itv)$
+tank-t92 | File:T92.jpg | T92 | .5,.55 | top | 1 | ^(us_t92)$
+tank-xm800t | File:XM800T at Fort Knox.jpg | XM800T | .5,.55 | top | 1 | ^(us_xm_800t)$
+tank-2s25-sprut-sd | File:2008 Moscow Victory Day Parade (59-18).jpg | 2S25 Sprut-SD | .5,.55 | top | 1 | ^(ussr_2s25)$
+tank-nkl-26 | File:НКЛ-26.jpg | NKL-26 | .5,.55 | top | 1 | ^(ussr_aero_nkl_26)$
+tank-asu-57 | File:ASU-57 US Army Armor and Cavalry Collection.jpg | ASU-57 | .5,.55 | top | 1 | ^(ussr_asu_57)$
+tank-asu-85 | File:Skarżysko ASU-85 02.jpg | ASU-85 | .5,.55 | top | 1 | ^(ussr_asu_85)$
+tank-bmd-4 | File:2008 Moscow Victory Day Parade - BMD-4.jpg | BMD-4 | .5,.55 | top | 1 | ^(ussr_bmd_4)$
+tank-bmp-1 | File:BWP-1 Baltops 2016 0283.jpg | BMP-1 | .5,.55 | top | 1 | ^(ussr_bmp_1)$
+tank-bmpt-terminator | File:Tank support combat vehicle "Terminator".jpg | BMPT Terminator | .5,.55 | top | 1 | ^(ussr_bmpt)$
+tank-btr-90 | File:TB2015ExhibitionP1-21.jpg | BTR-90 | .5,.55 | top | 1 | ^(ussr_btr_90_2004)$
+tank-is-7 | File:IS-7 in the Kubinka Museum.jpg | IS-7 | .5,.55 | top | 1 | ^(ussr_is_7)$
+tank-it-1 | File:IT-1 tank in Patriot park.jpg | IT-1 | .5,.6 | top | 1 | ^(ussr_it_1)$
+tank-m53-59-praga | File:M53 Praga.jpg | M53/59 Praga | .5,.55 | top | 1 | ^(ussr_m53_59)$
+tank-object-120 | File:Object 120 in Kubinka.jpg | Object 120 | .5,.55 | top | 1 | ^(ussr_object_120)$
+tank-object-140 | File:Object 140.jpg | Object 140 | .5,.55 | top | 1 | ^(ussr_object_140)$
+tank-object-268 | File:Object 268.jpg | Object 268 | .5,.55 | top | 1 | ^(ussr_object_268)$
+tank-object-279 | File:Obj279.jpg | Object 279 | .5,.55 | top | 1 | ^(ussr_object_279)$
+tank-object-292 | File:Объект 292 – Kubinka Tank Museum (37944777522).jpg | Object 292 | .5,.55 | top | 1 | ^(ussr_object_292)$
+tank-object-416 | File:SU-100M in Kubinka.jpg | Object 416 | .5,.55 | top | 1 | ^(ussr_object_416)$
+tank-object-775 | File:Object 775 (on the basis of T-64).jpg | Object 775 | .5,.55 | top | 1 | ^(ussr_object_775)$
+tank-su-100p | File:Obeikt 105 (SU-100P) Prototype Assault Gun (23770928798).jpg | SU-100P | .5,.55 | top | 1 | ^(ussr_su_100p)$
+tank-su-152 | File:11-Heavy self propelled gun su 152-LMW.jpg | SU-152 | .5,.55 | top | 1 | ^(ussr_su_152)$
+tank-su-85 | File:SU-85 tank destroyer at the Muzeum Polskiej Techniki Wojskowej in Warsaw.jpg | SU-85 | .5,.55 | top | 1 | ^(ussr_su_85_1943)$
+tank-t-35 | File:P68l.jpg | T-35 | .5,.55 | top | 1 | ^(ussr_t_35)$
+tank-t-44 | File:T 44 in Linija Stalina (Belarus).jpg | T-44 | .5,.55 | top | 1 | ^(ussr_t_44|ussr_t_44_po)$
+tank-t-60 | File:T-60 ‘A - 2317’ - Patriot Museum, Kubinka (24524755458).jpg | T-60 | .5,.55 | top | 1 | ^(ussr_t_60_1941)$
+tank-t-70 | File:T-70, technical museum, Togliatti-1.jpg | T-70 | .5,.55 | top | 1 | ^(ussr_t_70_1942)$
+tank-zis-30 | File:UMMC Museum Complex 134.jpg | ZiS-30 | .5,.55 | top | 1 | ^(ussr_zis_30)$
+tank-zsu-37 | File:Soviet and Russian vehicles in Kubinka tank museum 330.jpg | ZSU-37 | .5,.55 | top | 1 | ^(ussr_zsu_37)$

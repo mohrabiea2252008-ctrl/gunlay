@@ -1,0 +1,731 @@
+[
+  {
+    "id": "air-first-jet",
+    "branch": "air",
+    "title": "Your first realistic air battle in a jet",
+    "summary": "You get one aircraft, but you can land it to repair and reload.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "What is different in realistic",
+        "body": [
+          "You fly the one aircraft you picked, and there’s no second one. Staying alive is worth more than any single kill. There’s no lead marker. Whether you see an enemy depends on where they’re in your view, on cloud and sun, and on your crew's eyesight skill."
+        ]
+      },
+      {
+        "title": "Before you take off",
+        "body": [
+          "These are default PC keys from the mouse-aim preset. Older accounts may differ, so check Controls."
+        ],
+        "steps": [
+          "Find these in Controls: countermeasures (Left Alt + E), missile lock (Left Alt + X), fire air-to-air missile (Left Alt + Left Ctrl), radar lock (Left Alt + F).",
+          "Read your card for the speed limit, flap limit and missiles.",
+          "Take the fuel you need for the battle, with some to get home. Spare fuel is weight in every turn."
+        ]
+      },
+      {
+        "title": "The first five minutes",
+        "body": [
+          "Most of your team flies the same way at the start. Use that. An enemy who chases a teammate is flying straight and looking elsewhere."
+        ],
+        "steps": [
+          "Hold W for full throttle, raise the gear with G and build speed before you climb.",
+          "Climb slightly off to one side of your team, close enough to help.",
+          "Look around every few seconds and open the map with M.",
+          "Pick someone who is already busy. Attack once, then leave towards your team."
+        ],
+        "avoid": "Don’t fly straight at the enemy team alone. You arrive first and every missile is for you.",
+        "scene": "climb-side"
+      },
+      {
+        "title": "Going home",
+        "body": [
+          "Landing is part of the battle. A repaired jet with full missiles is a second life."
+        ],
+        "steps": [
+          "Leave while you still have speed and countermeasures.",
+          "Check behind you before you slow down.",
+          "Reduce throttle, use the airbrake (H), then gear and flaps below their limits.",
+          "Touch down gently and stop on the runway. Wait until repair and reload are done."
+        ],
+        "avoid": "From battle rating 10.7, airfields are guarded by anti-air missile vehicles. Don’t follow an enemy to their runway.",
+        "scene": "fly-home"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-energy",
+    "branch": "air",
+    "title": "Energy, the fuel of a fight",
+    "summary": "You can swap speed for height and back again, so think before you use up either.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Speed and height",
+        "body": [
+          "Think of speed as money in your hand and height as money in the bank. Dive and height becomes speed. Climb and speed becomes height. The engine earns it back slowly. A hard turn spends it fast."
+        ],
+        "scene": "boom-zoom"
+      },
+      {
+        "title": "What costs you",
+        "body": [
+          "Pulling hard costs the most. Delta wings, the triangular kind on a MiG-21 or Mirage, turn sharply for a moment and lose speed very quickly."
+        ],
+        "steps": [
+          "Pull only as hard as you need to keep the target in view.",
+          "Bind the pitch down key if you fly with mouse aim. A light press softens the turn and saves speed.",
+          "After a hard turn, fly straight for a while with the nose slightly down."
+        ],
+        "avoid": "Don’t hold a full turn out of habit. If nobody is shooting at you, you’re paying for nothing.",
+        "scene": "keep-speed"
+      },
+      {
+        "title": "Who has more",
+        "body": [
+          "Before you attack, compare. Are they higher? Are they faster? Have they just turned hard? If you have more energy, you get to choose whether to attack, wait or leave. If you have less, they get to choose."
+        ],
+        "steps": [
+          "If you have more, attack and climb away again.",
+          "If it’s even, take one good shot and don’t stay.",
+          "If you have less, extend. That means flying away straight, nose a little low, until you’re fast again."
+        ],
+        "scene": "climb-side"
+      },
+      {
+        "title": "The speed where you fly best",
+        "body": [
+          "Every aircraft has a band where it handles well. For the Kfir Canard it is 700 to 1,100 km/h. Yours is different. Find it in a test flight. Turn at several speeds and notice where the nose moves quickly and the speed doesn’t collapse."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-dogfight",
+    "branch": "air",
+    "title": "How to dogfight",
+    "summary": "When to turn, how to make them fly past you, and which fights to skip.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Ask first whether to turn at all",
+        "body": [
+          "A turning fight ties you to one spot and burns your speed. A third aircraft then finds an easy target."
+        ],
+        "steps": [
+          "Compare turn time. Lower is better.",
+          "Look for their friends. If there’s a second enemy near, leave.",
+          "Check your height. Without room below you, you can’t dive out."
+        ],
+        "avoid": "Don’t turn with an aircraft that’s built for it. Keep your speed and come back later.",
+        "scene": "one-pass"
+      },
+      {
+        "title": "Winning the turn",
+        "body": [
+          "The aim is to point your nose at the enemy before they can point theirs at you. Pulling harder than your wings can hold makes you slower and wider."
+        ],
+        "steps": [
+          "Start the turn when you pass each other, not a second later.",
+          "Ease off when the speed drops quickly, then pull again.",
+          "Turn a little up when you’re too fast, a little down when you’re too slow.",
+          "Use combat flaps (F) only below their speed limit. They help the turn and cost speed."
+        ],
+        "scene": "dogfight-turn"
+      },
+      {
+        "title": "The enemy is behind you: make them overshoot",
+        "body": [
+          "An overshoot is when the attacker flies past you because they’re too fast. Then they’re in front of your guns."
+        ],
+        "steps": [
+          "Break hard towards the side they come from.",
+          "Cut the throttle and open the airbrake (H) only when they’re close and clearly faster.",
+          "Roll back behind them as they pass, close the airbrake and go to full throttle."
+        ],
+        "avoid": "Don’t slow down while they’re still far away. You become a slow target for a missile."
+      },
+      {
+        "title": "Scissors",
+        "body": [
+          "Scissors happen when two aircraft weave across each other, both trying to end up behind. The one who can fly slower and roll faster wins."
+        ],
+        "steps": [
+          "Reverse your turn each time they cross behind you.",
+          "Keep the nose up a little to slow your forward movement.",
+          "Leave with a dive after two or three crossings if you aren’t gaining."
+        ],
+        "avoid": "Don’t enter scissors in a heavy jet or a delta wing. You run out of speed first.",
+        "scene": "keep-speed"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-boom-zoom",
+    "branch": "air",
+    "title": "Boom and zoom",
+    "summary": "Dive, fire one burst and get away before they can shoot back.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Set it up",
+        "body": [
+          "Boom and zoom means diving from above, firing once and using the speed to get away. It suits fast aircraft that turn badly."
+        ],
+        "steps": [
+          "Climb to the side of the battle.",
+          "Look for a target below that’s busy or trails behind its group.",
+          "Help a teammate under attack before you hunt the easiest kill."
+        ],
+        "scene": "climb-side"
+      },
+      {
+        "title": "The attack",
+        "body": [
+          "A steep dive gives more speed for the escape and less time to aim."
+        ],
+        "steps": [
+          "Roll over and dive so that you arrive from behind and above.",
+          "Hold fire until you’re close. Early shots only warn them.",
+          "Fire one short burst. If you miss, don’t follow them into a turn."
+        ],
+        "scene": "boom-zoom"
+      },
+      {
+        "title": "The way out",
+        "body": [
+          "The exit is where most people die. A steep climb right after the attack spends all the speed you just won and leaves you hanging in front of the enemy."
+        ],
+        "steps": [
+          "Keep the shallow dive for a moment.",
+          "Level out and fly straight away.",
+          "Climb gently once they’re far behind, then turn back."
+        ],
+        "avoid": "Don’t chase a target down to the ground unless your aircraft dives well and has a high speed limit.",
+        "scene": "one-pass"
+      },
+      {
+        "title": "When it goes wrong",
+        "body": [
+          "If the enemy turns towards you early, take a quick shot or none, and pass. If they climb at you, they get slow. Pull away and come back from above. If somebody is above you, you’re now the target. Leave first and climb later."
+        ],
+        "scene": "keep-speed"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-read-card",
+    "branch": "air",
+    "title": "Pick a fight your aircraft wins",
+    "summary": "What turn time, climb and wing loading tell you before the battle starts.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "The numbers that matter",
+        "body": [
+          "Turn time is the seconds for a full circle. Lower turns better. Climb is height gained each second. Higher gives you the first choice of target. Wing loading is weight per square metre of wing. Lower usually means a tighter turn. Maximum speed is measured at one stated height."
+        ]
+      },
+      {
+        "title": "Turn numbers into a plan",
+        "body": [
+          "The same number is good or bad only next to the enemy's number."
+        ],
+        "steps": [
+          "Better turn time than theirs: get close and turn, starting with speed.",
+          "Better climb: go above them and stay there.",
+          "Faster but worse in the turn: boom and zoom.",
+          "Worse in all three: use missiles from surprise, stay near your team and attack busy enemies."
+        ],
+        "scene": "dogfight-turn"
+      },
+      {
+        "title": "Limits on the card",
+        "body": [
+          "The card also lists the airspeed limit, the Mach limit and separate limits for flaps and gear. Above them, parts break off."
+        ],
+        "steps": [
+          "Note your speed limit before you plan any dive.",
+          "Keep a margin of speed below it, because a dive keeps adding speed after you notice."
+        ],
+        "avoid": "Don’t trust the card alone. It shows a clean number, and you may be carrying bombs."
+      },
+      {
+        "title": "Two aircraft, two answers",
+        "body": [
+          "The J9 Early turns very well and is a little slow for its rating. Enter from above, so that you have speed to turn with. The MiG-21S accelerates hard and loses speed in turns. Its guide advises one surprise attack and no second try."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-heat-missiles",
+    "branch": "air",
+    "title": "Heat-seeking missiles and flares",
+    "summary": "How to get a hit, and how to be the one who gets away.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "How they see",
+        "body": [
+          "A heat-seeking missile (IR missile) follows the hot parts of an aircraft. Older ones need to see the exhaust from behind. All-aspect ones can also lock from the front. They need no radar, so your radar warning receiver stays silent."
+        ]
+      },
+      {
+        "title": "Getting a hit",
+        "body": [
+          "Surprise is worth more than range. With the AIM-9G, fire from 3 to 4 km at somebody who hasn’t noticed."
+        ],
+        "steps": [
+          "Get behind them and close the distance.",
+          "Press Left Alt + X and hold the target in the seeker circle until it locks.",
+          "Wait until they fly straight or have just finished a turn.",
+          "Fire with Left Alt + Left Ctrl, then look around for their friends."
+        ],
+        "avoid": "Don’t fire at the edge of the range at a turning target. The missile runs out of speed first."
+      },
+      {
+        "title": "Surviving one",
+        "body": [
+          "A flare is a burning decoy that’s hotter than you. It works best when the missile is still far away and your engine isn’t at its hottest."
+        ],
+        "steps": [
+          "Drop two or three flares with Left Alt + E as soon as you see the launch.",
+          "Come out of afterburner at the same time.",
+          "Turn sharply, so that you leave the seeker's view and the flare stays in it.",
+          "Look back. If it still follows, repeat."
+        ],
+        "avoid": "Don’t pour out one long stream of flares. The trail can lead the missile to you, and then you’re empty.",
+        "scene": "drop-flares"
+      },
+      {
+        "title": "Missiles that ignore flares",
+        "body": [
+          "Newer missiles have flare resistance, called IRCCM in the game. Flares alone may fail, so the turn matters more. From far away, weave gently and keep your speed. The missile has to fly a longer path. Close up, combine a hard turn with a roll."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-radar-missiles",
+    "branch": "air",
+    "title": "Radar missiles: launch, notch, stay low",
+    "summary": "Fire from far away, and break the lock when somebody fires at you.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Two kinds",
+        "body": [
+          "A semi-active missile (SARH) follows the reflection of your radar. You must keep the lock until it hits. An active missile (ARH) switches on its own small radar near the end. You can turn away earlier, and so can the enemy. The radar warning receiver (RWR) shows who is looking at you."
+        ]
+      },
+      {
+        "title": "Your shot",
+        "body": [
+          "Track while scan (TWS) follows targets while the radar keeps searching, and it doesn’t set off a lock warning. Semi-active missiles still need a full lock."
+        ],
+        "steps": [
+          "Climb and gain speed first. A missile fired high and fast flies further.",
+          "Lock with Left Alt + F. For close fights, Left Alt + W switches to the short-range mode.",
+          "Fire with the target coming towards you.",
+          "Turn partly aside after launch and keep the target inside the radar's view."
+        ],
+        "avoid": "Don’t stare at the radar screen. Look outside after each launch.",
+        "scene": "bvr-launch"
+      },
+      {
+        "title": "Notching",
+        "body": [
+          "Most jet radars here are pulse-Doppler. They find you by how fast you come closer or move away. Fly straight across and you fade into the ground behind you."
+        ],
+        "steps": [
+          "Read the direction of the threat on the RWR.",
+          "Turn until it’s exactly at your 3 or 9 o'clock.",
+          "Go lower while you turn, so that the ground is behind you.",
+          "Drop chaff in single shots. It’s a cloud of metal strips the radar may follow.",
+          "Against an active missile, put the missile itself at your side. The aircraft that fired it no longer matters."
+        ],
+        "avoid": "Notching does little against older pulse radars. Go down to the ground clutter there, or turn hard.",
+        "scene": "notch"
+      },
+      {
+        "title": "Staying low",
+        "body": [
+          "Close to the surface, radar reflections confuse radar missiles from aircraft. The game calls it multipath. It gives no protection against ground-based anti-air. For those, put a hill between you. Head-on at low height, point the nose down for a moment. The missile aims at a point below the ground."
+        ],
+        "avoid": "Don’t rely on low flight alone. Turn across the missile as well, and mind the trees.",
+        "scene": "bvr-low"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-gunnery",
+    "branch": "air",
+    "title": "Leading a target with guns",
+    "summary": "Get close, aim ahead of them and fire short bursts.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Why you miss",
+        "body": [
+          "Shells need time to arrive. In that time the target moves. Lead is the distance you aim in front of it. Realistic battles show no lead marker, so you learn it by eye. Many jets carry a radar gunsight that helps when the radar has a lock."
+        ]
+      },
+      {
+        "title": "How to aim",
+        "body": [
+          "Side-on targets need the most lead. A target flying straight away from you needs almost none."
+        ],
+        "steps": [
+          "Get close first. Lead shrinks with distance.",
+          "Match their turn, so that they stand still in your view.",
+          "Aim ahead along the direction of their nose.",
+          "Fire a short burst, watch the tracers and correct.",
+          "Pull through them if you were ahead, wait if you were behind."
+        ],
+        "avoid": "Don’t hold the trigger. Jet guns empty in seconds and overheat.",
+        "scene": "lead"
+      },
+      {
+        "title": "Head-on passes",
+        "body": [
+          "Both of you can hit in a head-on. It’s a coin toss, and your one life is the stake."
+        ],
+        "steps": [
+          "Fire early and briefly.",
+          "Break away to one side well before you meet."
+        ],
+        "avoid": "Don’t stay in a head-on against an attacker with a big gun."
+      },
+      {
+        "title": "Ten minutes of practice",
+        "body": [
+          "Use a test flight before you take a new gun into battle."
+        ],
+        "steps": [
+          "Fire at fixed targets first, from far and from near, and watch how the shells drop.",
+          "Count how long the gun fires before it’s empty.",
+          "Change to a belt with tracers while you learn, then to the one with the best damage."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-stock-grind",
+    "branch": "air",
+    "title": "Grinding a stock jet",
+    "summary": "How to help your team when you have no flares and no missiles yet.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What stock means",
+        "body": [
+          "Stock is the aircraft without its researched parts. Some jets start without missiles or countermeasures, and some, such as the MiG-21S, never get countermeasures at all. You research parts by playing that aircraft, so every battle you survive for longer helps."
+        ]
+      },
+      {
+        "title": "What to research first",
+        "body": [
+          "Take the parts that keep you alive, then the ones that earn points, then speed."
+        ],
+        "steps": [
+          "Countermeasures, if the aircraft has them.",
+          "The first air-to-air missile.",
+          "Bombs that are enough for a base, if you fly attack runs.",
+          "Engine and airframe parts."
+        ],
+        "avoid": "Don’t spread research over many parts at once. One finished part helps, five half-done parts don’t."
+      },
+      {
+        "title": "Without missiles",
+        "body": [
+          "Go after people who are already busy with someone else."
+        ],
+        "steps": [
+          "Fly behind and slightly above your team.",
+          "Look for an enemy who turns with a teammate, is low on speed, or flies home.",
+          "Attack from behind and below, where they don’t look.",
+          "Fire once and leave."
+        ],
+        "scene": "boom-zoom"
+      },
+      {
+        "title": "Without flares",
+        "body": [
+          "A heat-seeking missile has to be avoided before it’s launched. Know which enemies carry which missile."
+        ],
+        "steps": [
+          "Keep the map in view and stay out of the front of enemy jets.",
+          "Come out of afterburner when an enemy gets behind you.",
+          "Turn hard across the missile and add a roll if it’s an early type."
+        ],
+        "avoid": "Don’t fly high and alone in a hot jet. Everyone sees you, and you have no answer.",
+        "scene": "drop-flares"
+      },
+      {
+        "title": "Points without a dogfight",
+        "body": [
+          "Bombing bases gives steady research. Go early, from the side, and drop everything in one pass. Read the bomber guide for the approach. After the drop, run for your airfield and reload."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-cas",
+    "branch": "air",
+    "title": "Close air support in a tank battle",
+    "summary": "When to spawn a plane, what to carry, and how to leave again.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "When to take off",
+        "body": [
+          "In realistic ground battles you buy every vehicle with spawn points, earned by captures, hits and kills."
+        ],
+        "steps": [
+          "Earn points in a tank first and capture something.",
+          "Check whether your team holds the points. If not, bring another tank.",
+          "Look at the spawn screen for the price with and without bombs.",
+          "Spawn when enemy anti-air has just been destroyed."
+        ],
+        "avoid": "Don’t spend everything on one plane. Keep enough points for a tank afterwards."
+      },
+      {
+        "title": "The map is bigger than you think",
+        "body": [
+          "The tank battlefield is a small square inside a much larger air map. Airfields and air spawns lie far outside it."
+        ],
+        "steps": [
+          "Circle outside the battlefield first and gain height or hide behind hills.",
+          "Find where the tracers and missiles come from.",
+          "Choose a way in with a hill on it and a different way out."
+        ]
+      },
+      {
+        "title": "The attack",
+        "body": [
+          "Bombs suit parked groups. Rockets need a short distance and a steady hand. Guided weapons let you stay further away."
+        ],
+        "steps": [
+          "Pick one target before you start the dive.",
+          "Line up early and keep the wings level.",
+          "Use the aim point if your aircraft shows one (CCIP).",
+          "Drop with Space, level out low and turn behind a hill.",
+          "Set a short bomb delay for low drops, so that you don’t blow yourself up."
+        ],
+        "avoid": "Don’t come back over the same target from the same side. The gunner is waiting now.",
+        "scene": "cas-dive"
+      },
+      {
+        "title": "Guided weapons",
+        "body": [
+          "A TV or thermal missile locks onto the target and needs no more help. A laser-guided weapon needs your targeting pod on the target until it hits."
+        ],
+        "steps": [
+          "Point the targeting camera at the area while you’re still far away.",
+          "Lock air-to-ground weapons with Left Alt + C. Launch with Space.",
+          "Hit anti-air first, tanks after.",
+          "Turn away as soon as the weapon allows it."
+        ],
+        "scene": "one-pass"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-helicopter",
+    "branch": "air",
+    "title": "Flying a helicopter",
+    "summary": "How to pop up, fire and get back into cover.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Hovering and moving",
+        "body": [
+          "W and S change the lift, called collective. The mouse steers. H switches hover mode, which holds the helicopter still. Hover settles faster if you slow down first."
+        ],
+        "steps": [
+          "Take off gently and let the rotor keep its speed.",
+          "Lower the collective to about 60% for good control at low speed.",
+          "If you sink fast after cutting lift, slide sideways to get out of your own downwash."
+        ]
+      },
+      {
+        "title": "Leave the landing pad",
+        "body": [
+          "Enemy pilots know where the pads are and look there first. The pad rearms and repairs you, and that’s all it’s for."
+        ],
+        "steps": [
+          "Fly away at treetop height.",
+          "Use hills all the way to your firing position.",
+          "Come back when you’re empty, from a different direction."
+        ],
+        "avoid": "Don’t hover over the pad and shoot from there."
+      },
+      {
+        "title": "Pop up, fire, drop",
+        "body": [
+          "Anti-air needs a clear line to you. Give it that line for as few seconds as you can."
+        ],
+        "steps": [
+          "Stop behind a hill or a building with the target area on the other side.",
+          "Look over the top with the outside view first.",
+          "Rise until the sight sees the target, and stabilise the sight with F.",
+          "Fire with Space and guide the missile to the hit.",
+          "Drop straight down and move before you rise again."
+        ],
+        "avoid": "Don’t stay up for a second missile when something is already flying at you.",
+        "scene": "heli-popup"
+      },
+      {
+        "title": "Which missile, which risk",
+        "body": [
+          "Wire and beam-guided missiles need you in view until they hit. Laser missiles can be fired from cover. Rise and point the laser just before the hit. Fire-and-forget missiles let you drop at once. Against gun-only anti-air, a wiki guide suggests 2.5 to 3.5 km and a constant small sway."
+        ],
+        "scene": "heli-missile-hold"
+      },
+      {
+        "title": "Staying alive",
+        "body": [
+          "With rockets you need to surprise them. Come in low from behind, fire short bursts and leave low."
+        ],
+        "steps": [
+          "Drop behind cover when the radar warning sounds.",
+          "Use countermeasures with Left Alt + E.",
+          "Watch the sky. A jet is a bigger danger than most tanks."
+        ],
+        "scene": "drop-flares"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-counter-cas",
+    "branch": "air",
+    "title": "Countering helicopters and attack planes",
+    "summary": "How to keep enemy aircraft off your tanks.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Take the right plane",
+        "body": [
+          "Load only air-to-air missiles and leave the bombs at home. The game then counts you as anti-air, a separate group from strike planes when it prices your next aircraft."
+        ],
+        "steps": [
+          "Spawn when enemy planes are up, or just before you expect them.",
+          "Gain speed and height outside the battlefield.",
+          "Stay near your own anti-air, so that a chase ends over friendly guns."
+        ],
+        "avoid": "Don’t circle over the enemy's side. Their anti-air shoots at you first."
+      },
+      {
+        "title": "Catching an attack plane",
+        "body": [
+          "A pilot in a bombing run flies straight and looks at the ground."
+        ],
+        "steps": [
+          "Watch the lanes between the enemy air spawn and the battlefield.",
+          "Attack before they drop, from behind and slightly above.",
+          "If they’re already diving, wait for them to pull out. They’re slow and predictable there.",
+          "Force them to turn. With bombs on they turn badly, and they may drop the load to live."
+        ],
+        "scene": "one-pass"
+      },
+      {
+        "title": "Finding a helicopter",
+        "body": [
+          "Look just outside the battlefield, behind the first hills, and near the landing pads. A helicopter waits low and still."
+        ],
+        "steps": [
+          "Expect flares, and jammers on some types.",
+          "Keep your speed. Many helicopters carry air-to-air missiles."
+        ],
+        "avoid": "Don’t slow down to aim. A hovering helicopter turns faster than you."
+      },
+      {
+        "title": "The gun pass",
+        "body": [
+          "Flares do nothing against guns, so use them when missiles fail."
+        ],
+        "steps": [
+          "Approach low with a hill behind you, then rise.",
+          "Aim a little above it, because the shells drop.",
+          "Fire one burst and fly past. Don’t circle it.",
+          "Come back from another side."
+        ],
+        "scene": "lead"
+      },
+      {
+        "title": "From the ground",
+        "body": [
+          "If you have no plane, tanks can help. Park a machine gun near cover, call the direction to the team, and move after every shot. An anti-air vehicle should hide first and open fire when the target can no longer turn away."
+        ],
+        "scene": "anti-air"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-bombers",
+    "branch": "air",
+    "title": "Flying bombers",
+    "summary": "How to reach a base without being caught, drop your bombs and get home.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Your job",
+        "body": [
+          "In realistic air battles, bases are marked on the map. Destroying one earns points and research. Ground targets give smaller, steadier rewards. You’re slow and everyone wants you. Plan the way out before the way in."
+        ]
+      },
+      {
+        "title": "What to load",
+        "body": [
+          "How many bombs a base needs depends on the battle. Examples: two 2,000 lb and one 500 lb bomb in a Kfir, two of each in an A-10A."
+        ],
+        "steps": [
+          "Take enough for one base, or clearly enough for two.",
+          "Set a delay of a few seconds for low drops."
+        ],
+        "avoid": "Don’t carry half a load for a base. It leaves the kill to someone else."
+      },
+      {
+        "title": "The run",
+        "body": [
+          "A straight line from spawn to base is where fighters wait."
+        ],
+        "steps": [
+          "Swing out to the side of your team first.",
+          "Choose a base nobody else is flying to, and say so in chat.",
+          "Propeller bombers: line up early and use the bomb sight (F7).",
+          "Jets with CCRP, a computer that times the drop: hold the bomb button and follow the line.",
+          "Turn for home the moment the bombs are gone."
+        ],
+        "avoid": "Don’t watch the bombs fall. Look behind you.",
+        "scene": "cas-dive"
+      },
+      {
+        "title": "When a fighter comes",
+        "body": [],
+        "steps": [
+          "Drop the bombs if they catch you before the target.",
+          "Heavy bombers: fly gentle turns, so that several gunners can fire at them.",
+          "Fast bombers: dive a little, fly straight and lead them to your team.",
+          "Land, repair and take a new load."
+        ],
+        "avoid": "Don’t dogfight with bombs under the wings.",
+        "scene": "keep-speed"
+      }
+    ],
+    "sources": []
+  }
+]

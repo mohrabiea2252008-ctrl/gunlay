@@ -1,0 +1,430 @@
+[
+  {
+    "id": "ships-first-battle",
+    "branch": "ships",
+    "title": "Your first naval battle",
+    "summary": "Find cover, lock a target, and keep moving.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "How it works",
+        "body": [
+          "Teams usually fight over zones on the water. Read the task at the top of the screen, because missions differ. Arcade gives more help with aiming. Realistic hides enemy markers and leaves range correction to you. You can bring another ship after a loss, so one sinking doesn’t end the battle."
+        ]
+      },
+      {
+        "title": "Your keys",
+        "body": [
+          "Default PC keys. Check Controls if yours differ. W and S set the engine and stay where you put them. A and D steer. B stops the ship. Left Shift opens the sight. X locks a target. Space launches torpedoes. G makes smoke. O shows your damage."
+        ]
+      },
+      {
+        "title": "The first ten minutes",
+        "body": [
+          "Use islands as cover. Everybody can see a ship in the open."
+        ],
+        "steps": [
+          "Open the map with M and find the nearest zone and the nearest island.",
+          "Sail behind the island, at an angle to the enemy.",
+          "Lock a target with X and wait for the range.",
+          "Fire one gun or one turret, watch the splash, correct, then fire everything.",
+          "Change speed or course after each salvo."
+        ],
+        "avoid": "Don’t stop in open water. A still ship needs no lead.",
+        "scene": "ship-range-first"
+      },
+      {
+        "title": "What else is out there",
+        "body": [
+          "Aircraft arrive once players have earned the points."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "ships-classes",
+    "branch": "ships",
+    "title": "Boats, destroyers, cruisers and battleships",
+    "summary": "What each class is good at, and what to stay away from.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Boats",
+        "body": [
+          "Boats are small, quick and thin. A few hits will sink one, so stay fast and stay close to islands."
+        ],
+        "steps": [
+          "Fight other boats at close range with automatic guns.",
+          "Aim at the hull and the crew areas.",
+          "Slip into zones while bigger ships shoot at each other.",
+          "Use torpedoes from behind an island."
+        ],
+        "avoid": "Don’t cross open water in front of a destroyer.",
+        "scene": "turn-between-salvos"
+      },
+      {
+        "title": "Destroyers",
+        "body": [
+          "Destroyers have fast guns, torpedoes and hardly any armour. You win by hitting first and hitting often."
+        ],
+        "steps": [
+          "Fight from the edge of cover and leave when two ships look at you.",
+          "Smoke with G and turn inside it.",
+          "Save torpedoes for a large ship near an island."
+        ],
+        "avoid": "Don’t trade salvos with a cruiser in the open."
+      },
+      {
+        "title": "Cruisers",
+        "body": [
+          "Cruisers beat anything smaller and can take a few hits. Stay at middle distance and protect the zone."
+        ],
+        "steps": [
+          "Hunt destroyers first.",
+          "Set fires on battleships and stay at an angle.",
+          "Move back before the heavy ships find your range."
+        ]
+      },
+      {
+        "title": "Battleships",
+        "body": [
+          "Battleships have the largest guns, but they turn and reload slowly. Make every salvo count, and think ahead about where you point the ship."
+        ],
+        "steps": [
+          "Plan each turn early. A battleship such as Marat answers the rudder slowly.",
+          "Look for other battleships and cruisers. Let secondaries deal with small ships.",
+          "Watch the sky, because deck armour is thin on many older ships.",
+          "Stay near friends with strong anti-air."
+        ],
+        "avoid": "Don’t go first into a narrow bay. There’s no room to turn round in there, and torpedoes will find you.",
+        "scene": "comb-torpedoes"
+      },
+      {
+        "title": "Which shell for whom",
+        "body": [
+          "HE is explosive, for boats and thin parts. SAP goes through light armour and bursts inside, for destroyers and cruisers. AP is for thick armour, so for battleships. Compare the numbers on your own shells, since ships differ."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "ships-aiming",
+    "branch": "ships",
+    "title": "Aiming with lead and range",
+    "summary": "How to correct your aim sideways and for distance.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What the sight tells you",
+        "body": [
+          "Lock a target with X. Your crew measures the distance and a marker shows the sideways lead. In realistic, the measured range is updated from time to time and carries an error. You correct the rest by watching splashes."
+        ]
+      },
+      {
+        "title": "One salvo, step by step",
+        "body": [
+          "Learn this rhythm in a test sail before you need it."
+        ],
+        "steps": [
+          "Lock the target and wait until the range is ready.",
+          "Set the distance with the range control. Check Controls for its binding.",
+          "Put the sight on the lead marker.",
+          "Fire one turret and watch.",
+          "Splashes in front of the target: more range. Behind it: less range.",
+          "Splashes ahead of the bow: less lead. Behind the stern: more lead.",
+          "When it fits, fire everything."
+        ],
+        "avoid": "Don’t fire a full salvo as the first test. You then wait a whole reload with nothing learned.",
+        "scene": "ship-range-first"
+      },
+      {
+        "title": "Where to hit",
+        "body": [
+          "Low on the hull near the waterline causes flooding. Magazines, where the ammunition is stored, end a ship if they’re destroyed."
+        ],
+        "steps": [
+          "Boats: anywhere on the hull.",
+          "Destroyers and cruisers: the hull below the turrets.",
+          "Battleships: side armour with AP when they show their side. Otherwise the superstructure with HE to start fires."
+        ]
+      },
+      {
+        "title": "When they change course",
+        "body": [
+          "A ship keeps moving for a while after the rudder turns. The bow swings first."
+        ],
+        "steps": [
+          "Watch the wake and the bow for the start of a turn.",
+          "Pause one salvo, then start again with one turret.",
+          "Fire when they have just finished a turn, because they now sail straight."
+        ],
+        "avoid": "Don’t fire over an island with flat-shooting guns. The shells hit the rock.",
+        "scene": "lead"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "ships-angle",
+    "branch": "ships",
+    "title": "Show your side or your bow",
+    "summary": "Side-on you fire more guns, bow-on you’re harder to hit. Here’s when to do which.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "The trade",
+        "body": [
+          "Side-on (broadside), all main turrets can fire, and you’re the longest and easiest target. Bow-on, you’re narrow, and only the front turrets fire. Between the two lies the angle you want: just enough side to open the rear turrets."
+        ],
+        "scene": "ship-broadside"
+      },
+      {
+        "title": "Find your angle",
+        "body": [
+          "Each ship has its own firing arcs. Some need only a small turn for a full salvo. On others the middle turrets need nearly the whole side."
+        ],
+        "steps": [
+          "Go on a test sail and aim at a fixed point.",
+          "Turn slowly until the last turret can fire.",
+          "Remember that angle. It’s your fighting angle."
+        ]
+      },
+      {
+        "title": "Fight with it",
+        "body": [
+          "Slanted armour is harder to get through, and shells that would hit your side have further to go."
+        ],
+        "steps": [
+          "Fire the full salvo, then turn the bow back towards them.",
+          "Turn out again when the guns are nearly loaded.",
+          "Watch their guns. Turn in when they fire."
+        ],
+        "avoid": "Don’t turn your whole side to a battleship to run away. Go backwards or get behind an island first.",
+        "scene": "turn-between-salvos"
+      },
+      {
+        "title": "When angle doesn’t help",
+        "body": [
+          "Very large shells go through thin bow plating too, and some ships keep magazines near the ends. With the 36 cm guns, aim shots into the bow or stern against several ships. Against more than one enemy you show your side to somebody. Move until an island covers one of them."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "ships-torpedoes",
+    "branch": "ships",
+    "title": "Torpedoes",
+    "summary": "They hit hard but they’re slow, so use them where nobody can turn away.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Before the battle",
+        "body": [
+          "A torpedo card shows speed, range and warhead. A slow torpedo needs more lead and gives more warning."
+        ],
+        "steps": [
+          "Check the range. A torpedo that runs out sinks.",
+          "Set the depth. About 1 metre for destroyers and cruisers, about 4 metres for battleships."
+        ]
+      },
+      {
+        "title": "The launch",
+        "body": [
+          "Community guides advise about 1 km or less. From further away, the target has time to see the track."
+        ],
+        "steps": [
+          "Come out from behind an island or smoke.",
+          "Hold the torpedo sight (Q) and aim ahead of the target.",
+          "Launch with Space, one after another, with a small turn between them.",
+          "Go back into cover straight away."
+        ],
+        "avoid": "Don’t launch past a friendly ship. They’ll hit your team too."
+      },
+      {
+        "title": "Where to aim",
+        "body": [
+          "Bow and stern are often less protected against torpedoes than the middle. In port attacks, nets stop torpedoes."
+        ]
+      },
+      {
+        "title": "When they come at you",
+        "body": [
+          "The game warns you about torpedoes in the water, and your own launches are shown on the map."
+        ],
+        "steps": [
+          "Turn your bow or stern towards the tracks to be narrow.",
+          "Change speed at the same time.",
+          "In a slow ship, plan this early. It turns late."
+        ],
+        "avoid": "Don’t sail a straight line at a steady speed past an island.",
+        "scene": "comb-torpedoes"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "ships-anti-air",
+    "branch": "ships",
+    "title": "Shooting down aircraft from a ship",
+    "summary": "Let the crew shoot, choose the target, and turn at the right moment.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Who does the shooting",
+        "body": [
+          "Your anti-aircraft guns fire on their own at planes in reach. Crew skill makes them better. You can also choose the target or take the guns yourself."
+        ],
+        "steps": [
+          "Hold X and press 3 with a plane under the sight to choose it for the anti-aircraft guns.",
+          "X with 1 or 2 does the same for main and secondary guns.",
+          "Take control yourself when one plane comes straight at you."
+        ]
+      },
+      {
+        "title": "Aiming by hand",
+        "body": [
+          "Lead is larger than against ships. A plane crossing your view is much harder than one flying at you."
+        ],
+        "steps": [
+          "Aim in front of the nose, more the further away the plane is.",
+          "Fire a longer burst and let them fly into it.",
+          "Shoot at the one that attacks you or your neighbour. Ignore those that fly away."
+        ],
+        "scene": "anti-air"
+      },
+      {
+        "title": "Dodge the attack",
+        "body": [
+          "Bombers need you to sail straight for the last few seconds."
+        ],
+        "steps": [
+          "Against dive bombers: turn hard when they begin the dive.",
+          "Against torpedo bombers: turn the bow towards the torpedoes when they drop.",
+          "Keep moving. Speed makes both harder."
+        ],
+        "avoid": "Don’t turn too early. The pilot sees it and corrects.",
+        "scene": "turn-between-salvos"
+      },
+      {
+        "title": "Stay near other ships",
+        "body": [
+          "A lone ship with little anti-air is what a torpedo pilot looks for. Two or three ships close together cover each other. Keep some distance between you, so that one torpedo salvo can’t hit both."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "ships-damage",
+    "branch": "ships",
+    "title": "Keeping afloat",
+    "summary": "Whether to deal with fire, water or repairs first.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What sinks you",
+        "body": [
+          "Fire kills crew over time. Water takes away buoyancy until the ship goes down. Dead crew doesn’t come back during the battle. A black compartment on the damage view (O) has lost everybody inside."
+        ]
+      },
+      {
+        "title": "Damage control",
+        "body": [
+          "Fire fighting, repair and pumping now start on their own after damage. You choose the order, and the first task gets the most attention. Three presets hold an order each."
+        ],
+        "steps": [
+          "Before the battle, set up the three presets.",
+          "One with fire first, one with pumping first, one with repair first.",
+          "Switch when the picture changes."
+        ],
+        "avoid": "Don’t leave it on repair while the ship burns."
+      },
+      {
+        "title": "Which first",
+        "body": [
+          "This order works in most cases."
+        ],
+        "steps": [
+          "Fire, above all near ammunition.",
+          "Water, if you’re leaning over or getting lower.",
+          "Guns and steering last."
+        ]
+      },
+      {
+        "title": "Holes and pumps",
+        "body": [
+          "The crew first closes the hole, then pumps the water out. Damaged pumps make that slower. Very large holes can’t be closed."
+        ],
+        "steps": [
+          "Slow down with a hole in the bow.",
+          "Get behind an island before you do anything else.",
+          "Make smoke with G if there’s no island."
+        ],
+        "avoid": "Don’t fight on at full speed with water coming in. Get to cover first."
+      },
+      {
+        "title": "The old way",
+        "body": [
+          "The developers made this system optional. If you prefer to start each repair by hand, look in Options under the naval battle settings."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "ships-stock-grind",
+    "branch": "ships",
+    "title": "Grinding a stock ship",
+    "summary": "What to research first, and how to earn points until then.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What you’re missing",
+        "body": [
+          "A stock ship lacks its researched parts, and often its better shells. You research them by playing that ship. Hull repair is there from the start on every ship."
+        ]
+      },
+      {
+        "title": "What to research first",
+        "body": [
+          "Take what keeps you in the battle, then what makes each hit count."
+        ],
+        "steps": [
+          "Parts that help with fire, pumps and repair.",
+          "The better shell for the ships you meet, usually SAP or AP.",
+          "Gun parts for accuracy and reload.",
+          "Engine and rudder parts."
+        ],
+        "avoid": "Don’t start with speed. It takes you to the enemy faster with the same weak shells."
+      },
+      {
+        "title": "Playing with stock shells",
+        "body": [
+          "Often you start with HE. Thick side armour stops it. Against thin parts it starts fires and costs the enemy crew."
+        ],
+        "steps": [
+          "Pick smaller ships than your own.",
+          "Shoot at the superstructure of big ones to start fires.",
+          "Join a fight a teammate has started.",
+          "Leave the thick side armour to others."
+        ]
+      },
+      {
+        "title": "Steady points",
+        "body": [
+          "You earn more by staying alive and landing lots of hits than by rushing in once."
+        ],
+        "steps": [
+          "Capture the zone nearest to cover.",
+          "Destroy boats and computer-controlled ships near you between duels.",
+          "Shoot down planes that come close.",
+          "Bring a ship you know well as your second spawn."
+        ]
+      }
+    ],
+    "sources": []
+  }
+]

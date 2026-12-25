@@ -1,0 +1,236 @@
+[
+  {
+    "id": "first-battles",
+    "branch": "start",
+    "title": "Your first battles",
+    "summary": "What to click in the hangar, which mode to pick, and the few keys that keep you alive.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "From the hangar to a battle",
+        "body": [
+          "The hangar is the main screen. Your crews sit along the bottom, one vehicle per crew. That row is your line-up, and it’s what you take into battle."
+        ],
+        "steps": [
+          "Play the tank tutorial first. It teaches driving, aiming and capturing a point.",
+          "Pick a nation, then fill every free crew slot with a ground vehicle.",
+          "Take each vehicle on a test drive. Fire every shell type and learn how fast the turret turns.",
+          "Choose Ground Battles and a mode, check the battle rating shown under the To Battle button, then press it."
+        ]
+      },
+      {
+        "title": "Arcade, realistic or simulator",
+        "body": [
+          "Arcade helps you aim. Enemies carry markers, and the crosshair tells you whether a shot can go through. Vehicles also handle more quickly than in realistic. Realistic takes that help away: no enemy markers, no coloured crosshair, slower vehicles and longer repairs."
+        ],
+        "avoid": "Don’t judge realistic by one bad evening. Play a handful of arcade battles to learn the shells, then switch and drive slower than you think you need to."
+      },
+      {
+        "title": "The keys you need",
+        "body": [
+          "These are the default PC keys. All of them can be changed under Controls, and older accounts may have a different set. Left Shift switches between the outside view and the gunner's sight. B opens the binoculars. M opens the map. Tab shows the score table. O shows the inside of your own tank. F repairs."
+        ]
+      },
+      {
+        "title": "What to do in the first five battles",
+        "body": [
+          "Forget about kills for now and get three things into your head: stop before you shoot, stay near cover, and look at the map every few seconds."
+        ],
+        "steps": [
+          "Drive to the capture point nearest your spawn and stop behind something solid before you enter it.",
+          "Switch the engine off with I and listen. Tracks and engines tell you which side they come from.",
+          "Shoot at the side of a tank whenever you can. The side and rear are thinner than the front.",
+          "Every time you die, work out where the shot came from and who could see you there.",
+          "Bring your next vehicle to a different side of the map."
+        ],
+        "avoid": "Don’t drive straight down the middle at full speed. You get there first, on your own, and everyone can see you."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "realistic-battle",
+    "branch": "start",
+    "title": "How a realistic ground battle works",
+    "summary": "Tickets, capture points, spawn points, repairs, and what happens when you leave early.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "How a team wins",
+        "body": [
+          "Each team has a bar of tickets. When one team holds more capture points than the other, the other team loses tickets. Destroyed vehicles cost tickets too."
+        ],
+        "steps": [
+          "Open the map with M and find the points before you drive off.",
+          "Capture a point by staying inside its circle until the bar fills.",
+          "Once you hold more points than the enemy, stop pushing. Take cover where you can see the way in."
+        ],
+        "scene": "stay-with-team"
+      },
+      {
+        "title": "Spawn points",
+        "body": [
+          "Spawn points, or SP, are what you pay with inside one battle. You get some at the start and earn more for useful actions: captures, hits, kills, assists and scouting."
+        ],
+        "steps": [
+          "Open with a vehicle that can reach a point early. A capture is quick SP.",
+          "Keep one low-cost vehicle in the line-up for the moment your points run short.",
+          "Want an aircraft later? Take off its bombs or missiles in the spawn screen and see how far the price drops."
+        ],
+        "avoid": "Don’t spend everything on an aircraft while your team holds no point. If you crash, you have nothing left to come back with."
+      },
+      {
+        "title": "Repair, fire and ammunition",
+        "body": [
+          "You can repair in the field once you have researched the Parts modification for that vehicle."
+        ],
+        "steps": [
+          "Reverse into cover first, then hold F.",
+          "Put out a fire before anything else. It eats the engine and the crew.",
+          "Leave crew replacement for a quiet moment. It can’t be stopped once it starts, and you can’t move."
+        ],
+        "avoid": "Don’t start a repair in the spot where you were hit. The enemy knows exactly where you are."
+      },
+      {
+        "title": "One spawn per vehicle",
+        "body": [
+          "A normal vehicle can be used once per battle. A backup, which is an item you buy or win, lets you use it a second time. This is why a line-up of several vehicles matters more than one good tank."
+        ]
+      },
+      {
+        "title": "Leaving early",
+        "body": [
+          "If you go back to the hangar while you could still spawn something, those crews are locked. The lock runs until nine minutes after the battle began. Leave after that and there’s none. Reserve vehicles are never locked. You can play another nation while you wait."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "research-and-silver-lions",
+    "branch": "start",
+    "title": "How research and Silver Lions work",
+    "summary": "What each currency does, how to avoid the research penalties, and how not to run out of money.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Two things to earn",
+        "body": [
+          "Research Points, or RP, unlock vehicles and their modifications. Silver Lions, or SL, pay for them. SL also pays for crew training, repairs and ammunition. You earn both in every battle, more for a win and more for being useful. Golden Eagles are the paid currency."
+        ]
+      },
+      {
+        "title": "Research the right vehicle",
+        "body": [
+          "RP goes to the vehicle you have selected. How much of it counts depends on the rank of what you drive. Researching two ranks above your vehicle loses 60 percent."
+        ],
+        "steps": [
+          "Select a vehicle at most one rank above the one you play.",
+          "If you like the vehicle just before it, play that one for the bonus.",
+          "Check the number needed to open the next rank. For tanks it’s six vehicles bought in each of ranks one to four and five in ranks five to seven. Israel is the exception, because its tree has no early ranks."
+        ]
+      },
+      {
+        "title": "Kills pay twice",
+        "body": [
+          "The skill bonus multiplies your RP when you destroy enough enemy players in one battle. In arcade and realistic ground battles it is 15 percent from three, 50 percent from six and 100 percent from nine. Modifications help as well."
+        ]
+      },
+      {
+        "title": "Keep your Silver Lions",
+        "body": [
+          "The real price of a new tank is the vehicle, plus the crew training, plus its modifications, plus repairs. Repairs grow as you climb."
+        ],
+        "steps": [
+          "Before you buy, keep enough SL for the crew, the Parts and FPE modifications, and several repairs.",
+          "Spend SL on crew slots early. The third slot costs 500 SL, the fourth 10,000 and the fifth 50,000. After that they cost Golden Eagles.",
+          "Look at the reward multiplier on the card, and favour vehicles that pay well and that you do well in."
+        ],
+        "avoid": "Don’t climb to a high rank with one new tank and an empty wallet. You’ll meet vehicles you can’t kill, in a tank you can’t afford to repair."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "vehicle-card",
+    "branch": "start",
+    "title": "Reading a vehicle card",
+    "summary": "Which numbers on the card decide a fight, and how to test them before you buy.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Battle rating comes first",
+        "body": [
+          "The battle rating, or BR, decides whom you meet. It moves in steps of 0.3 or 0.4, and it can differ between arcade, realistic and simulator. Set the card to the mode you play. Rank is only the row in the research tree. It affects research and has no part in matchmaking."
+        ]
+      },
+      {
+        "title": "Four numbers for a tank",
+        "body": [
+          "Reload: with a similar gun, the faster loader gets the second shot. Turret traverse: a slow turret loses close fights. Keep such a tank at range, and turn the hull to help. Reverse speed: it decides whether you can leave cover, shoot and get back."
+        ]
+      },
+      {
+        "title": "Reading a shell",
+        "body": [
+          "The table gives penetration by distance and by angle. 0 degrees means a flat hit. The numbers at 30 and 60 degrees already count the slope, so they tell you how thick a plate at that slope can be before it stops the shell. Look at the row for the distance you usually fight at."
+        ]
+      },
+      {
+        "title": "Test it before it matters",
+        "body": [
+          "The hangar has two free tools. X-ray shows crew, ammunition and engine. Protection analysis lets you fire any shell at a tank from any side and distance."
+        ],
+        "steps": [
+          "Open X-ray and find the ammunition. That’s what you protect.",
+          "Open protection analysis on your own tank and choose the gun that destroyed you last.",
+          "Turn the tank slowly and look for the angle that stops the shell.",
+          "Swap roles. Choose the tank you hate and look for the spot your shell goes through."
+        ],
+        "avoid": "Don’t compare tanks by armour thickness alone. A thin plate with a steep slope can stop more than a thick flat one.",
+        "scene": "range-first"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "nation-and-line-up",
+    "branch": "start",
+    "title": "Choosing a nation and a line-up",
+    "summary": "How to pick one tree to start with, and how to build a set of vehicles that lasts a whole battle.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Pick one nation first",
+        "body": [
+          "Research, crews and crew skills belong to one nation. If you spread out over four trees, you just end up with four sets of beginner tanks. Stay with one until you have a full line-up you like."
+        ],
+        "steps": [
+          "Play the reserve tanks of two or three nations for an evening each.",
+          "Note what bothered you: slow turret, weak shell or thin armour.",
+          "Pick the nation whose next ranks fix that."
+        ]
+      },
+      {
+        "title": "How the line-up is rated",
+        "body": [
+          "In realistic, your highest-rated vehicle sets the BR of the whole line-up. You’re then matched with line-ups within 1.0 of it, up or down. One tank at 5.7 among tanks at 4.7 puts all of them into 5.7 battles. The four older tanks can then meet vehicles of 6.7."
+        ],
+        "avoid": "Don’t add a new tank to an old line-up just because you unlocked it. Wait until you have two or three vehicles close to its rating."
+      },
+      {
+        "title": "A set that lasts",
+        "body": [
+          "Each vehicle spawns once, so bring vehicles with different jobs. Keep them within one or two BR steps of the top one."
+        ],
+        "steps": [
+          "Two main tanks you trust, for the first two spawns.",
+          "One light or fast vehicle for early captures and scouting.",
+          "One anti-air vehicle. It’s cheap to spawn, and your team will need it.",
+          "One aircraft, once you’re comfortable flying, for the SP you have saved."
+        ]
+      }
+    ],
+    "sources": []
+  }
+]

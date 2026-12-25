@@ -1,0 +1,214 @@
+[
+  {
+    "id": "pros-win-battle",
+    "branch": "tanks",
+    "title": "Win the battle",
+    "summary": "Where to spawn, which point to go for and who to shoot first.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Start where you have two choices",
+        "body": [
+          "Don’t let the game pick your spawn. Take the one from which you can reach two capture points, so you can change your mind once you see where everyone goes."
+        ],
+        "steps": [
+          "Open the map before you choose a spawn.",
+          "Find the spawn with two points in reach.",
+          "After you die, spawn on the side that’s losing, not on the side that’s already won."
+        ]
+      },
+      {
+        "title": "Take the point, then leave it",
+        "body": [
+          "Most lost battles are lost by the team that ignores the points. A captured point is also a poor place to stand, because every gun is aimed at it. Drive out on the enemy side of the point and wait there. When somebody starts to take it back, the game tells you."
+        ],
+        "scene": "ambush",
+        "avoid": "Don’t sit in a crowd on the point. Artillery and aircraft look for exactly that."
+      },
+      {
+        "title": "Look at the minimap every ten seconds",
+        "body": [
+          "Look for three things: a point about to fall, team-mates in trouble, and a side of the map with nobody on it. That empty side is where the next enemy comes from."
+        ]
+      },
+      {
+        "title": "Choose the target in the right order",
+        "body": [
+          "Out in the open, shoot the most dangerous enemy that can fire now. If the big one has just fired and reloads slowly, take the other one first."
+        ],
+        "steps": [
+          "Who can shoot me now?",
+          "Who has just fired?",
+          "Which one can I stop with one round?"
+        ],
+        "scene": "wait-their-shot"
+      },
+      {
+        "title": "Leave the campers alone",
+        "body": [
+          "A tank far from every point changes little. Go round it, or put smoke in front of it. If it really holds up your team, mark it on the map for an aircraft."
+        ],
+        "scene": "smoke-and-leave"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "pros-tiger-e",
+    "branch": "tanks",
+    "title": "Playing the Tiger E",
+    "summary": "How much ammo to take, how to angle and how to set the sight.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Carry fewer rounds",
+        "body": [
+          "Full racks blow up. Take about a third of the 92 rounds it can hold."
+        ],
+        "steps": [
+          "About 25 of your main round.",
+          "Three or four of the fast APCR.",
+          "One high-explosive round for open vehicles."
+        ]
+      },
+      {
+        "title": "Angle, then keep moving a little",
+        "body": [
+          "Turn the hull so that neither the front nor the side is square to the enemy. Then rock left and right slowly while they reload. They have to guess which plate they’ll hit. The hull turns more quickly if it’s already rolling at one or two km/h, so don’t stop completely."
+        ],
+        "scene": "angle",
+        "avoid": "Don’t turn so far that the whole side shows. That’s the plate they’re waiting for."
+      },
+      {
+        "title": "Three sight settings",
+        "body": [
+          "Set 0 m for corners, 200 m when you can pick a weak spot by eye, and 800 m when the enemy looks far away and you have no time to measure."
+        ],
+        "scene": "range-first"
+      },
+      {
+        "title": "Clear one side, then look inwards",
+        "body": [
+          "Pick the left or right side of the map and go forward until you reach the place where fast tank destroyers usually wait."
+        ],
+        "steps": [
+          "One side of the map only.",
+          "Listen before each corner.",
+          "Then watch the middle.",
+          "Look behind you now and then."
+        ],
+        "scene": "wait-listen"
+      },
+      {
+        "title": "The M4A3E2 and the IS-2",
+        "body": [
+          "Against the Jumbo, angle, drive closer and aim at the machine gun port in the front of its hull. Against an IS-2, try the middle of the turret face or the lower front plate."
+        ],
+        "scene": "shoot-breech"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "air-pros-side-climb",
+    "branch": "air",
+    "title": "Climb to the side",
+    "summary": "How to start a battle in a propeller plane.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Turn away from the runway line",
+        "body": [
+          "Most pilots keep the direction the runway points in, so that’s where the first fight happens."
+        ],
+        "steps": [
+          "Take off and turn to the emptier edge.",
+          "Climb along it until nobody is above you.",
+          "Only then turn in."
+        ],
+        "scene": "climb-side"
+      },
+      {
+        "title": "Steeper isn’t faster",
+        "body": [
+          "The steepest climb loses speed and takes longer. Find the best angle for your aircraft once and keep it."
+        ],
+        "steps": [
+          "Open a test flight.",
+          "Climb to 3,000 m at three different angles.",
+          "Write down the quickest one and use it every time."
+        ]
+      },
+      {
+        "title": "Don’t dive yet",
+        "body": [
+          "There will be an easy target below you long before you’re ready. If you take it, you lose the height you spent minutes on, and the enemies still above you now have you. Look up first. If anyone except a bomber is higher than you, turn round and climb more, or let them dive past you."
+        ],
+        "avoid": "Don’t give up all your height for one kill at the start.",
+        "scene": "boom-zoom"
+      },
+      {
+        "title": "Bombers can wait",
+        "body": [
+          "A bomber has to come home to load again, so you can meet it later. Fighters first. The exception is a team made up mostly of bombers. Then stop them before they reach your bases."
+        ]
+      },
+      {
+        "title": "Help the fight you can turn round",
+        "body": [
+          "If four enemies are on one friend and three are on three, go to the even fight. You win it more often, and then there are four of you for the other one."
+        ]
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "ships-distances",
+    "branch": "ships",
+    "title": "Fighting distances",
+    "summary": "How close to go in each class of ship.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Destroyers: inside 9 km",
+        "body": [
+          "Most destroyers open fire too early. Past 10 km few shells hit a ship that’s moving fast, and you give your place away."
+        ],
+        "steps": [
+          "Hold fire until about 9 km.",
+          "Turn a little after each salvo.",
+          "Let the ship come upright again before you fire."
+        ],
+        "avoid": "Don’t let the small guns fire while you sneak behind an island. They show everyone where you are.",
+        "scene": "turn-between-salvos"
+      },
+      {
+        "title": "Cruisers: 7 to 15 km",
+        "body": [
+          "Stay 7 to 10 km from destroyers, where you can still dodge torpedoes, and 10 to 15 km from large slow ships if your shells get through. Anything inside 5 km needs your attention at once."
+        ],
+        "scene": "ship-range-first"
+      },
+      {
+        "title": "Battleships: never inside 5 km",
+        "body": [
+          "Shells fall steeply there and hit the thin deck. Under 15 km, AP goes through angled ships too. Keep everyone at least 5 km away."
+        ],
+        "steps": [
+          "Fire a ranging shot if you aren’t sure of the lead.",
+          "Stop turning before you fire.",
+          "Show yourself a little when friends are being shot at. Enemies have to answer a battleship."
+        ],
+        "scene": "ship-broadside"
+      },
+      {
+        "title": "Torpedoes where they’ll be",
+        "body": [
+          "Send most torpedoes early, towards a capture point or a gap between islands, and keep a few. Fewer on deck also means fewer to blow up when you’re hit."
+        ],
+        "scene": "comb-torpedoes"
+      }
+    ],
+    "sources": []
+  }
+]

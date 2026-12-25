@@ -1,0 +1,457 @@
+[
+  {
+    "id": "bvr-what",
+    "branch": "air",
+    "title": "BVR 1: killed by a jet you never saw",
+    "summary": "What BVR means, and why your jet blows up when nobody is near you.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What BVR means",
+        "body": [
+          "BVR stands for beyond visual range. It means fighting a jet that’s too far away to see. You find it with radar. Radar is a device in your nose that sends out radio waves and listens for the echo. Then you fire a missile that steers itself or follows your radar."
+        ],
+        "scene": "bvr-launch"
+      },
+      {
+        "title": "Why you died",
+        "body": [
+          "Someone found you on radar and fired. You kept flying straight, because nothing on your screen looked dangerous. A missile hits a jet that flies straight."
+        ],
+        "steps": [
+          "Learn to notice that someone is aiming at you.",
+          "Learn to turn in time.",
+          "Then learn to fire first."
+        ],
+        "avoid": "Don’t fly straight and level for long once the enemy is within 40 km.",
+        "scene": "bvr-defend"
+      },
+      {
+        "title": "Can your jet do this?",
+        "body": [
+          "Open your jet on this site and look for the chapter Beyond visual range. If it’s there, your jet can carry a radar missile, and the plan is made for that jet. The Matra R511, for example, is listed with 8 km. Then use these lessons mainly to stay alive."
+        ],
+        "scene": "bvr-launch"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-screens",
+    "branch": "air",
+    "title": "BVR 2: the two screens that keep you alive",
+    "summary": "One screen shows whom you have found. The other shows who has found you.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Your radar: whom you can see",
+        "body": [
+          "The radar screen is a map of the air in front of your nose. Each mark is a jet. On most screens, a mark higher up is further away. It only looks forward, in a cone."
+        ],
+        "steps": [
+          "Turn the radar search on or off with Left Alt + R.",
+          "Step through the marks with Left Alt + T.",
+          "Lock the chosen one with Left Alt + F.",
+          "These are the default PC keys. If yours differ, look in Controls under Radar/IRST control."
+        ],
+        "scene": "bvr-launch"
+      },
+      {
+        "title": "Track while scan",
+        "body": [
+          "Newer jets have a mode called track while scan. The screen shows it as TWS. It follows several jets and keeps searching. The other pilot gets no lock warning from it. An active missile, which has a radar of its own, can be fired from TWS. A missile that needs your lock can’t."
+        ],
+        "scene": "bvr-crank"
+      },
+      {
+        "title": "Your warning receiver: who can see you",
+        "body": [
+          "The radar warning receiver, or RWR, is a small round display. You’re in the middle. It shows from which side a radar is pointing at you. A lock on you gives a stronger warning than a search. It has blind spots. It gives no lock warning when an enemy uses TWS."
+        ],
+        "avoid": "Don’t think that a quiet display means a safe sky. Look outside as well.",
+        "scene": "bvr-defend"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-missiles",
+    "branch": "air",
+    "title": "BVR 3: the kinds of missile",
+    "summary": "There are three kinds, and each one changes what you do after you fire.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Three kinds, one line each",
+        "body": [
+          "Semi-active: it follows the echo of your radar, so you must keep the lock until it hits. The AIM-7 and the R-27R are like this. Active: it has a small radar of its own for the last part, so you can turn away before it hits. The AIM-120 and the R-77 are like this."
+        ],
+        "scene": "bvr-launch"
+      },
+      {
+        "title": "Which one is best",
+        "body": [
+          "The active missile is the best to have, because you can leave. In the game files its own radar works from about 16 km before the target."
+        ],
+        "steps": [
+          "Look at the kind first. Active is better than semi-active.",
+          "Then look at the distance in the plan for your jet. That’s the honest one.",
+          "Then count them. With two missiles, wait for a sure shot."
+        ],
+        "scene": "bvr-crank"
+      },
+      {
+        "title": "Don’t forget the heat seekers",
+        "body": [
+          "A heat-seeking missile gives no radar warning. It’s a good second shot at a jet that has just turned its hot engine towards you. The defence is flares, small burning lights that are hotter than the engine. When you see a smoke trail coming at you, ease off the throttle and drop flares."
+        ],
+        "scene": "flare"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-first-minutes",
+    "branch": "air",
+    "title": "BVR 4: the first two minutes",
+    "summary": "Where to fly, how high to go, and when to use the radar.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Climb to the side",
+        "body": [
+          "High up, the air is thin. Thin air slows a missile less, so it flies further. The AIM-120A shows it well."
+        ],
+        "steps": [
+          "Take off, raise the gear and build speed.",
+          "Turn slightly to one side of the map and climb.",
+          "Turn on the radar search as soon as you point towards the enemy.",
+          "Level out at about 7,000 to 8,000 m. A player guide for the F-15I uses that height.",
+          "Keep your speed near Mach 1. A slow jet can’t get away from a missile."
+        ],
+        "avoid": "Don’t climb straight at the enemy airfield. You arrive alone, slow and in front of everyone.",
+        "scene": "bvr-climb"
+      },
+      {
+        "title": "Who should not climb",
+        "body": [
+          "Older radars get lost when there’s ground behind the target. The ground sends an echo too, and it hides the jet. With only sky behind it, the target stands out. Your screen tells you which radar you have. SRC is a plain search that gets lost over ground."
+        ],
+        "scene": "bvr-low"
+      },
+      {
+        "title": "Watch your white trail",
+        "body": [
+          "High up, your jet can leave a white line behind it, called a contrail. Everyone can see it from far away. If you see it behind you, go lower until it stops."
+        ],
+        "scene": "bvr-climb"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-fire",
+    "branch": "air",
+    "title": "BVR 5: when to fire and when to wait",
+    "summary": "How to tell a good shot from a wasted missile.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "The good shot",
+        "body": [
+          "The best target flies towards you. It comes to meet the missile, so the missile has less far to go. A jet that flies away does the opposite."
+        ],
+        "steps": [
+          "Pick one jet that comes towards you.",
+          "Check the distance on the radar screen.",
+          "Wait until it’s inside the distance from the plan for your jet. For the AIM-120A at 5,000 m that’s about 20 km.",
+          "Lock it if your missile needs a lock.",
+          "Fire one missile. Watch what the target does before you fire another."
+        ],
+        "scene": "bvr-launch"
+      },
+      {
+        "title": "When not to fire",
+        "body": [
+          "Each of these shots looks tempting. Each one mostly misses."
+        ],
+        "steps": [
+          "The jet is at the very edge of the range. One turn, and the missile runs out of speed.",
+          "The jet flies away from you.",
+          "The jet is already in a hard turn.",
+          "The jet skims the ground. Below 60 m, radar missiles lose it.",
+          "You have to hold the lock and a second enemy is coming at you."
+        ],
+        "avoid": "Don’t fire only because the game lets you. The mark on the screen doesn’t know that the other pilot will turn.",
+        "scene": "bvr-low"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-after",
+    "branch": "air",
+    "title": "BVR 6: the seconds after you fire",
+    "summary": "You have just told the enemy where you are. Don’t fly on straight.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Turn to the side, keep looking",
+        "body": [
+          "Turn until the target sits near the left or right edge of your radar screen. Pilots call this cranking. You still see the target, so your radar can still help the missile."
+        ],
+        "steps": [
+          "Fire.",
+          "Turn left or right at once.",
+          "Stop turning when the target is close to the edge of the screen. If it leaves the screen, you have lost it.",
+          "Lower the nose a little to keep your speed."
+        ],
+        "scene": "bvr-crank"
+      },
+      {
+        "title": "If your missile needs your lock",
+        "body": [
+          "Semi-active missiles, such as the AIM-7M or R-27ER, follow the echo of your radar. If you turn away, they have nothing to follow. Stay in the side turn until the missile hits or misses. Then turn away. If you lose the lock early, take it again at once."
+        ],
+        "avoid": "Don’t stay on the target when a missile is about to hit you. Give up your missile and save your jet.",
+        "scene": "bvr-crank"
+      },
+      {
+        "title": "If your missile has its own radar",
+        "body": [
+          "Help it until it’s about 16 km from the target. From there it finds the way alone. If you fired at 20 km, that takes only a few seconds. If you fired at 40 km, it takes much longer. Then turn your tail to the enemy and go down. Pilots call this going cold. Come back when you have speed again."
+        ],
+        "scene": "bvr-crank"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-defend",
+    "branch": "air",
+    "title": "BVR 7: a missile is coming at you",
+    "summary": "What to do, step by step. Start early and don’t wait for proof.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Know that it’s coming",
+        "body": [
+          "A lock warning means that someone has chosen you. A missile may follow at any moment. An active missile can come with no lock warning. You may hear it only when its own radar turns on, about 16 km away. So use a simple rule."
+        ],
+        "scene": "bvr-defend"
+      },
+      {
+        "title": "The five steps",
+        "body": [
+          "The trick is to fly sideways. Modern radars find you by how fast you come closer or move away."
+        ],
+        "steps": [
+          "Look at the warning display. From which side does the danger come?",
+          "Fly exactly sideways to it: turn until it’s at your left or right, 9 or 3 on a clock face. Pilots call this notching.",
+          "Lower the nose and go down, so that the ground is behind you.",
+          "Drop a few chaff, one after another, while you fly sideways. Chaff is a cloud of metal strips with an echo of its own. Left Alt + E is the default key for flares and chaff.",
+          "When the warning stops, turn your tail to the enemy and leave."
+        ],
+        "avoid": "Don’t drop chaff while you fly straight. A modern radar ignores it, because the cloud stands still and you don’t.",
+        "scene": "notch"
+      },
+      {
+        "title": "Turn away from what?",
+        "body": [
+          "If the missile needs the lock of the other jet, put that jet at your side. If the missile has its own radar, put the missile at your side. The jet that fired it no longer matters. Old radars without PD don’t care about sideways flight. Against those, go low with ground behind you and use chaff."
+        ],
+        "scene": "notch"
+      },
+      {
+        "title": "Far away or too high to dive",
+        "body": [
+          "If the missile is still far away, turn your tail to it and run. Its motor has already stopped, so it only gets slower. The motor of the AIM-120A burns for less than 7 seconds. If it’s close and you’re high up, turn hard one way and then the other. Each time the missile has to follow, it loses speed."
+        ],
+        "avoid": "Don’t run from a missile that’s already close. It’s much faster than you.",
+        "scene": "bvr-defend"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-low",
+    "branch": "air",
+    "title": "BVR 8: staying low",
+    "summary": "Close to the ground, radar missiles lose you. It helps a lot, but it has limits.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Why low flight works",
+        "body": [
+          "When you skim the ground, the radar echo comes back twice. Once from you, and once more from the ground below you. The missile can’t tell which one is real."
+        ],
+        "steps": [
+          "Go down early. A dive from 8,000 m takes time.",
+          "Stay under 60 m above the ground, not above sea level.",
+          "Keep your speed high.",
+          "Climb again only when no enemy is pointing at you."
+        ],
+        "scene": "bvr-low"
+      },
+      {
+        "title": "Where it doesn’t help",
+        "body": [
+          "A missile that comes from steeply above can still hit you. Heat-seeking missiles and guns work down there as well. You can also just fly into a tree or a hill."
+        ],
+        "avoid": "Don’t fly at 1,000 or 2,000 m and call it low. Your missiles are short there, and nothing hides you.",
+        "scene": "bvr-low"
+      },
+      {
+        "title": "Fighting from down there",
+        "body": [
+          "Jets that fight high up look at each other. Fly under them and pull up behind one that’s busy. Fire when it has turned away from you or is guiding a missile at someone else. Then go down again."
+        ],
+        "scene": "bvr-climb"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-home",
+    "branch": "air",
+    "title": "BVR 9: going home",
+    "summary": "When to turn back, and how to land without getting shot down.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "When to leave",
+        "body": [
+          "In realistic air battles you have one jet. There’s no second one if you lose it. Only landing gives you new missiles, fuel and repairs."
+        ],
+        "steps": [
+          "Leave when your long-range missiles are gone.",
+          "Leave when you’re nearly out of chaff and flares. You need the last ones for the way home.",
+          "Leave when you’re damaged or alone against several."
+        ],
+        "scene": "bvr-defend"
+      },
+      {
+        "title": "How to leave",
+        "body": [
+          "The way home is dangerous, because you fly straight and look forward. That’s the jet everyone wants to find."
+        ],
+        "steps": [
+          "Turn away while the enemy is still more than 30 km off.",
+          "Go down and fly fast until nobody is pointing at you.",
+          "Look behind you every few seconds.",
+          "Slow down only when you’re close to the runway and nobody follows.",
+          "Land, stop on the runway and wait for the reload."
+        ],
+        "avoid": "Don’t stay to fight with your gun because you feel close to a kill. Reload first.",
+        "scene": "bvr-low"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-uptier",
+    "branch": "air",
+    "title": "BVR 10: better and worse opponents",
+    "summary": "The game mixes ratings, so check in the first minute whether you’re one of the stronger jets or one of the weaker ones.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "What the game does",
+        "body": [
+          "The game puts you with jets up to 1.0 above and 1.0 below your number. So a jet rated 12.7 can meet anything from 11.7 to 13.7. If most enemies are rated higher, players call it an uptier. If you’re the highest, it’s a downtier. In tank battles, the highest vehicle in your lineup counts."
+        ],
+        "scene": "bvr-launch"
+      },
+      {
+        "title": "Uptier: you’re the weaker one",
+        "body": [
+          "The hardest step is around 13.0. In our data, hardly any jet up to 12.3 carries an active missile. From 13.3 on, every jet with a radar missile can."
+        ],
+        "steps": [
+          "Stay low from the start.",
+          "Let the others fire their first missiles high above you.",
+          "Look for a jet that’s busy, chasing or going home.",
+          "Fire from below or from the side, then leave."
+        ],
+        "avoid": "Don’t climb out of habit. The best missiles meet high up.",
+        "scene": "bvr-low"
+      },
+      {
+        "title": "Downtier: you’re the stronger one",
+        "body": [
+          "Now you have the longer missile and the better radar. Use the distance."
+        ],
+        "steps": [
+          "Climb and stay calm.",
+          "Fire at the distance from your plan, not later.",
+          "Turn away, come back, fire again."
+        ],
+        "avoid": "Don’t dive into the crowd with missiles still under your wings. That gives your advantage away.",
+        "scene": "bvr-climb"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "bvr-mistakes",
+    "branch": "air",
+    "title": "BVR 11: five mistakes that kill beginners",
+    "summary": "Read this before the next battle. Change one thing at a time.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "1. Flying straight after the shot",
+        "body": [
+          "You fire and watch your missile. The enemy has fired too, and you fly straight into it."
+        ],
+        "steps": [
+          "Turn to the side in the same second in which you fire."
+        ],
+        "scene": "bvr-crank"
+      },
+      {
+        "title": "2. Firing from too far",
+        "body": [
+          "You see 80 km on the card and fire at 50. The other jet turns once and the missile is spent."
+        ],
+        "steps": [
+          "Use the distance from the plan for your jet. For the AIM-120A at 5,000 m that is 20 km, not 80."
+        ],
+        "scene": "bvr-launch"
+      },
+      {
+        "title": "3. Waiting for the warning",
+        "body": [
+          "You feel safe because the display is quiet. The missile was fired without a lock, and the warning comes with 16 km to go."
+        ],
+        "steps": [
+          "If an enemy points at you from less than 30 km, turn sideways and go down now."
+        ],
+        "scene": "bvr-defend"
+      },
+      {
+        "title": "4. Turning away too early",
+        "body": [
+          "You fire a missile that needs your lock and run at once. The missile loses the target and misses."
+        ],
+        "steps": [
+          "Read which kind you carry before you take off.",
+          "Semi-active: stay until it hits.",
+          "Active: stay until it is 16 km from the target."
+        ],
+        "scene": "bvr-crank"
+      },
+      {
+        "title": "5. Staying too long",
+        "body": [
+          "Your missiles are gone, but there’s one more enemy. Now you have nothing to answer with."
+        ],
+        "steps": [
+          "Go low, go home, reload and come back."
+        ],
+        "scene": "bvr-low"
+      }
+    ],
+    "sources": []
+  }
+]

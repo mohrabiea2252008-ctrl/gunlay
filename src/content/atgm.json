@@ -1,0 +1,458 @@
+[
+  {
+    "id": "atgm-guidance",
+    "branch": "tanks",
+    "title": "How each missile is steered",
+    "summary": "An ATGM is an anti-tank guided missile. How yours is steered decides where you can park and when you can leave.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Manual: you fly it",
+        "body": [
+          "SS.11, RB 52, 9M14M, HJ-73 and Type 64 on ground vehicles are manual, also called MCLOS. In realistic you steer with the driving keys: A left, D right, W down, S up."
+        ],
+        "steps": [
+          "Take the vehicle on a test drive and fire until you hit a parked tank every time.",
+          "Centre the target, stop, launch.",
+          "Tap a key, let go, watch, tap again.",
+          "Keep a second target in mind, in case the first one drives off."
+        ],
+        "avoid": "Don’t hold a key down. The missile swings past the target and you spend the rest of the flight chasing it."
+      },
+      {
+        "title": "Sight-guided: keep the crosshair there",
+        "body": [
+          "TOW, MILAN, HOT, 9M113, Swingfire and most others follow your crosshair until they hit. The game calls this second generation, or SACLOS."
+        ],
+        "steps": [
+          "Launch with the crosshair on the target, or a little above it if the ground in front is rough.",
+          "Move the crosshair slowly.",
+          "Hold it on the hit point until the flash."
+        ],
+        "avoid": "Don’t flick the view round to look for the next enemy. The missile follows your sight.",
+        "scene": "missile-hold"
+      },
+      {
+        "title": "Beam and laser: the freer version",
+        "body": [
+          "9M119, 9M133, 9M123 and ZT3A2 ride a beam to where you aim. You still have to watch the target all the way, but a jammer does nothing to them. The price is that a tank with a laser warning receiver can be told you’re pointing a beam at it."
+        ]
+      },
+      {
+        "title": "Fire and forget: lock, launch, leave",
+        "body": [
+          "Spike-LR II, MMP, HJ-12, MPM-MR and QN502CDD home on the heat picture of the target. After launch you can hide."
+        ],
+        "steps": [
+          "Lock the vehicle.",
+          "Move the point to the hull, away from the barrel.",
+          "Launch, then reverse into cover."
+        ],
+        "avoid": "Locking a tank that shows only its roof gear over a hill. ryanberry notes that you now need the part you want to hit in view."
+      },
+      {
+        "title": "Top attack: over the roof",
+        "body": [
+          "TOW-2B and RB 56 BILL II fly above your line of sight and fire downwards as they pass over the target. The TOW-2B card shows only 100 mm of penetration. That’s plenty for a roof. In the current files TOW-2B flies about 2.25 m above your aim by itself, and its fuse reacts within 3 m."
+        ],
+        "avoid": "Don’t use one at very short range. Its fuse only arms after 30 m."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "atgm-range-and-time",
+    "branch": "tanks",
+    "title": "Range, flight time and lost missiles",
+    "summary": "A missile is slow, so work out how long it needs to arrive before you launch.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Count the seconds",
+        "body": [
+          "These are the shortest possible flights to a target 2 km away, worked out from the top speed in the game files."
+        ],
+        "steps": [
+          "Measure the range.",
+          "Ask whether the enemy can reach cover in that time.",
+          "If yes, wait until they stop to shoot or repair."
+        ],
+        "avoid": "Don’t launch at a tank that’s crossing a gap. It will be gone.",
+        "scene": "missile-hold"
+      },
+      {
+        "title": "Too close is a real problem",
+        "body": [
+          "The files list a minimum distance for each missile: 30 m for TOW and MILAN, 100 m for SS.11 and 9M133, 150 m for Swingfire, 200 m for Spike-LR II, 300 m for QN502CDD. The launcher adds to that. ryanberry puts it at 400 to 500 m on the Israeli Namer."
+        ],
+        "avoid": "Don’t rely on missiles when somebody comes round the corner. Use the gun, smoke or reverse."
+      },
+      {
+        "title": "What makes you lose it",
+        "body": [
+          "The missile hits a branch, a fence or the crest in front of you. This is the most common loss. You swing the sight away."
+        ],
+        "steps": [
+          "If the target hides, hold the crosshair just above the cover. It may come out again.",
+          "If it doesn’t, steer to another target.",
+          "If you’re being aimed at, give up the missile and live."
+        ],
+        "avoid": "Don’t die to save one missile."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "atgm-position",
+    "branch": "tanks",
+    "title": "Where to park and when to leave",
+    "summary": "Where you park matters more than how well you aim.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Show the launcher, hide the rest",
+        "body": [
+          "Hull-down means the ground hides your hull and only the top shows. On a vehicle with a raised launcher, almost nothing shows."
+        ],
+        "steps": [
+          "Drive up behind a ridge until only the sight clears it.",
+          "Check that the launcher clears it too. On the Type 60 ATM the sight is lower than the launchers, so you have to show more.",
+          "Look along the first 50 metres for branches and fence posts.",
+          "Launch from there."
+        ],
+        "avoid": "Don’t park so low that the sight sees over the crest but the missile flies into it.",
+        "scene": "hull-down"
+      },
+      {
+        "title": "Firing over cover",
+        "body": [
+          "Swingfire and Striker throw the missile upwards and it comes down onto your line of sight. HowToPlay1337 hits tanks from behind rocks they can’t shoot through."
+        ],
+        "steps": [
+          "Keep a hill or building between your hull and the enemy.",
+          "Leave open ground in front, so nobody gets close unseen."
+        ],
+        "avoid": "Don’t play Swingfire in narrow streets. HowToPlay1337 found city maps the hardest."
+      },
+      {
+        "title": "Stop before you launch",
+        "body": [
+          "Most missile carriers have to be nearly still."
+        ],
+        "steps": [
+          "Brake before you come into view.",
+          "On the LOSAT, use the slowest cruise setting. It creeps at about 3 km/h and can still fire."
+        ],
+        "avoid": "Don’t come over the crest at speed. You’ll be seen first and the launcher won’t fire.",
+        "scene": "missile-hold"
+      },
+      {
+        "title": "Leave after two or three",
+        "body": [
+          "The smoke trail points straight back at you. Some launchers fold away when you drive. On the M901, short hops or reversing keep it up."
+        ],
+        "steps": [
+          "Launch, hit or miss, look around.",
+          "Back down out of sight.",
+          "Come up again somewhere else along the ridge."
+        ],
+        "avoid": "Don’t pop up in the same gap for a fourth shot.",
+        "scene": "peek-reverse"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "atgm-aim",
+    "branch": "tanks",
+    "title": "Where to aim, and what stops the warhead",
+    "summary": "A missile carries a shaped charge: a jet of metal that goes through thick steel but dislikes anything in its way.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Pick a target worth a missile",
+        "body": [
+          "Light tanks, anti-aircraft vehicles and tank destroyers are the kills you can count on."
+        ],
+        "steps": [
+          "First choice: a light vehicle that’s standing still.",
+          "Second: the side of a tank.",
+          "Third: the front of an older tank with plain steel."
+        ],
+        "scene": "side-only"
+      },
+      {
+        "title": "On a heavy target",
+        "body": [
+          "Aim for the ammunition. If you can’t reach it, the official advice is the gun or gunner on a dangerous enemy, and the tracks on one that could escape."
+        ],
+        "steps": [
+          "Side on: aim at the hull, about where the turret sits.",
+          "Front on: lower plate.",
+          "Against a BMPT: leave the turret alone, nobody sits in it. On TikTok, Leclerc.Unit01 marks the lower front plate and the driver's hatch instead."
+        ],
+        "avoid": "Don’t aim at the gun. The missile bursts on the barrel and the tank repairs it.",
+        "scene": "flank"
+      },
+      {
+        "title": "Reactive armour and tandem warheads",
+        "body": [
+          "Reactive armour is the bricks on the outside of a tank. They explode outwards and break up the jet. A tandem warhead has a small charge in front that sets the brick off, and a main charge behind it. It doesn’t help against composite armour, which has nothing to set off."
+        ]
+      },
+      {
+        "title": "Leaves, fences and wires",
+        "body": [
+          "The fuse on these missiles is very sensitive, so a bush or a fence sets it off. A machine gun clears a fence. The M901 has none, so it has to pick a cleaner line."
+        ],
+        "steps": [
+          "Look along the whole path, including the last few metres before the target.",
+          "Shoot fences away first.",
+          "If one bush is in the way, move two metres sideways."
+        ],
+        "avoid": "Don’t launch from inside a bush. It hides you, but it stops your own missile too."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "atgm-vehicles",
+    "branch": "tanks",
+    "title": "Carriers, light tanks and gun-launched missiles",
+    "summary": "Three kinds of vehicle fire missiles, and you play each one differently.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Missile carriers",
+        "body": [
+          "M901, Swingfire, Shturm-S, Khrizantema-S, RakJPz 2 and their like have missiles and little else. Armour is thin. Treat yours as a sniper that needs a hill."
+        ],
+        "steps": [
+          "Look at the map first. Choose a long view with a ridge in it.",
+          "Watch one direction your team has left open.",
+          "Keep your distance from autocannons."
+        ],
+        "avoid": "Don’t follow the tanks to the capture point.",
+        "scene": "ambush"
+      },
+      {
+        "title": "Fighting vehicles with a gun and missiles",
+        "body": [
+          "BMP-2, Bradley, Marder, Puma and BMPT carry an autocannon and a few missiles. The gun handles light vehicles, sides, bushes and fences."
+        ],
+        "steps": [
+          "Move with the gun ready.",
+          "Stop in cover, then bring up the missile.",
+          "Fire one, watch the result, then decide on the second."
+        ],
+        "avoid": "Don’t spend your last missile on something the gun could have killed.",
+        "scene": "shoot-reload-back"
+      },
+      {
+        "title": "Missiles through the barrel",
+        "body": [
+          "T-64B, T-72B, T-80, T-90, ZTZ99 and others fire a missile from the main gun. So do M551, M60A2, MBT-70 and XM803."
+        ],
+        "steps": [
+          "Carry only a few.",
+          "Load one when you know a long shot or a helicopter is coming.",
+          "Go back to your normal round afterwards."
+        ],
+        "avoid": "Don’t fire with the muzzle against a wall or crest."
+      },
+      {
+        "title": "Loose missiles burn",
+        "body": [
+          "Missiles on open racks can be hit and set off."
+        ],
+        "avoid": "Don’t drive into a town with a full rack on the outside."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "atgm-against-aircraft",
+    "branch": "tanks",
+    "title": "Missiles against helicopters and planes",
+    "summary": "A hovering helicopter is a fair target for a tank missile. A fast plane nearly never is.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "Choose the one that’s standing still",
+        "body": [
+          "A helicopter that hovers to guide its own missile has to stay in one place. That’s your moment. Leave fast jets to the anti-aircraft vehicles."
+        ],
+        "steps": [
+          "Check the range against your missile's limit.",
+          "Put the crosshair on the body and launch.",
+          "If it drifts, lead it a little. The M901 guide advises this because I-TOW turns slowly."
+        ],
+        "avoid": "Don’t chase a jet with a TOW.",
+        "scene": "anti-air"
+      },
+      {
+        "title": "Missiles with a proximity fuse",
+        "body": [
+          "Some missiles have a fuse that bursts near an aircraft, so a close miss still counts."
+        ],
+        "steps": [
+          "Take two or three of these if your vehicle offers them.",
+          "Load one when a helicopter shows up. 9M220O and 9M133FM-3 do little to a tank."
+        ]
+      },
+      {
+        "title": "Spike against helicopters",
+        "body": [
+          "Spike homes on heat, so the helicopter's radar warning stays silent."
+        ],
+        "steps": [
+          "Lock the helicopter over the treeline.",
+          "Launch, then get under cover."
+        ]
+      },
+      {
+        "title": "ADATS: a carrier with a radar",
+        "body": [
+          "ADATS can fight tanks and aircraft, with a missile that reaches 1,065 m/s in the files. It’s very tall and a hit on the turret ends you, so they looked for a spot hidden from tanks with open sky above."
+        ],
+        "avoid": "Stay out of the main tank fight."
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "atgm-survive",
+    "branch": "tanks",
+    "title": "How to survive missiles",
+    "summary": "Missiles are slow, and most need somebody watching you. Get out of their sight, or move before it lands.",
+    "minutes": 1,
+    "sections": [
+      {
+        "title": "The first two seconds",
+        "body": [
+          "Look for a bright dot or smoke trail that stays still in your view while it grows. That one is coming at you. A shooter who has to guide it can’t hide."
+        ],
+        "steps": [
+          "Reverse behind something solid.",
+          "If there’s nothing, fire smoke grenades and move sideways behind them. Engine smoke doesn’t hide you from thermal sights.",
+          "If the shooter is in view and your gun is loaded, shoot the launcher."
+        ],
+        "avoid": "Don’t sit still behind your own smoke. A guided missile can still arrive where you were.",
+        "scene": "peek-reverse"
+      },
+      {
+        "title": "Laser warning",
+        "body": [
+          "Some vehicles have a laser warning receiver. It beeps and shows the direction. It reacts to rangefinders as well as to guided weapons. Silence doesn’t mean safe."
+        ],
+        "steps": [
+          "A short warning: somebody measured your range, perhaps a friend. Move.",
+          "A long one: treat it as a missile. Smoke and cover at once."
+        ],
+        "scene": "smoke-and-leave"
+      },
+      {
+        "title": "Jammers",
+        "body": [
+          "Shtora-1, MUSS, AN/VLQ-8A, EIREL and JD-3 confuse the tracking of older sight-guided missiles. They do nothing against manual, laser and beam missiles, or TOW-2 and later."
+        ],
+        "avoid": "Don’t trust a jammer at high battle ratings. Most missiles there ignore it."
+      },
+      {
+        "title": "Systems that shoot the missile down",
+        "body": [
+          "Hard-kill systems destroy the missile close to the tank. Trophy has a blind area above the vehicle. Each has a few charges."
+        ],
+        "steps": [
+          "In a Drozd tank, turn the turret towards the threat.",
+          "In any of them, still use cover. The charges run out."
+        ]
+      },
+      {
+        "title": "Hunting the hunter",
+        "body": [
+          "Note where the trail began. A carrier with a good spot will use it again, and thin armour means a machine gun or a high-explosive round can do the job."
+        ],
+        "steps": [
+          "Tell your team the grid square.",
+          "Go round, out of its view.",
+          "Arrive while it’s guiding at somebody else."
+        ],
+        "scene": "flank"
+      }
+    ],
+    "sources": []
+  },
+  {
+    "id": "atgm-helicopter",
+    "branch": "air",
+    "title": "Guided missiles from a helicopter",
+    "summary": "Stay low, come up to shoot and drop when anything warns you. Losing a missile is better than losing the helicopter.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Choose the side first",
+        "body": [
+          "SpitfireSmite's TikTok starts right after take-off: turn to the left or right edge of the map, and take the side with fewer enemy anti-aircraft vehicles."
+        ],
+        "steps": [
+          "Open the map and look where the enemy vehicles are.",
+          "Fly the long way round, below the trees where you can.",
+          "Pick your way out before you rise.",
+          "Turn on hover, open the sight and thermals."
+        ],
+        "avoid": "Don’t fly straight from the pad to the battle. Anti-aircraft players look there first.",
+        "scene": "climb-side"
+      },
+      {
+        "title": "Rise, launch, drop",
+        "body": [
+          "If a radar or missile warning sounds, go down, even with a missile in the air. You carry more missiles, and you have one helicopter."
+        ],
+        "steps": [
+          "Rise just above the trees.",
+          "Lock the target and launch.",
+          "For a stubborn target, send a second missile five or six seconds later.",
+          "Hold the sight until the hit, or drop at the first warning."
+        ],
+        "avoid": "Don’t stay up to watch the hit while a warning is sounding.",
+        "scene": "heli-popup"
+      },
+      {
+        "title": "Lock, then choose the part",
+        "body": [
+          "hellfiere. exe shows this on TikTok. After the first lock, press the lock key again."
+        ],
+        "steps": [
+          "In Controls, bind sight stabilisation, weapon lock (air-to-ground) and fire air-to-ground missile.",
+          "Stabilise the sight on the target, then lock.",
+          "Press lock again and move the aim.",
+          "Turn the nose until the target is inside the launch box, then fire."
+        ]
+      },
+      {
+        "title": "Launch from behind cover with a laser missile",
+        "body": [
+          "Hellfire, AKD-9 and AKD-10, BA-9, L-UMTAS and Mokopa climb after launch and look for your laser."
+        ],
+        "steps": [
+          "In Controls, set a key for laser targeting, and turn off the automatic laser at launch.",
+          "Find the target, then drop behind cover.",
+          "Launch several towards it, about a second apart, with the laser off.",
+          "With 8 to 10 seconds left, rise and point the laser at the target.",
+          "Drop as soon as they hit."
+        ],
+        "avoid": "Don’t switch the laser on early. A target with a warning receiver gets time to smoke or hide."
+      },
+      {
+        "title": "Wire, beam and fire-and-forget",
+        "body": [
+          "Helicopter TOW reaches 3,750 m and 9M114 5,000 m, both guided by your sight. You’re in view the whole time, so use them from the edge of a wood or a hill. Vikhr rides a beam out to 10 km. The files list 1,500 m as its minimum. Spike ER lets you hide after launch."
+        ],
+        "avoid": "Don’t fire everything at the first tank you see. Anti-aircraft vehicles are the ones that can end your flight.",
+        "scene": "heli-missile-hold"
+      }
+    ],
+    "sources": []
+  }
+]

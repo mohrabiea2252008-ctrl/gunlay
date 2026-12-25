@@ -1,0 +1,229 @@
+/**
+ * Two things the simulation needs and the other data files leave out, both read from the game's own files.
+ * Vehicles and guns that are missing here had no such figure there.
+ */
+
+/** How far the gun turns to each side, degrees. Only for vehicles whose gun does not go all the way round. */
+const ARCS = `
+  0:sw_strv_103_0,sw_strv_103a,sw_strv_103c
+  2:fr_saint_chamond,uk_saint_chamond_event
+  4:germ_sturmpanzer_ii,jp_type_4_ho_ro
+  5:cn_isu_122,cn_isu_152,fr_amr_35_zt3,fr_amx_10m_acra,uk_3_inch_gun_carrier,ussr_isu_122,ussr_isu_122s,ussr_isu_152
+  6:germ_pzsflk40_sturer_emil,ussr_object_268
+  7:germ_stug_iii_ausf_a
+  8:cn_su_100_1945,fr_somua_sau40,germ_jgdpz_38t,germ_pzsfl_iva_dickermax,ussr_asu_57,ussr_kv_7_u13,ussr_su_100_1945,ussr_su_122_54,ussr_su_122p,ussr_su_85a,ussr_su_85m
+  9:fr_amx_50_foch,us_t55e1
+  10:fr_lorraine_100,germ_panzerjager_tiger,germ_pz_iv_l70_a,germ_pzkpfw_38t_marder_iii,germ_stug_iii_ausf_f,germ_stug_iii_ausf_g,germ_stuh_iii_ausf_g,il_ss_11_halftrack,it_40_43m_zrinyi_2,it_l3_cc,it_stug_iii_ausf_g,jp_type_2_ho_ni_2,jp_type_3_ho_ni_iii,jp_type_5_ho_ri_production,jp_type_5_ho_ri_prototype,jp_type_60_atm,sw_ikv_103,sw_ikv_72,us_t28,us_t95,ussr_bm_13n,ussr_bm_31_12,ussr_su_100y,ussr_su_122,ussr_su_85_1943
+  11:germ_panzerbefelhswagen_jagdpanther,germ_panzerjager_panther,germ_panzerjager_panther_g2,germ_sdkfz_221_s_pz_b_41,germ_sturmmorser_sturmtiger,germ_sturmmorser_sturmtiger_event,it_44m_zrinyi_1,jp_type_3_ho_ni_i
+  12:germ_jgdpz_iv_l48,germ_pz_iv_l70,jp_hiro_sha,sw_stormpjas_fm43_44,ussr_su_152
+  13:ussr_bm_8_24,ussr_su_76d
+  14:germ_panzerjager_tiger_p_elefant,germ_panzerjager_tiger_p_ferdinand,germ_sdkfz_234_3,germ_sdkfz_251_9,it_semovente_l40
+  15:cn_su_76m_1943,germ_hummel,germ_kanonenjagdpanzer,germ_panzerjager_1,germ_panzerjager_nashorn,germ_sturmpanzer_iv_brummbar,it_m11_39,sw_bkan_1c,sw_sav_fm48,sw_sav_m43_1944,uk_alecto_mk_1,ussr_asu_85,ussr_su_5_1,ussr_su_76m_1943,ussr_su_76m_5st_kav_corps
+  16:sw_pvkv_m43_1946,sw_pvkv_m43_1963
+  18:it_semovente_m41_75_18,it_semovente_m41_75_32,it_semovente_m42_75_34,it_semovente_m43_105,it_semovente_m43_105_leoncello,it_semovente_m43_75_34,it_semovente_m43_75_46,sw_sav_m43_1946,ussr_su_57b
+  20:fr_amx_elc_901,fr_amx_elc_bis,fr_lorraine_155,germ_sdkfz_234_4,jp_type_5_na_to,uk_a39_tortoise,us_halftrack_m3_75mm_gmc
+  22:germ_sdkfz_251_22,uk_sp_17_pdr_valentine
+  25:cn_lvt_4_zis_2,germ_sdkfz_251_10,us_lvt_4_zis_2
+  26:ussr_su_57
+  28:germ_jaguar_2,germ_pzkpfw_38t_marder_iii_ausf_h
+  30:cn_m55,fr_m44,fr_m55,germ_m44,germ_m55,it_m44,it_m55,jp_m44,jp_type_60_sprg,uk_m44,us_m44,us_m55,us_m56_scorpion,ussr_zis_30
+  34:fr_lorraine_37l
+  40:germ_a7v,germ_a7v_event,uk_g6_spg,us_m50_ontos
+  44:germ_beutepanzer_mk_iv,germ_beutepanzer_mk_iv_event
+  45:cn_cm_25,cn_m113a1_tow,germ_wiesel_1_tow,il_m113a1_tow,it_m113a1_tow,it_semovente_m41m_90,uk_fv4005
+  52:uk_mark_v,uk_mark_v_event
+  60:jp_navy_120mm_spg,jp_type_75_mlrs
+  78:ussr_su_100p
+  90:germ_raketenjagdpanzer_2,germ_raketenjagdpanzer_2_hot,it_semovente_breda_501,sw_nomads,uk_fv102_striker,uk_fv438_swingfire,ussr_9p149,ussr_9p157,ussr_buk_m3_launcher
+  95:us_m2a2
+  100:fr_char_2c_bis,sw_lvrbv_701
+  110:germ_wiesel_1_mk20,sw_udes_33,us_losat_ccv,ussr_gaz_dshk
+  120:sw_pvrbv_551
+  130:ussr_aero_nkl_26_42
+  132:germ_garford_putilov,germ_garford_putilov_event,uk_garford_putilov_event,ussr_garford_putilov
+  140:fr_char_2c
+  150:it_as_42_47,it_as_42_metropolitana,sw_aero_mr_vp,uk_matilda_hedgehog,ussr_aero_nkl_26`
+
+/** Rounds a second / rounds in a belt or on the launcher / seconds to change it. "+" and "=" stand for the usual name endings. */
+const RATES = `
+  0.05//10:120mm_type_64_mat_launcher+
+  0.08//10:103mm_milan_rocket_launcher,115mm_milan_2_rocket_launcher,125mm_aft_07_rocket_launcher
+  0.08/1/:105mm_rbs_70_launcher+
+  0.08/1/10:103mm_milan_launcher+
+  0.08/1/20:152mm_9m133_btr_82at_launcher+
+  0.09/1/10:180mm_2k4_launcher+
+  0.1//:170mm_bae_swingfire_fv438_launcher+
+  0.1//10:127mm_bgm_71b_tow_rocket_launcher,127mm_bgm_71c_itow_rocket_launcher
+  0.1/1/10:127mm_bgm_71_tow_begleitpanzer_launcher+,127mm_bgm_71_tow_launcher+,127mm_bgm_71_tow_wiesel_launcher+,127mm_rbs_55_tow_launcher+,127mm_rbs_55_tow_udes_launcher+,136mm_k3s_hot_launcher+,150mm_rbs_56_bill_pbv_launcher+
+  0.12/1/:130mm_9m114_launcher+
+  0.13//:142mm_acra+
+  0.15//10:125mm_9m113_rocket_launcher,125mm_9m14_rocket_launcher,125mm_hj_73_rocket_launcher
+  0.15/1/10:125mm_9m113_launcher+
+  0.17//:125mm_d_126+
+  0.45/1/1:209mm_9m33a3_launcher+
+  0.5//:28_20mm_s_pz_b_41+
+  0.5//10:120mm_302_atgm_rocket_launcher
+  0.5/12/1:170mm_57e6_rocket_launcher,180mm_fk_2000_rocket_launcher
+  0.5/2/0.25:127mm_aim_9x+
+  0.5/4/0.25:127mm_aim_9x_nomads+
+  0.5/8/1:239mm_9m331+,239mm_hq_17+
+  0.5/8/15:127mm_iris_t+
+  1.33/3/0.8:30mm_l21a1_rarden+
+  1.5/7/18:178mm_hedgehog+
+  1.67/70/0.2:30mm_denel_gi30+
+  1//:250kg_tt_rocket_launcher
+  1//10:136mm_hot_rocket_launcher,164mm_lfk_ss11_rocket_launcher+,164mm_s11_rocket_launcher
+  1//15:70mm_fim_92e_stinger_machbet_launcher+
+  1//8:158mm_nb_wf_41_rocket_launcher
+  1/1/:130mm_starstreak_hvm_launcher+
+  1/10/6:20mm_fucile_controcarri_s+
+  1/2/15:152mm_9m123_launcher+,70mm_fim_92e_stinger_stormer_launcher+
+  1/3/15:127mm_zt_3_launcher+
+  1/4/10:164mm_nord_s11_rocket_launcher
+  1/4/15:105mm_rbs_70_asrad_launcher+,120mm_9m37m_rocket_launcher,127mm_mim_72_launcher+,127mm_mim_72g_launcher+,127mm_tc_1l_rocket_launcher+,136mm_mephisto_launcher+,152mm_hj_9_launcher+,160mm_sam_1c_launcher+,160mm_sam_1c_slave_launcher+,70mm_fim_92e_stinger_launcher+,70mm_fim_92e_stinger_lav_4_launcher+,72mm_hn_6_launcher+
+  1/5/3:20mm_solothurn_qf_36m+
+  1/8/1:130mm_rapier_launcher+,163mm_vt_1_launcher+
+  1/8/15:130mm_fb_10_rocket_launcher,70mm_fim_92e_stinger_lav_launcher+,80mm_type_91_launcher+
+  10.83/300/50:30mm_hss_831a+
+  10.83/340/50:30mm_hss_831l+
+  10/150/8:14_5mm_kpvt_btr_152=
+  10/160/12:20mm_scotti_isotta_20_70_m41+
+  10/225/8:7_92mm_besa_aa=
+  10/258/25:25mm_pg87_pgz+
+  10/40/13:25mm_pg87+
+  10/50/8:12_7mm_dshk_gaz=
+  10/500/60:7_62mm_maxim=
+  10/63/2:7_62mm_dt_aero=
+  11.67/250/10:15mm_mg151_out_drilling+,20mm_mg151_20_out_drilling+
+  11.67/500/10:15mm_mg151_mid_drilling+,20mm_mg151_20_mid_drilling+
+  11.67/60/3:20mm_hispano_mk_5+
+  12.08/80/8:20mm_akan_m45_b+
+  12.33/350/8:20mm_m693_amx_10+
+  12.5/150/8:20mm_gi_2+
+  12.5/58/20:20mm_tnsh+
+  13.33/50/10:23mm_2a14+
+  14.17/500/1:23mm_2a7+
+  16.6/120/7:20mm_oerlikon_kad_b17+
+  16.6/200/7:20mm_oerlikon_204gk+
+  16.6/75/7:20mm_gai_co1+
+  17.17/100/8:20mm_rh_202_6616+,20mm_rh_202_wiesel+
+  17.17/120/7:20mm_mk_20_1+
+  17.17/200/8:20mm_rh_202_marder+
+  17.17/250/8:20mm_luchs_a2+
+  17.5/500/8:20mm_m139+
+  2.2//8:110mm_m8_rocket_launcher,152mm_rp3_rocket_launcher
+  2.4/2/10:150mm_rbs_56_bill_launcher+
+  2.4/2/5:163mm_roland_2_launcher+,163mm_roland_launcher+,163mm_roland_vt_1_launcher+
+  2.5//:81mm_oerlikon_typ_3z_8dla_raketenautomat+
+  2.5//8:130mm_type_75_rocket_launcher
+  2.5/16/2.5:57mm_ub_16+
+  2.5/19/2.5:70mm_hydra_70+
+  2.5/38/2.5:70mm_hydra_70_magach+
+  2.5/48/30:50mm_firos_6+
+  2.5/9/2:81mm_oerlikon_typ_3z_8dla+
+  2.66/5/0.5:37mm_61_k+
+  2.66/5/1:37mm_type_65+
+  2//:57mm_au_220+,57mm_au_220m+,76mm_oto_breda_76_62+
+  2//0.25:178mm_nasams+
+  2//0.5:130mm_9m120_bmpt_launcher+,160mm_spyder_launcher+
+  2//8:132mm_m13_rocket_launcher,300mm_m31_rocket_launcher
+  2/10/18:158mm_nb_wf_41_gun_rocket_launcher
+  2/10/2:37mm_m1a2+
+  2/12/1:162mm_mgm166_launcher+
+  2/2/10:110mm_mells_rocket_launchr+,110mm_spike_freccia_rocket_launchr+,110mm_spike_kf_41_rocket_launchr+,127mm_bgm_71_tow_m3a3_launcher+,127mm_itow_launcher+,127mm_tow_rocket_launcher,140mm_akeron_mp_rocket_launchr+,152mm_type_79_launcher+
+  2/2/20:130mm_barrier_launcher+
+  2/20/20:70mm_qn201dd_rocket_launcher
+  2/4/0.25:178mm_sl_amraam+
+  2/4/1:151mm_qn502cdd_rocket_launcher
+  2/4/10:140mm_red_arrow_12_rocket_launchr+
+  2/4/15:72mm_9s846_4_rocket_launcher
+  2/4/2:57mm_s_68+,57mm_wa_318+
+  2/4/20:152mm_9m133_launcher+
+  2/5/10:170mm_bae_swingfire_launcher+
+  2/6/10:140mm_mpm_mr_rocket_launchr+
+  2/6/15:360mm_9m317m+,90mm_atam_mistral_rocket_launcher,90mm_atam_mistral+
+  2/8/0.5:40mm_bofors_l60+,40mm_lva_kan_m36+,40mm_m2+
+  2/8/1:152mm_9m311_1m_rocket_launcher,152mm_9m311_rocket_launcher,152mm_mim146,152mm_mim146_launcher+
+  2/8/15:166mm_camm+,180mm_iris_t_sl+,250mm_fm_3000+,320mm_type_03+,380mm_aster_30+
+  20.83/351/50:30mm_2a38m+
+  20.83/484/50:30mm_2a38+,30mm_2a38m1+
+  3.33//:35mm_oerlikon_kde+,40mm_ctc+,57mm_bofors_l70_mk_1+
+  3.33/100/0.2:30mm_bushmaster_2_mk_44_namer+,30mm_rheinmetall_mk_30_2_abm+
+  3.33/100/15:30mm_bushmaster_2_mk_44_freccia_ows+
+  3.33/116/0.2:30mm_rheinmetall_mk_30_2_abm_kf41+
+  3.33/120/8:25mm_m242_desert_warrior+
+  3.33/200/15:30mm_bushmaster_2_mk_44_efv_p1+,30mm_bushmaster_2_mk_44_vilkas+
+  3.33/35/10:35mm_bushmaster_3+
+  3.33/70/10:30mm_bushmaster_2_mk_44_cm34+
+  3.33/75/0.2:30mm_bushmaster_2_mk_44_mct30+
+  3.33/78/0.2:30mm_xm_813+
+  3.33/80/10:30mm_bushmaster_2_mk_44_9030+
+  3.33/90/10:30mm_bushmaster_2_mk_44+
+  3.35/300/0.2:25mm_m242+
+  3/24/8:82mm_m8_launcher+
+  3/4/8:82mm_m8_launcher_nkl_26+
+  3/6/0.38:37mm_flak36+
+  30/385/20:25mm_gau_12u_equalizer+
+  36.66/250/20:25mm_gau_12u+
+  4.17/10/0.38:37mm_gerat_341+
+  4.17/8/0.24:37mm_flak43+,37mm_flak44+
+  4.33/5/5:37mm_sh_37+
+  4.66/10/6:20mm_kwk30+
+  4.66/20/6:20mm_kwk30_222+
+  4/12/3:20mm_breda_20_65_m35+
+  4/4/0.5:40mm_cannone_da_40_70+,40mm_mle51_t1+
+  4/7/0.2:25mm_72k+
+  4/8/0.5:40mm_lva_kan_m48+
+  4/8/6:20mm_breda_m35_l6+
+  5.5/100/1:30mm_zpz02+
+  5.5/100/15:30mm_ztm1_btr+
+  5.5/150/1:30mm_2a72_btr+
+  5.5/250/1:30mm_2a72_bmd+,30mm_2a72+,30mm_zpt_02_zbd_04+,30mm_zpt_99+
+  5//:40mm_kan_strf+
+  5/10/0.5:40mm_lva_kan_m48_veak+
+  5/125/5:40mm_m266+
+  5/20/2.5:12_7mm_m80_20=
+  5/20/3:20mm_type98+
+  5/3/0.5:12_7mm_l21a1=
+  50/1100/20:20mm_m168+
+  6.67/100/8:25mm_cn25_m811+
+  6.67/300/1:30mm_ag_30+
+  6.67/60/1:30mm_ag_17+
+  6/250/1:37mm_type_76+
+  6/36/1:20mm_lva_kan_m40_b+,20mm_pvlv_kan_m40+
+  66.66/800/20:30mm_pgz_625+
+  7.5/10/6:20mm_kwk38+
+  7.5/100/10:30mm_mk103_38+
+  7.5/30/1:20mm_polsten+
+  7.5/30/3:13_2mm_hotchkiss_mle_1930=
+  7.5/30/8:30mm_mk103_45+
+  7.5/50/6:30mm_zk_453+
+  7.5/60/1:20mm_oerlikon+
+  8.33/200/0.2:25mm_m242_hr+
+  8.33/200/25:25mm_zpt90+
+  8.33/270/5:37mm_2a11+
+  8/20/3:20mm_flak38+,20mm_flak38_wirbelwind+
+  8/30/5:20mm_akan_m47_d+
+  9.16/150/1:25mm_oerlikon_kba+
+  9.16/220/1:35mm_pg_99_35_2+
+  9.16/230/1:35mm_ga_35+,35mm_oerlikon_kda_marksman+
+  9.16/250/1:30mm_2a42_md+,30mm_2a42+
+  9.16/320/1:35mm_oerlikon_kda+,35mm_oerlikon_us_xm246+
+  9.16/425/1:30mm_2a42_bmpt+
+  9.33/100/8:25mm_oerlikon_kba_dardo+,25mm_oerlikon_kba_freccia+
+  9.58/1100/12:12_7mm_m2_hb_t77e1=
+  9.58/200/8:12_7mm_m2_hb=_for_m15`
+
+const rows = (s: string) => s.trim().split(/\s+/).map((line) => {
+  const cut = line.indexOf(':')
+  return [line.slice(0, cut), line.slice(cut + 1).split(',')] as const
+})
+
+export const GUN_ARC = new Map<string, number>(rows(ARCS).flatMap(([deg, ids]) => ids.map((id) => [id, +deg] as const)))
+
+export interface Rate { perSecond: number; belt?: number; change?: number }
+export const FIRE_RATE = new Map<string, Rate>(rows(RATES).flatMap(([figures, ids]) => {
+  const [f, belt, change] = figures.split('/')
+  const rate: Rate = { perSecond: +f!, ...(belt && { belt: +belt }), ...(change && { change: +change }) }
+  return ids.map((id) => [id.replace('+', '_user_cannon').replace('=', '_user_machinegun'), rate] as const)
+}))
