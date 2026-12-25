@@ -177,7 +177,7 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
           {here.map((s, i) => (
             <li key={`${s.at}${s.title}`} data-on={picked === i || undefined}>
               <button type="button" onClick={() => { setFull(false); setPicked(picked === i ? null : i) }} aria-expanded={picked === i}>
-                <b className={tone(s) || undefined}>{i + 1}</b><span>{s.title}</span><small>{(planOf(s)?.roles ?? []).map((r) => ROLES[r]).join(', ') || SPOT[s.kind]}{squares && gridRef(squares, s.at as [number, number]) ? `, ${gridRef(squares, s.at as [number, number])}` : ''}</small>
+                <b className={tone(s) || undefined}>{i + 1}</b><span>{s.title}</span><small>{s.gem ? 'Hidden gem, ' : ''}{(planOf(s)?.roles ?? []).map((r) => ROLES[r]).join(', ') || SPOT[s.kind]}{squares && gridRef(squares, s.at as [number, number]) ? `, ${gridRef(squares, s.at as [number, number])}` : ''}</small>
               </button>
               {picked === i && ground && <SpotCard spot={s} plan={planOf(s)} map={squares ?? ground} passed={passed} next={onward(s)} />}
             </li>

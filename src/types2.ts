@@ -129,6 +129,8 @@ export interface Spot {
   looks?: [number, number]
   side?: 1 | 2
   origin: 'player' | 'terrain'
+  /** Players say few people know it */
+  gem?: boolean
   /** Which version of the map, for maps that have more than one: a key in layouts.json */
   layout?: string
   /** How the other side gets round it, in the words of players, and points along that way */
