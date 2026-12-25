@@ -562,7 +562,9 @@ def one_map(job):
                 continue
             got = p.route(i, told[1] if told else None)
             if s.get('way'):
-                stops = [f.nearest(np.array(q, float), f.drive) for q in s['way']]
+                # A corner of a drawn way can land on a patch that rocks cut off, so take the nearest ground with a way to it.
+                reach = f.drive & np.any([np.isfinite(near) for _, (near, _), _ in p.trees], 0)
+                stops = [f.nearest(np.array(q, float), reach) for q in s['way']]
                 first = p.route(stops[0], np.array(s['way'][0], float))
                 long = first and through(p, first[1], [*stops[1:], i])
                 if long is not None:

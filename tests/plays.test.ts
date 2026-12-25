@@ -26,6 +26,15 @@ describe('sightlines, five-second stops and the next position', () => {
     }
     expect(n).toBeGreaterThan(50)
   })
+  it('the ways drawn by hand are followed corner by corner', () => {
+    const drawn = all.filter(({ s }) => (s as { way?: number[][] }).way)
+    expect(drawn.length).toBe(5)
+    for (const { s, p } of drawn) for (const c of (s as { way?: number[][] }).way!) {
+      const pts = p.ways[0]!.line.flatMap((l) => l.pts)
+      const off = Math.min(...pts.slice(1).map((b, i) => { const a = pts[i]!, [dx, dz] = [b[0] - a[0], b[1] - a[1]], u = Math.min(Math.max(((c[0]! - a[0]) * dx + (c[1]! - a[1]) * dz) / Math.max(dx * dx + dz * dz, 1), 0), 1); return Math.hypot(a[0] + dx * u - c[0]!, a[1] + dz * u - c[1]!) }))
+      expect(off, `${key(s)} at ${c}`).toBeLessThan(35)
+    }
+  })
   it('the next position is another one on the same version of the map', () => {
     for (const { s, p } of all) if (p.next) {
       const to = byKey.get(p.next.key)
