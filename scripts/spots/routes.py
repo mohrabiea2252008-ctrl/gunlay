@@ -367,21 +367,30 @@ def counters(plan, spot, up, mine, target):
     """The two best places to shoot this position from, for the other side."""
     f = plan.field
     d = np.hypot(f.x - spot[0], f.z - spot[1])
-    ok = f.stand & np.isfinite(plan.foe_dist) & (up <= GUN) & (d > 180) & (d < 1500) & (plan.foe_dist < mine * 1.25)
+    clear = f.stand & np.isfinite(plan.foe_dist) & (up <= GUN)
+    # Best from a distance and early in the match. Where the ground allows neither, a closer or a later place still beats none.
+    for near, far, late, room in ((180, 1500, 1.25, .3), (180, 1500, 3, .3), (60, 1500, 9, .12), (20, 1500, 9, .03)):
+        out = shooters(f, clear & (d > near) & (d < far) & (plan.foe_dist < mine * late), room, spot, target, mine, plan.foe_dist, d)
+        if out:
+            return out
+    return []
+
+
+def shooters(f, ok, room, spot, target, mine, foe_dist, d):
     if not ok.any():
         return []
     back = f.y - ndimage.uniform_filter(f.y.reshape(f.nz, f.nx), 9, mode='nearest').ravel()
     aim, to = target - spot, np.stack([f.x - spot[0], f.z - spot[1]])
     away = 1 - (aim[0] * to[0] + aim[1] * to[1]) / np.maximum(np.hypot(*aim) * d, 1)  # 0 ahead, 2 behind
     share = ndimage.uniform_filter(ok.reshape(f.nz, f.nx).astype(np.float32), 5, mode='nearest').ravel()
-    score = share * 1.5 + np.clip(away, 0, 1) * .8 - plan.foe_dist / max(mine, 1) * .6 + np.clip(back / 4, -.5, .5) - np.abs(d - 700) / 1500
+    score = share * 1.5 + np.clip(away, 0, 1) * .8 - foe_dist / max(mine, 1) * .6 + np.clip(back / 4, -.5, .5) - np.abs(d - 700) / 1500
     score[~ok] = -9
     out = []
     for i in np.argsort(-score):
         if score[i] <= -9 or len(out) == 2:
             break
         p = np.array([f.x[i], f.z[i]])
-        if all(np.hypot(*(p - q)) > 260 for q in out) and share[i] > .3:
+        if all(np.hypot(*(p - q)) > 260 for q in out) and share[i] > room:
             out.append(p)
     return out
 

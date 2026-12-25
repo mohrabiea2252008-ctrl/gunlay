@@ -1,0 +1,771 @@
+[
+ {
+  "map": "avg_rheinland",
+  "at": [
+   3645,
+   2180
+  ],
+  "precision": 30,
+  "side": 1,
+  "kind": "overwatch",
+  "looks": [
+   3923,
+   2223
+  ],
+  "title": "Gap onto the long road",
+  "note": "Come up from the south spawn and stop at the gap south of the long road. You can shoot east to B and west to the north side of A.",
+  "beat": "Do not drive down the road. Come at it through the park on its east side.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/favoured-approach-routes-behaviors-copied-from-others-e-g-dieseluftwaffel/125076",
+   "site": "War Thunder forum",
+   "date": "2024-07-08"
+  }
+ },
+ {
+  "map": "avg_syria",
+  "at": [
+   798,
+   -533
+  ],
+  "precision": 25,
+  "side": 1,
+  "kind": "overwatch",
+  "looks": [
+   797,
+   -1000
+  ],
+  "title": "North end of main street",
+  "note": "Drive in from the east and turn south at the top of the main street. You see down the whole street, past B towards C.",
+  "beat": "Stay off the street and come round behind, over the open ground on the A side.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/favoured-approach-routes-behaviors-copied-from-others-e-g-dieseluftwaffel/125076",
+   "site": "War Thunder forum",
+   "date": "2024-07-08"
+  }
+ },
+ {
+  "map": "avg_africa_desert",
+  "layout": "big",
+  "at": [
+   2525,
+   2135
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "spawn-watch",
+  "looks": [
+   2822,
+   1785
+  ],
+  "title": "Road south of the castle",
+  "note": "From the road between the hills you look down into the eastern enemy spawn, about 500 m away.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/ground-maps-designed-spawn-camp-position/199221",
+   "site": "War Thunder forum",
+   "date": "2024-12-28"
+  }
+ },
+ {
+  "map": "avg_karpaty_passage",
+  "at": [
+   855,
+   1160
+  ],
+  "precision": 60,
+  "side": 2,
+  "kind": "spawn-watch",
+  "looks": [
+   842,
+   529
+  ],
+  "title": "South-west edge of A",
+  "note": "Once A is yours you can look into both southern spawns from here.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/easy-fix-for-spawn-camping/254441/84",
+   "site": "War Thunder forum",
+   "date": "2026-01-10"
+  }
+ },
+ {
+  "map": "avg_mozdok",
+  "layout": "small",
+  "at": [
+   2380,
+   2760
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "flank",
+  "looks": [
+   2313,
+   3014
+  ],
+  "title": "River bed south of C",
+  "note": "Follow the river bed round to the south of C and come up on its side. Most people only fight over B and never look here.",
+  "beat": "Watch the river bank from the high ground at C.",
+  "gem": true,
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_mozdok",
+  "layout": "small",
+  "at": [
+   2350,
+   2830
+  ],
+  "precision": 60,
+  "side": 2,
+  "kind": "ambush",
+  "looks": [
+   1930,
+   2940
+  ],
+  "title": "Low ground south of C",
+  "note": "Wait here and look west. A lot of enemies park on the hill south of B, and you see their side.",
+  "beat": "Come up the river bed from the south-west and hit it from below.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_mozdok",
+  "layout": "small",
+  "at": [
+   2640,
+   2320
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "overwatch",
+  "looks": [
+   2400,
+   3230
+  ],
+  "title": "Hills in the south-east",
+  "note": "You get here in cover from the south spawn. Then you shoot at everyone who drives from the north spawn to B or C.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/stop-removing-sniper-positions-from-long-range-maps/70470/201",
+   "site": "War Thunder forum",
+   "date": "2024-02-05"
+  }
+ },
+ {
+  "map": "avg_vlaanderen",
+  "at": [
+   210,
+   1415
+  ],
+  "precision": 25,
+  "side": 2,
+  "kind": "overwatch",
+  "looks": [
+   513,
+   1018
+  ],
+  "title": "Windmill in the north-west",
+  "note": "Park beside the windmill. You cover A, the road coming up to it from the south, and some of B.",
+  "beat": "Creep up along the west edge of the map, past the wrecked airship.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/flanders-map-is-garbage/41481/77",
+   "site": "War Thunder forum",
+   "date": "2023-11-08"
+  }
+ },
+ {
+  "map": "avg_vlaanderen",
+  "at": [
+   308,
+   1267
+  ],
+  "precision": 25,
+  "side": 2,
+  "kind": "ambush",
+  "looks": [
+   513,
+   1018
+  ],
+  "title": "Ruined house north-west of A",
+  "note": "Stand between the ruined house and the blue one. You help your team at A and cover the road on its west side.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/flanders-map-is-garbage/41481/77",
+   "site": "War Thunder forum",
+   "date": "2023-11-08"
+  }
+ },
+ {
+  "map": "avg_vlaanderen",
+  "at": [
+   336,
+   1134
+  ],
+  "precision": 30,
+  "side": 2,
+  "kind": "brawl",
+  "looks": [
+   513,
+   1018
+  ],
+  "title": "Mounds west of A",
+  "note": "Use the mounds and the plane wreck as cover to take A and then hold it.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/flanders-map-is-garbage/41481/77",
+   "site": "War Thunder forum",
+   "date": "2023-11-08"
+  }
+ },
+ {
+  "map": "avg_vlaanderen",
+  "at": [
+   708,
+   788
+  ],
+  "precision": 30,
+  "side": 2,
+  "kind": "spawn-watch",
+  "looks": [
+   482,
+   164
+  ],
+  "title": "Trees by the small lake",
+  "note": "Look through the trees to the south-west and you see the enemy's western spawn. Do not go much further south or you show up on their map.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/flanders-map-is-garbage/41481/77",
+   "site": "War Thunder forum",
+   "date": "2023-11-08"
+  }
+ },
+ {
+  "map": "avg_falklands",
+  "at": [
+   2730,
+   3140
+  ],
+  "precision": 60,
+  "kind": "overwatch",
+  "looks": [
+   2683,
+   2817
+  ],
+  "title": "Shore rocks north of C",
+  "note": "Sit by the big rocks at the water, north of C, and look south over the channel at C. The sea is behind you, so nobody gets round you.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/new-darwin-hill-location-and-map-improvements/348846/289",
+   "site": "War Thunder forum",
+   "date": "2026-10-05"
+  }
+ },
+ {
+  "map": "avg_ireland",
+  "at": [
+   733,
+   830
+  ],
+  "precision": 30,
+  "side": 2,
+  "kind": "overwatch",
+  "looks": [
+   1033,
+   1091
+  ],
+  "title": "Rock ring west of C",
+  "note": "High ground with rocks all round you. You look down on the road and bridges at B and over towards C.",
+  "beat": "Blind it with smoke, call artillery on the rocks or bomb it from the air.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/ash-river-issue/202685/7",
+   "site": "War Thunder forum",
+   "date": "2026-08-11"
+  }
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   5138,
+   -935
+  ],
+  "precision": 30,
+  "side": 1,
+  "kind": "hull-down",
+  "looks": [
+   4743,
+   -559
+  ],
+  "title": "Trees west of the centre hill",
+  "note": "Sit hull down among the trees here and you look into the western red spawn.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/karelia-map-is-broken-entirely/327572/5",
+   "site": "War Thunder forum",
+   "date": "2026-05-21"
+  }
+ },
+ {
+  "map": "avg_poland",
+  "layout": "small",
+  "at": [
+   1790,
+   2447
+  ],
+  "precision": 40,
+  "side": 2,
+  "kind": "spawn-watch",
+  "looks": [
+   2739,
+   2121
+  ],
+  "title": "Open field north-west of A",
+  "note": "From this field you can hit tanks as they leave the north-east spawn, about a kilometre away. You have no cover, so shoot and move.",
+  "beat": "The tank stands in the open, so look this way as you leave the spawn and shoot first.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/why-are-sniping-spots-being-removed-from-maps/32440/16",
+   "site": "War Thunder forum",
+   "date": "2023-10-03"
+  }
+ },
+ {
+  "map": "avg_poland_snow",
+  "layout": "small",
+  "at": [
+   1790,
+   2447
+  ],
+  "precision": 40,
+  "side": 2,
+  "kind": "spawn-watch",
+  "looks": [
+   2739,
+   2121
+  ],
+  "title": "Open field north-west of A",
+  "note": "From this field you can hit tanks as they leave the north-east spawn, about a kilometre away. You have no cover, so shoot and move.",
+  "beat": "The tank stands in the open, so look this way as you leave the spawn and shoot first.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/why-are-sniping-spots-being-removed-from-maps/32440/16",
+   "site": "War Thunder forum",
+   "date": "2023-10-03"
+  }
+ },
+ {
+  "map": "avg_abandoned_town",
+  "at": [
+   276,
+   17
+  ],
+  "precision": 60,
+  "side": 2,
+  "kind": "overwatch",
+  "looks": [
+   347,
+   115
+  ],
+  "title": "Point A by the bridge",
+  "note": "Get to A first and watch the bridge. The other team has to cross the river in plain view of you.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://en.namu.wiki/w/%EC%9B%8C%20%EC%8D%AC%EB%8D%94/%EB%A7%B5/%EC%A7%80%EC%83%81%EC%A0%84",
+   "site": "NamuWiki",
+   "date": "2026-10-29"
+  }
+ },
+ {
+  "map": "avg_ireland",
+  "at": [
+   1025,
+   700
+  ],
+  "precision": 60,
+  "kind": "overwatch",
+  "looks": [
+   1000,
+   772
+  ],
+  "title": "Hill south of C",
+  "note": "Both teams fight over this hill. From here you look down on C and can stop anyone who tries to take it.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://en.namu.wiki/w/%EC%9B%8C%20%EC%8D%AC%EB%8D%94/%EB%A7%B5/%EC%A7%80%EC%83%81%EC%A0%84",
+   "site": "NamuWiki",
+   "date": "2026-10-29"
+  }
+ },
+ {
+  "map": "avg_aral_sea",
+  "at": [
+   1800,
+   1478
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "hull-down",
+  "looks": [
+   2294,
+   1875
+  ],
+  "title": "Rail tracks south of town",
+  "note": "Keep the hull low and only show the turret. You watch all of C and the way down to it from the north-east spawn.",
+  "beat": "He is busy looking east. Come down through the town from B and hit his side.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/puma-ifv/199287/16",
+   "site": "War Thunder forum",
+   "date": "2026-05-28"
+  }
+ },
+ {
+  "map": "avg_aral_sea",
+  "at": [
+   1930,
+   1490
+  ],
+  "precision": 50,
+  "side": 1,
+  "kind": "flank",
+  "looks": [
+   2294,
+   1875
+  ],
+  "title": "Coal heap south of town",
+  "note": "Go here straight from the southern spawn. Players who push past C to camp your spawn show you their side.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_aral_sea",
+  "at": [
+   2005,
+   2300
+  ],
+  "precision": 60,
+  "side": 2,
+  "kind": "hull-down",
+  "looks": [
+   2294,
+   1875
+  ],
+  "title": "North-east of the town",
+  "note": "The northern team's place to watch C. You also cover the open ground south of it.",
+  "beat": "He looks south-east. Come out of the north end of the town and hit his side.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/puma-ifv/199287/16",
+   "site": "War Thunder forum",
+   "date": "2026-05-28"
+  }
+ },
+ {
+  "map": "avg_northern_india",
+  "layout": "version-1",
+  "at": [
+   -1400,
+   -1130
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "hull-down",
+  "looks": [
+   -1367,
+   -3028
+  ],
+  "title": "Hill by the north-east spawn",
+  "note": "Hull down just south of your right spawn. You reach the southern spawn exits and also cover A and B.",
+  "beat": "The high ground on the south-west side has a clear line to this ledge. Shoot it from there.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/free-spaas-are-too-powerful/293756/609",
+   "site": "War Thunder forum",
+   "date": "2026-02-06"
+  }
+ },
+ {
+  "map": "avg_northern_india",
+  "layout": "version-1",
+  "at": [
+   -2177,
+   -965
+  ],
+  "precision": 35,
+  "side": 1,
+  "kind": "spawn-watch",
+  "looks": [
+   -1367,
+   -3028
+  ],
+  "title": "Road bend by the north-west spawn",
+  "note": "Turn right out of the spawn and stop on the bend. You shoot right down the valley at the southern spawn exits.",
+  "beat": "Take B, follow the road towards A and shoot up from behind the small hill there.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/fix-pradesh/300429/5",
+   "site": "War Thunder forum",
+   "date": "2026-01-14"
+  }
+ },
+ {
+  "map": "avg_lazzaro_italy_new_city",
+  "at": [
+   -15,
+   10
+  ],
+  "precision": 60,
+  "kind": "flank",
+  "looks": [
+   -29,
+   117
+  ],
+  "title": "Street just south of A",
+  "note": "Wait in the street below A and hit whoever is capping it from the side.",
+  "beat": "Come up from the ring road south of him and you are behind him.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "layout": "big",
+  "at": [
+   -1040,
+   1810
+  ],
+  "precision": 50,
+  "side": 1,
+  "kind": "hull-down",
+  "looks": [
+   -1318,
+   2528
+  ],
+  "title": "East slope south of C",
+  "note": "Sit still with only the turret showing. You cover C and B, and tanks coming down from the north-east spawn.",
+  "beat": "Straight shots rarely work here. Send a plane or a missile that hits from above.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/puma-ifv/199287/16",
+   "site": "War Thunder forum",
+   "date": "2026-05-28"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "layout": "big",
+  "at": [
+   -1200,
+   1530
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "overwatch",
+  "looks": [
+   -1318,
+   2528
+  ],
+  "title": "Low end of the east slope",
+  "note": "A short drive from the south-east spawn. You look over C and B from far back.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/puma-ifv/199287/16",
+   "site": "War Thunder forum",
+   "date": "2026-05-28"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "layout": "big",
+  "at": [
+   -1560,
+   2885
+  ],
+  "precision": 60,
+  "side": 2,
+  "kind": "overwatch",
+  "looks": [
+   -1318,
+   2528
+  ],
+  "title": "Rise north-west of C",
+  "note": "You look down on C and across to B. The slope behind you hides you after each shot.",
+  "beat": "You can shoot back at it from the east slope south of C.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/puma-ifv/199287/16",
+   "site": "War Thunder forum",
+   "date": "2026-05-28"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "layout": "big",
+  "at": [
+   -2560,
+   3420
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "spawn-watch",
+  "looks": [
+   -2035,
+   3597
+  ],
+  "title": "Big hill between the northern spawns",
+  "note": "A long drive, but from the top you see both northern spawns.",
+  "beat": "The top is narrow and open to both spawns. Go at it from both sides at once.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/chieftain-mk-3-5-help/256447/9",
+   "site": "War Thunder forum",
+   "date": "2025-08-10"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy_snow",
+  "layout": "big",
+  "at": [
+   -1040,
+   1810
+  ],
+  "precision": 50,
+  "side": 1,
+  "kind": "hull-down",
+  "looks": [
+   -1318,
+   2528
+  ],
+  "title": "East slope south of C",
+  "note": "Sit still with only the turret showing. You cover C and B, and tanks coming down from the north-east spawn.",
+  "beat": "Straight shots rarely work here. Send a plane or a missile that hits from above.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/puma-ifv/199287/16",
+   "site": "War Thunder forum",
+   "date": "2026-05-28"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy_snow",
+  "layout": "big",
+  "at": [
+   -1200,
+   1530
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "overwatch",
+  "looks": [
+   -1318,
+   2528
+  ],
+  "title": "Low end of the east slope",
+  "note": "A short drive from the south-east spawn. You look over C and B from far back.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/puma-ifv/199287/16",
+   "site": "War Thunder forum",
+   "date": "2026-05-28"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy_snow",
+  "layout": "big",
+  "at": [
+   -1560,
+   2885
+  ],
+  "precision": 60,
+  "side": 2,
+  "kind": "overwatch",
+  "looks": [
+   -1318,
+   2528
+  ],
+  "title": "Rise north-west of C",
+  "note": "You look down on C and across to B. The slope behind you hides you after each shot.",
+  "beat": "You can shoot back at it from the east slope south of C.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/puma-ifv/199287/16",
+   "site": "War Thunder forum",
+   "date": "2026-05-28"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy_snow",
+  "layout": "big",
+  "at": [
+   -2560,
+   3420
+  ],
+  "precision": 60,
+  "side": 1,
+  "kind": "spawn-watch",
+  "looks": [
+   -2035,
+   3597
+  ],
+  "title": "Big hill between the northern spawns",
+  "note": "A long drive, but from the top you see both northern spawns.",
+  "beat": "The top is narrow and open to both spawns. Go at it from both sides at once.",
+  "origin": "player",
+  "checked": true,
+  "source": {
+   "url": "https://forum.warthunder.com/t/chieftain-mk-3-5-help/256447/9",
+   "site": "War Thunder forum",
+   "date": "2025-08-10"
+  }
+ }
+]

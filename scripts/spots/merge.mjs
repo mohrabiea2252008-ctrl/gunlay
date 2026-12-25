@@ -89,7 +89,7 @@ const video = (s) => /[?&]v=([\w-]{11})/.exec(s.source?.url ?? '')?.[1]
 const watched = new Set(all.filter((s) => s.seen).map((s) => `${s.map}:${video(s)}`))
 const dropped = new Map(), drop = (why) => dropped.set(why, (dropped.get(why) ?? 0) + 1)
 const kept = []
-for (const raw of all.filter((s) => s.origin === 'player').sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn) || Number(!!b.marked) - Number(!!a.marked) || Number(!!b.seen) - Number(!!a.seen) || Number(!!(b.flank ?? b.beat)) - Number(!!(a.flank ?? a.beat)))) {
+for (const raw of all.filter((s) => s.origin === 'player').sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn) || Number(!!b.checked) - Number(!!a.checked) || Number(!!b.marked) - Number(!!a.marked) || Number(!!b.seen) - Number(!!a.seen) || Number(!!(b.flank ?? b.beat)) - Number(!!(a.flank ?? a.beat)))) {
   const m = maps.get(raw.map)
   if (!m || !within(m, raw.at)) { drop('outside the map'); continue }
   if (UNREACHED.has(`${raw.map}:${Math.round(raw.at[0])},${Math.round(raw.at[1])}`)) { drop('no way there'); continue }
@@ -152,9 +152,10 @@ for (const list of groups.values()) {
 // review.json: someone looked at the source of every position again. Only what held up stays, with the corrections.
 if (existsSync(`${dir}/review.json`)) {
   const review = read(`${dir}/review.json`), spot = (s, map) => `${map}${s.layout ? `~${s.layout}` : ''}:${s.at.map((v) => Math.floor(v + 0.5)).join()}:${s.kind}`
-  const checked = kept.splice(0).sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn))
+  const checked = kept.splice(0).sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn) || Number(!!b.checked) - Number(!!a.checked))
   for (const s of checked) {
-    if (s.drawn) { kept.push(s); continue }
+    // `checked`: found after the review, with its source opened, a way there and the gun pointing the right way.
+    if (s.drawn || s.checked) { delete s.checked; kept.push(s); continue }
     const r = review[spot(s, s.map)] ?? review[spot(s, s.map.replace(/_snow$/, ''))]
     if (r?.verdict !== 'real' && r?.verdict !== 'fix') { drop(r ? `review: ${r.verdict}` : 'not reviewed'); continue }
     const { verdict: _, why: __, ...change } = r, o = { ...s, ...change }

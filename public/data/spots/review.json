@@ -239,6 +239,10 @@
  "avg_fulda~small:2451,1871:overwatch": {
   "verdict": "fix",
   "why": "The old wiki page now asks for a login, so I could not read it. A forum guide I did read says to go to the castle, climb the stairs and camp there.",
+  "looks": [
+   1930,
+   2242
+  ],
   "note": "Drive up into the castle, take the ramps to the top and shoot down from there. It is a capture point, so expect fights at very short range inside the walls.",
   "source": {
    "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",

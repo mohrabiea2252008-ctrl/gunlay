@@ -61,6 +61,12 @@ def excluded(areas):
     return out
 
 
+def holds(shape, p):
+    c, a, b = shape
+    d = np.array(p, float) - c
+    return abs(d @ a) <= a @ a / 2 and abs(d @ b) <= b @ b / 2
+
+
 def middle(areas, members):
     points = [areas[m]['tm'][3] for m in members if m in areas]
     return [float(np.mean([p[0] for p in points])), float(np.mean([p[2] for p in points]))] if points else None
@@ -126,7 +132,9 @@ def layouts(missions, entry):
                 continue
             name = next((a['name'] for a in entry.get('areas', []) if overlap((*a['sw'], *a['ne']), b) > .85), None)
             out.append({'name': name or MODES.get(mode, 'Infantry'), 'stem': m.stem, 'mode': mode, 'zones': zones,
-                        'spawns': unique, 'bounds': b, 'exclude': excluded(m.areas)})
+                        'spawns': unique, 'bounds': b,
+                        # A box with a zone or a spawn in it keeps something else out, not tanks (Ash River has one).
+                        'exclude': [x for x in excluded(m.areas) if not any(holds(x, p) for p in [z[1] for z in zones] + [a for _, a in unique])]})
         if out:
             break
     for i, o in enumerate(out):  # a name must point at one layout
