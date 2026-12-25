@@ -657,7 +657,7 @@ def with_matches(missions, entry, lays, spots):
             names = ('the blue cap', 'the red cap') if p['mode'] == 'bttl' else ('the cap',)
             key, b = f"{o['key'] or ''}#{n}", p['bounds']
             more.append({**o, 'key': key, 'bounds': b, 'spawns': p['spawns'], 'zones': [(name, at, r) for name, (_, at, r) in zip(names, p['zones'])]})
-            copies += [(f'{k}#{n}', {**s, 'layout': key}) for k, s in spots if (not s.get('layout') or s['layout'] == o['key']) and not s.get('drawn')
+            copies += [(f'{k}#{n}', {**s, 'layout': key}) for k, s in spots if (not s.get('layout') or s['layout'] == o['key']) and not s.get('way')
                        and b[0] <= s['at'][0] <= b[2] and b[1] <= s['at'][1] <= b[3]]
     return lays + more, spots + copies
 

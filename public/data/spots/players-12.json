@@ -1,0 +1,343 @@
+[
+ {
+  "map": "avg_abandoned_factory",
+  "at": [
+   2018,
+   2089
+  ],
+  "precision": 25,
+  "kind": "spawn-watch",
+  "title": "Hall corner north-west of B",
+  "note": "Look past the long hall and you see the red spawn. Pull back behind the corner after each shot.",
+  "side": 1,
+  "origin": "player",
+  "drawn": true,
+  "sights": [
+   [
+    2187,
+    2390
+   ]
+  ],
+  "looks": [
+   2187,
+   2390
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+   "site": "War Thunder forum",
+   "date": "2025-02-11"
+  }
+ },
+ {
+  "map": "avg_abandoned_factory",
+  "at": [
+   2385,
+   1957
+  ],
+  "precision": 25,
+  "kind": "spawn-watch",
+  "title": "North-west corner of A",
+  "note": "You can see all the way to the red spawn from here. Shoot what drives out, then back up into the ruins.",
+  "side": 1,
+  "origin": "player",
+  "drawn": true,
+  "sights": [
+   [
+    2168,
+    2342
+   ],
+   [
+    2305,
+    2215
+   ]
+  ],
+  "looks": [
+   2168,
+   2342
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+   "site": "War Thunder forum",
+   "date": "2025-02-11"
+  }
+ },
+ {
+  "map": "avg_abandoned_factory",
+  "at": [
+   2442,
+   2008
+  ],
+  "precision": 25,
+  "kind": "spawn-watch",
+  "title": "North side of A",
+  "note": "Straight look up the road to the red side. Go here once A is yours.",
+  "side": 1,
+  "origin": "player",
+  "drawn": true,
+  "sights": [
+   [
+    2418,
+    2253
+   ]
+  ],
+  "looks": [
+   2418,
+   2253
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+   "site": "War Thunder forum",
+   "date": "2025-02-11"
+  }
+ },
+ {
+  "map": "avg_abandoned_factory",
+  "at": [
+   2620,
+   1902
+  ],
+  "precision": 25,
+  "kind": "spawn-watch",
+  "title": "East edge past A",
+  "note": "From the far east edge both teams can look into the other one’s spawn. Check it before you push A.",
+  "origin": "player",
+  "drawn": true,
+  "sights": [
+   [
+    2349,
+    2374
+   ],
+   [
+    2448,
+    1546
+   ]
+  ],
+  "looks": [
+   2349,
+   2374
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+   "site": "War Thunder forum",
+   "date": "2025-02-11"
+  }
+ },
+ {
+  "map": "avg_abandoned_factory",
+  "at": [
+   2368,
+   1849
+  ],
+  "precision": 25,
+  "kind": "spawn-watch",
+  "title": "South-west of A",
+  "note": "You look down the road into the blue spawn. The walls here hide your hull.",
+  "side": 2,
+  "origin": "player",
+  "drawn": true,
+  "sights": [
+   [
+    2194,
+    1470
+   ]
+  ],
+  "looks": [
+   2194,
+   1470
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+   "site": "War Thunder forum",
+   "date": "2025-02-11"
+  }
+ },
+ {
+  "map": "avg_abandoned_factory",
+  "at": [
+   2439,
+   1871
+  ],
+  "precision": 25,
+  "kind": "spawn-watch",
+  "title": "South side of A",
+  "note": "Straight look south, tanks coming up from the blue spawn drive right into it.",
+  "side": 2,
+  "origin": "player",
+  "drawn": true,
+  "sights": [
+   [
+    2423,
+    1502
+   ]
+  ],
+  "looks": [
+   2423,
+   1502
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+   "site": "War Thunder forum",
+   "date": "2025-02-11"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -1117,
+   3128
+  ],
+  "precision": 25,
+  "kind": "overwatch",
+  "title": "Ridge north of C",
+  "note": "Drive up behind the ridge and stay on top. You see C, the villages west of it and the whole east side.",
+  "side": 2,
+  "layout": "big",
+  "origin": "player",
+  "drawn": true,
+  "way": [
+   [
+    -1653,
+    3465
+   ],
+   [
+    -1173,
+    3330
+   ],
+   [
+    -1092,
+    3218
+   ]
+  ],
+  "sights": [
+   [
+    -1888,
+    2184
+   ],
+   [
+    -2386,
+    2367
+   ],
+   [
+    -995,
+    1357
+   ],
+   [
+    -1845,
+    1245
+   ]
+  ],
+  "looks": [
+   -1888,
+   2184
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/lets-talk-about-ground-map-strategy/115607/7",
+   "site": "War Thunder forum",
+   "date": "2024-06-11"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -1957,
+   2264
+  ],
+  "precision": 25,
+  "kind": "ambush",
+  "title": "Low ridge between B and C",
+  "note": "Come up from the south behind the low ground. From here you cover C on one side and the field north of B on the other.",
+  "side": 1,
+  "layout": "big",
+  "origin": "player",
+  "drawn": true,
+  "way": [
+   [
+    -1615,
+    1166
+   ],
+   [
+    -1703,
+    1310
+   ],
+   [
+    -1840,
+    1565
+   ],
+   [
+    -1888,
+    1694
+   ],
+   [
+    -1987,
+    1862
+   ],
+   [
+    -2085,
+    2110
+   ]
+  ],
+  "sights": [
+   [
+    -1384,
+    2592
+   ],
+   [
+    -2072,
+    2835
+   ]
+  ],
+  "looks": [
+   -1384,
+   2592
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/lets-talk-about-ground-map-strategy/115607/7",
+   "site": "War Thunder forum",
+   "date": "2024-06-11"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -2960,
+   868
+  ],
+  "precision": 25,
+  "kind": "overwatch",
+  "title": "Small hill by the southern spawn",
+  "note": "Right next to your spawn. You see the south side of the town and A, good for long shots early on.",
+  "side": 1,
+  "layout": "big",
+  "origin": "player",
+  "drawn": true,
+  "way": [
+   [
+    -2615,
+    802
+   ],
+   [
+    -2905,
+    815
+   ]
+  ],
+  "sights": [
+   [
+    -3144,
+    2073
+   ],
+   [
+    -3721,
+    1905
+   ]
+  ],
+  "looks": [
+   -3144,
+   2073
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/lets-talk-about-ground-map-strategy/115607/7",
+   "site": "War Thunder forum",
+   "date": "2024-06-11"
+  }
+ }
+]

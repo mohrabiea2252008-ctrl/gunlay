@@ -12,7 +12,7 @@ const all = spots.flatMap((s) => (plans[key(s)] ? [{ s, p: plans[key(s)]! }] : [
 describe('sightlines, five-second stops and the next position', () => {
   it('nearly every position has a sightline, and none is absurdly short or long', () => {
     expect(all.filter(({ p }) => p.sights.length).length / all.length).toBeGreaterThan(0.75)
-    for (const { s, p } of all) for (const q of p.sights) { if (!s.sights) expect(gap(s.at, q), key(s)).toBeGreaterThan(80); expect(gap(s.at, q), key(s)).toBeLessThan(1500) }
+    for (const { s, p } of all) for (const q of p.sights) { if (!s.sights) expect(gap(s.at, q), key(s)).toBeGreaterThan(80); expect(gap(s.at, q), key(s)).toBeLessThan(s.drawn ? 2100 : 1500) }
   })
   it('a stop lies on the way in, once, and has something to look at', () => {
     let n = 0
@@ -28,7 +28,8 @@ describe('sightlines, five-second stops and the next position', () => {
   })
   it('the ways drawn by hand are followed corner by corner', () => {
     const drawn = all.filter(({ s }) => (s as { way?: number[][] }).way)
-    expect(drawn.length).toBe(5)
+    // Five on Carpathians, three on Big Maginot Line and its winter copy.
+    expect(drawn.length).toBe(11)
     for (const { s, p } of drawn) for (const c of (s as { way?: number[][] }).way!) {
       const pts = p.ways[0]!.line.flatMap((l) => l.pts)
       const off = Math.min(...pts.slice(1).map((b, i) => { const a = pts[i]!, [dx, dz] = [b[0] - a[0], b[1] - a[1]], u = Math.min(Math.max(((c[0]! - a[0]) * dx + (c[1]! - a[1]) * dz) / Math.max(dx * dx + dz * dz, 1), 0), 1); return Math.hypot(a[0] + dx * u - c[0]!, a[1] + dz * u - c[1]!) }))
@@ -47,8 +48,15 @@ describe('sightlines, five-second stops and the next position', () => {
   it('stays inside its version of the map', () => {
     for (const { s, p } of all) { const v = layouts[s.map]!.find((x) => x.key === (s.layout ?? null)) ?? layouts[s.map]![0]!; for (const q of p.sights) for (const i of [0, 1] as const) { expect(q[i], key(s)).toBeGreaterThan(v.sw[i] - 60); expect(q[i], key(s)).toBeLessThan(v.ne[i] + 60) } }
   })
+  it('keeps the positions drawn for Abandoned Factory and Big Maginot Line, with their sightlines', () => {
+    const at = (map: string) => all.filter(({ s }) => s.drawn && s.map === map)
+    expect(at('avg_abandoned_factory').length).toBe(6)
+    expect(at('avg_sector_montmedy').length).toBe(3)
+    expect(at('avg_sector_montmedy_snow').length).toBe(3)
+    for (const { s, p } of [...at('avg_abandoned_factory'), ...at('avg_sector_montmedy')]) expect(p.sights, key(s)).toEqual((s as { sights?: number[][] }).sights)
+  })
   it('keeps the plan drawn for Carpathians: two moves for blue, a stop and three for red', () => {
-    const mine = all.filter(({ s }) => s.drawn)
+    const mine = all.filter(({ s }) => s.drawn && s.map === 'avg_karpaty_passage')
     expect(mine.map(({ s }) => s.side)).toEqual([1, 1, 2, 2, 2])
     expect(mine.map(({ p }) => !!p.next)).toEqual([true, false, true, true, false])
     expect(mine.map(({ p }) => p.ways[0]!.peek?.at)).toEqual([undefined, undefined, [1623, 700], [1623, 700], [1623, 700]])
