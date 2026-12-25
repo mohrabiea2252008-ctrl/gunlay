@@ -1,0 +1,962 @@
+{
+ "avg_abandoned_factory": {
+  "file": "/height/avg_abandoned_factory.bin",
+  "w": 512,
+  "h": 512,
+  "min": -12.31,
+  "max": 18.75,
+  "sw": [
+   1024.0,
+   1024.0
+  ],
+  "ne": [
+   3072.0,
+   3072.0
+  ]
+ },
+ "avg_abandoned_town": {
+  "file": "/height/avg_abandoned_town.bin",
+  "w": 512,
+  "h": 512,
+  "min": 109.07,
+  "max": 389.2,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_africa_desert": {
+  "file": "/height/avg_africa_desert.bin",
+  "w": 512,
+  "h": 512,
+  "min": -0.42,
+  "max": 137.01,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_alaska_town": {
+  "file": "/height/avg_alaska_town.bin",
+  "w": 512,
+  "h": 512,
+  "min": -28.76,
+  "max": 81.04,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_american_valley": {
+  "file": "/height/avg_american_valley.bin",
+  "w": 512,
+  "h": 512,
+  "min": -31.0,
+  "max": 69.85,
+  "sw": [
+   1024.0,
+   1024.0
+  ],
+  "ne": [
+   3072.0,
+   3072.0
+  ]
+ },
+ "avg_aral_sea": {
+  "file": "/height/avg_aral_sea.bin",
+  "w": 512,
+  "h": 512,
+  "min": -0.16,
+  "max": 80.11,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_arctic": {
+  "file": "/height/avg_arctic.bin",
+  "w": 512,
+  "h": 512,
+  "min": -21.71,
+  "max": 98.4,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_ardennes": {
+  "file": "/height/avg_ardennes.bin",
+  "w": 512,
+  "h": 512,
+  "min": 217.88,
+  "max": 320.11,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_ardennes_snow": {
+  "file": "/height/avg_ardennes_snow.bin",
+  "w": 512,
+  "h": 512,
+  "min": 217.88,
+  "max": 320.11,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_berlin": {
+  "file": "/height/avg_berlin.bin",
+  "w": 512,
+  "h": 512,
+  "min": 29.19,
+  "max": 59.39,
+  "sw": [
+   1024.0,
+   0.0
+  ],
+  "ne": [
+   3072.0,
+   2048.0
+  ]
+ },
+ "avg_breslau": {
+  "file": "/height/avg_breslau.bin",
+  "w": 512,
+  "h": 512,
+  "min": -8.68,
+  "max": 15.68,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_container_port": {
+  "file": "/height/avg_container_port.bin",
+  "w": 512,
+  "h": 512,
+  "min": -17.36,
+  "max": 13.24,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_eastern_europe": {
+  "file": "/height/avg_eastern_europe.bin",
+  "w": 512,
+  "h": 512,
+  "min": -7.31,
+  "max": 53.46,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_egypt_sinai": {
+  "file": "/height/avg_egypt_sinai.bin",
+  "w": 512,
+  "h": 512,
+  "min": 618.03,
+  "max": 919.43,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_european_fortress": {
+  "file": "/height/avg_european_fortress.bin",
+  "w": 512,
+  "h": 512,
+  "min": -11.84,
+  "max": 58.12,
+  "sw": [
+   -2048.0,
+   -4096.0
+  ],
+  "ne": [
+   2048.0,
+   0.0
+  ]
+ },
+ "avg_falklands": {
+  "file": "/height/avg_falklands.bin",
+  "w": 512,
+  "h": 512,
+  "min": -35.82,
+  "max": 19.99,
+  "sw": [
+   1119.87,
+   1894.04
+  ],
+  "ne": [
+   2919.87,
+   3694.04
+  ]
+ },
+ "avg_finland": {
+  "file": "/height/avg_finland.bin",
+  "w": 512,
+  "h": 512,
+  "min": -9.45,
+  "max": 109.94,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_fulda": {
+  "file": "/height/avg_fulda.bin",
+  "w": 512,
+  "h": 512,
+  "min": 96.56,
+  "max": 239.44,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_greece": {
+  "file": "/height/avg_greece.bin",
+  "w": 512,
+  "h": 512,
+  "min": -5.45,
+  "max": 104.2,
+  "sw": [
+   -1024.0,
+   -1024.0
+  ],
+  "ne": [
+   1024.0,
+   1024.0
+  ]
+ },
+ "avg_guadalcanal": {
+  "file": "/height/avg_guadalcanal.bin",
+  "w": 512,
+  "h": 512,
+  "min": -326.4,
+  "max": 43.21,
+  "sw": [
+   0.0,
+   2048.0
+  ],
+  "ne": [
+   2048.0,
+   4096.0
+  ]
+ },
+ "avg_hurtgen": {
+  "file": "/height/avg_hurtgen.bin",
+  "w": 512,
+  "h": 512,
+  "min": -17.73,
+  "max": 66.12,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_iberian_castle": {
+  "file": "/height/avg_iberian_castle.bin",
+  "w": 512,
+  "h": 512,
+  "min": -0.0,
+  "max": 103.48,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_ireland": {
+  "file": "/height/avg_ireland.bin",
+  "w": 512,
+  "h": 512,
+  "min": -99.05,
+  "max": 662.8,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_israel": {
+  "file": "/height/avg_israel.bin",
+  "w": 512,
+  "h": 512,
+  "min": -41.4,
+  "max": 26.33,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_japan": {
+  "file": "/height/avg_japan.bin",
+  "w": 512,
+  "h": 512,
+  "min": 312.89,
+  "max": 678.62,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_karelia_forest_a": {
+  "file": "/height/avg_karelia_forest_a.bin",
+  "w": 512,
+  "h": 512,
+  "min": -16.1,
+  "max": 336.69,
+  "sw": [
+   4096.0,
+   -2048.0
+  ],
+  "ne": [
+   6144.0,
+   0.0
+  ]
+ },
+ "avg_karpaty_passage": {
+  "file": "/height/avg_karpaty_passage.bin",
+  "w": 512,
+  "h": 512,
+  "min": 252.71,
+  "max": 458.19,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_korea_lake": {
+  "file": "/height/avg_korea_lake.bin",
+  "w": 512,
+  "h": 512,
+  "min": 328.24,
+  "max": 499.08,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_krymsk": {
+  "file": "/height/avg_krymsk.bin",
+  "w": 512,
+  "h": 512,
+  "min": 135.91,
+  "max": 408.58,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_kursk_villages": {
+  "file": "/height/avg_kursk_villages.bin",
+  "w": 512,
+  "h": 512,
+  "min": -25.96,
+  "max": 80.74,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_lazzaro_italy_new_city": {
+  "file": "/height/avg_lazzaro_italy_new_city.bin",
+  "w": 1024,
+  "h": 1024,
+  "min": -69.33,
+  "max": 421.23,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_maginot_rework": {
+  "file": "/height/avg_maginot_rework.bin",
+  "w": 512,
+  "h": 512,
+  "min": -5.82,
+  "max": 42.6,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_mozdok": {
+  "file": "/height/avg_mozdok.bin",
+  "w": 512,
+  "h": 512,
+  "min": -93.95,
+  "max": 97.17,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_netherlands": {
+  "file": "/height/avg_netherlands.bin",
+  "w": 512,
+  "h": 512,
+  "min": -32.95,
+  "max": 34.65,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_normandy": {
+  "file": "/height/avg_normandy.bin",
+  "w": 512,
+  "h": 512,
+  "min": -22.19,
+  "max": 124.78,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_northern_india": {
+  "file": "/height/avg_northern_india.bin",
+  "w": 512,
+  "h": 512,
+  "min": 862.73,
+  "max": 1504.91,
+  "sw": [
+   -4096.0,
+   -4096.0
+  ],
+  "ne": [
+   0.0,
+   0.0
+  ]
+ },
+ "avg_northern_valley": {
+  "file": "/height/avg_northern_valley.bin",
+  "w": 512,
+  "h": 512,
+  "min": -7.65,
+  "max": 614.34,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_nuclear_incident": {
+  "file": "/height/avg_nuclear_incident.bin",
+  "w": 512,
+  "h": 512,
+  "min": -28.76,
+  "max": 81.04,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_poland": {
+  "file": "/height/avg_poland.bin",
+  "w": 512,
+  "h": 512,
+  "min": -16.59,
+  "max": 43.2,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_poland_snow": {
+  "file": "/height/avg_poland_snow.bin",
+  "w": 512,
+  "h": 512,
+  "min": -10.02,
+  "max": 43.15,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_port_novorossiysk": {
+  "file": "/height/avg_port_novorossiysk.bin",
+  "w": 512,
+  "h": 512,
+  "min": -47.47,
+  "max": 101.27,
+  "sw": [
+   28.0,
+   119.0
+  ],
+  "ne": [
+   3228.0,
+   3319.0
+  ]
+ },
+ "avg_red_desert": {
+  "file": "/height/avg_red_desert.bin",
+  "w": 512,
+  "h": 512,
+  "min": 180.82,
+  "max": 283.33,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_rheinland": {
+  "file": "/height/avg_rheinland.bin",
+  "w": 512,
+  "h": 512,
+  "min": 8.6,
+  "max": 12.58,
+  "sw": [
+   3040.0,
+   1591.0
+  ],
+  "ne": [
+   4094.0,
+   2645.0
+  ]
+ },
+ "avg_rheinland_snow": {
+  "file": "/height/avg_rheinland_snow.bin",
+  "w": 512,
+  "h": 512,
+  "min": 2.54,
+  "max": 17.4,
+  "sw": [
+   2953.0,
+   1525.0
+  ],
+  "ne": [
+   4096.0,
+   2873.0
+  ]
+ },
+ "avg_sector_montmedy": {
+  "file": "/height/avg_sector_montmedy.bin",
+  "w": 512,
+  "h": 512,
+  "min": -46.34,
+  "max": 89.87,
+  "sw": [
+   -4096.0,
+   0.0
+  ],
+  "ne": [
+   0.0,
+   4096.0
+  ]
+ },
+ "avg_sector_montmedy_snow": {
+  "file": "/height/avg_sector_montmedy_snow.bin",
+  "w": 512,
+  "h": 512,
+  "min": -46.34,
+  "max": 89.87,
+  "sw": [
+   -4096.0,
+   0.0
+  ],
+  "ne": [
+   0.0,
+   4096.0
+  ]
+ },
+ "avg_snow_alps": {
+  "file": "/height/avg_snow_alps.bin",
+  "w": 512,
+  "h": 512,
+  "min": 163.94,
+  "max": 386.4,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_soviet_range": {
+  "file": "/height/avg_soviet_range.bin",
+  "w": 512,
+  "h": 512,
+  "min": -2.54,
+  "max": 22.35,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_soviet_suburban": {
+  "file": "/height/avg_soviet_suburban.bin",
+  "w": 512,
+  "h": 512,
+  "min": -11.76,
+  "max": 19.93,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_soviet_suburban_snow": {
+  "file": "/height/avg_soviet_suburban_snow.bin",
+  "w": 512,
+  "h": 512,
+  "min": -11.76,
+  "max": 19.93,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_stalingrad_factory": {
+  "file": "/height/avg_stalingrad_factory.bin",
+  "w": 512,
+  "h": 512,
+  "min": -11.85,
+  "max": 103.97,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_sweden": {
+  "file": "/height/avg_sweden.bin",
+  "w": 1024,
+  "h": 1024,
+  "min": -173.75,
+  "max": 301.48,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_syria": {
+  "file": "/height/avg_syria.bin",
+  "w": 512,
+  "h": 512,
+  "min": 96.88,
+  "max": 367.48,
+  "sw": [
+   -180.0,
+   -1610.0
+  ],
+  "ne": [
+   1868.0,
+   438.0
+  ]
+ },
+ "avg_tunisia_desert": {
+  "file": "/height/avg_tunisia_desert.bin",
+  "w": 512,
+  "h": 512,
+  "min": -135.97,
+  "max": 49.82,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "avg_vietnam_hills": {
+  "file": "/height/avg_vietnam_hills.bin",
+  "w": 1024,
+  "h": 1024,
+  "min": -375.52,
+  "max": 430.7,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_vlaanderen": {
+  "file": "/height/avg_vlaanderen.bin",
+  "w": 512,
+  "h": 512,
+  "min": -5.82,
+  "max": 42.59,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_volokolamsk": {
+  "file": "/height/avg_volokolamsk.bin",
+  "w": 512,
+  "h": 512,
+  "min": 46.97,
+  "max": 83.14,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "avg_western_europe": {
+  "file": "/height/avg_western_europe.bin",
+  "w": 512,
+  "h": 512,
+  "min": -4.89,
+  "max": 29.95,
+  "sw": [
+   -2048.0,
+   -2048.0
+  ],
+  "ne": [
+   2048.0,
+   2048.0
+  ]
+ },
+ "firing_range": {
+  "file": "/height/firing_range.bin",
+  "w": 512,
+  "h": 512,
+  "min": 133.21,
+  "max": 434.2,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "firing_range_snow": {
+  "file": "/height/firing_range_snow.bin",
+  "w": 512,
+  "h": 512,
+  "min": 154.31,
+  "max": 496.98,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "hvg_africa_large": {
+  "file": "/height/hvg_africa_large.bin",
+  "w": 512,
+  "h": 512,
+  "min": -23.26,
+  "max": 112.8,
+  "sw": [
+   616.0,
+   307.0
+  ],
+  "ne": [
+   1640.0,
+   1331.0
+  ]
+ },
+ "hvg_al_massa": {
+  "file": "/height/hvg_al_massa.bin",
+  "w": 512,
+  "h": 512,
+  "min": -3.5,
+  "max": 12.23,
+  "sw": [
+   -471.0,
+   -612.0
+  ],
+  "ne": [
+   553.0,
+   412.0
+  ]
+ },
+ "hvg_eastern_europe": {
+  "file": "/height/hvg_eastern_europe.bin",
+  "w": 512,
+  "h": 512,
+  "min": -2.38,
+  "max": 58.59,
+  "sw": [
+   0.0,
+   0.0
+  ],
+  "ne": [
+   4096.0,
+   4096.0
+  ]
+ },
+ "hvg_granitograd": {
+  "file": "/height/hvg_granitograd.bin",
+  "w": 512,
+  "h": 512,
+  "min": 8.13,
+  "max": 21.54,
+  "sw": [
+   -185.0,
+   -778.0
+  ],
+  "ne": [
+   839.0,
+   246.0
+  ]
+ }
+}

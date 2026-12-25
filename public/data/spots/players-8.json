@@ -1,0 +1,2716 @@
+[
+ {
+  "map": "avg_soviet_suburban_snow",
+  "at": [
+   1330,
+   2240
+  ],
+  "precision": 70,
+  "kind": "hull-down",
+  "title": "Hill north of A",
+  "note": "Get here early and you catch the other team rushing A. Keep an eye on the hills south of A and the side road on your left.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3I_GvkXsC1E",
+   "site": "YouTube",
+   "date": "2025-10-15"
+  },
+  "side": 2,
+  "looks": [
+   1440,
+   1980
+  ],
+  "beat": "Come up the west edge from the hill south of A and shoot into its left side while it stares at the point.",
+  "via": [
+   [
+    1476,
+    1344
+   ],
+   [
+    1316,
+    1690
+   ],
+   [
+    1300,
+    1960
+   ]
+  ]
+ },
+ {
+  "map": "avg_soviet_suburban_snow",
+  "at": [
+   1320,
+   1700
+  ],
+  "precision": 70,
+  "kind": "spawn-watch",
+  "title": "Hill above the south-west spawn",
+  "note": "Once A is yours, push down the west side to this hill. It looks straight at tanks leaving the south-west spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3I_GvkXsC1E",
+   "site": "YouTube",
+   "date": "2025-10-15"
+  },
+  "side": 2,
+  "looks": [
+   1476,
+   1344
+  ],
+  "beat": "Don’t drive straight at it. Spawn on the other side of town and come across the highway into its left side.",
+  "via": [
+   [
+    2354,
+    1319
+   ],
+   [
+    1950,
+    1480
+   ],
+   [
+    1600,
+    1650
+   ]
+  ]
+ },
+ {
+  "map": "avg_soviet_suburban_snow",
+  "at": [
+   1310,
+   1970
+  ],
+  "precision": 70,
+  "kind": "hull-down",
+  "title": "Hill just south of A",
+  "note": "Good for slowing down the first push on A and the trees behind it. Take a shot or two and move, it gets busy fast.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3I_GvkXsC1E",
+   "site": "YouTube",
+   "date": "2025-10-15"
+  },
+  "side": 1,
+  "looks": [
+   1400,
+   2300
+  ],
+  "beat": "It gets hit from the hill north of A and from the side road at the same time. Go along the road east of A for the side shot.",
+  "via": [
+   [
+    1551,
+    2772
+   ],
+   [
+    1660,
+    2400
+   ],
+   [
+    1580,
+    2090
+   ]
+  ]
+ },
+ {
+  "map": "avg_soviet_suburban_snow",
+  "at": [
+   1385,
+   2435
+  ],
+  "precision": 70,
+  "kind": "spawn-watch",
+  "title": "Hill by the north-west spawn",
+  "note": "After you clear A you can sit here and shoot tanks as they leave the north-west spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3I_GvkXsC1E",
+   "site": "YouTube",
+   "date": "2025-10-15"
+  },
+  "side": 1,
+  "looks": [
+   1551,
+   2740
+  ],
+  "beat": "Players who take the other spawn come over the hill to the east and hit it from the side.",
+  "via": [
+   [
+    2423,
+    2700
+   ],
+   [
+    2160,
+    2720
+   ],
+   [
+    1760,
+    2560
+   ]
+  ]
+ },
+ {
+  "map": "avg_soviet_suburban_snow",
+  "at": [
+   1600,
+   2050
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "Rise between A and the highway",
+  "note": "Light tanks like it for the view. You see the highway, the open field, part of A and the hill north of it.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3I_GvkXsC1E",
+   "site": "YouTube",
+   "date": "2025-10-15"
+  },
+  "side": 1,
+  "looks": [
+   1500,
+   2400
+  ],
+  "beat": "It’s open toward the town. Cross the highway near B and shoot it from the east.",
+  "via": [
+   [
+    2423,
+    2700
+   ],
+   [
+    2050,
+    2350
+   ],
+   [
+    1830,
+    2080
+   ]
+  ]
+ },
+ {
+  "map": "avg_soviet_suburban_snow",
+  "at": [
+   2210,
+   1985
+  ],
+  "precision": 90,
+  "kind": "ambush",
+  "title": "Gap between two blocks in town",
+  "note": "Park between the two buildings and you cover two streets the other team uses to get to B and C.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3I_GvkXsC1E",
+   "site": "YouTube",
+   "date": "2025-10-15"
+  },
+  "side": 2,
+  "looks": [
+   2230,
+   1500
+  ],
+  "beat": "Don’t come up either street. Go round the block and hit it from behind.",
+  "via": [
+   [
+    2354,
+    1319
+   ],
+   [
+    2480,
+    1590
+   ],
+   [
+    2490,
+    1800
+   ],
+   [
+    2480,
+    1995
+   ]
+  ]
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   2068,
+   2080
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "Field edge north of town",
+  "note": "First stop from the north spawn. You cover the shortest way the west team has to B, and you can check the gaps between the houses on your left.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=iSDn3vim0V0",
+   "site": "YouTube",
+   "date": "2025-04-09"
+  },
+  "layout": "Domination",
+  "side": 1,
+  "looks": [
+   1720,
+   1880
+  ],
+  "beat": "Stay in the low ground west of it and come round the north side so you end up behind it.",
+  "via": [
+   [
+    1519,
+    1828
+   ],
+   [
+    1600,
+    2150
+   ],
+   [
+    1850,
+    2330
+   ]
+  ]
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   1931,
+   1918
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "West edge of town by B",
+  "note": "Step up here once the first rush is dead. You see the far bank and tanks coming out of the west spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=iSDn3vim0V0",
+   "site": "YouTube",
+   "date": "2025-04-09"
+  },
+  "layout": "Domination",
+  "side": 1,
+  "looks": [
+   1600,
+   1780
+  ],
+  "beat": "It’s close to the houses, so come through town from A and shoot it from behind.",
+  "via": [
+   [
+    1652,
+    1425
+   ],
+   [
+    1980,
+    1500
+   ],
+   [
+    2110,
+    1720
+   ],
+   [
+    2060,
+    1870
+   ]
+  ]
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   1555,
+   2140
+  ],
+  "precision": 80,
+  "kind": "spawn-watch",
+  "title": "Hill north of the west spawns",
+  "note": "Take the road along the north edge to get here. From this side you see both west spawns.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=iSDn3vim0V0",
+   "site": "YouTube",
+   "date": "2025-04-09"
+  },
+  "layout": "Domination",
+  "side": 1,
+  "looks": [
+   1530,
+   1840
+  ],
+  "beat": "If you die to it, spawn at the lower one and check the north road before you leave. A tank going up the middle also gets its side.",
+  "via": [
+   [
+    1652,
+    1425
+   ],
+   [
+    1790,
+    1610
+   ],
+   [
+    1830,
+    1850
+   ],
+   [
+    1760,
+    2080
+   ]
+  ]
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   1856,
+   1290
+  ],
+  "precision": 80,
+  "kind": "hull-down",
+  "title": "Hill by the lower west spawn",
+  "note": "Quick to reach. It covers the road out of C and the fields on your right.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=iSDn3vim0V0",
+   "site": "YouTube",
+   "date": "2025-04-09"
+  },
+  "layout": "Domination",
+  "side": 2,
+  "looks": [
+   2250,
+   1600
+  ],
+  "beat": "Swing wide along the south edge and come at it from the side it isn’t watching.",
+  "via": [
+   [
+    2669,
+    1808
+   ],
+   [
+    2560,
+    1300
+   ],
+   [
+    2150,
+    1120
+   ]
+  ]
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   2449,
+   1221
+  ],
+  "precision": 90,
+  "kind": "spawn-watch",
+  "title": "Hill south of the east spawn",
+  "note": "Late in the match you can work along the south side to here and shoot the roads leaving the lower east spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=iSDn3vim0V0",
+   "site": "YouTube",
+   "date": "2025-04-09"
+  },
+  "layout": "Domination",
+  "side": 2,
+  "looks": [
+   2640,
+   1700
+  ],
+  "beat": "It only watches the roads. Leave the spawn to the east and come down behind it.",
+  "via": [
+   [
+    2669,
+    1808
+   ],
+   [
+    2820,
+    1500
+   ],
+   [
+    2720,
+    1210
+   ]
+  ]
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   2050,
+   2000
+  ],
+  "precision": 100,
+  "kind": "spawn-watch",
+  "title": "Houses north of B",
+  "note": "Players who own B move up about halfway north of it and shoot tanks as they leave spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/to-counter-spawncamping/162176/32",
+   "site": "War Thunder forum",
+   "date": "2024-09-28"
+  },
+  "layout": "Domination",
+  "looks": [
+   2210,
+   2290
+  ],
+  "beat": "Don’t feed out of the same spawn. Take the other one and drive in through town behind them."
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2463,
+   1500
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "East shore of the lake",
+  "note": "Leave the east spawn with your turret to the right and shoot across the water at tanks driving to B.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=8RDZqAVI6UQ",
+   "site": "YouTube",
+   "date": "2025-02-25"
+  },
+  "layout": "Domination (large)",
+  "side": 1,
+  "looks": [
+   1500,
+   1950
+  ],
+  "beat": "Stay behind the town houses until you’re past the lake, then come out on its right side.",
+  "via": [
+   [
+    1323,
+    2082
+   ],
+   [
+    1950,
+    2300
+   ],
+   [
+    2420,
+    2080
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2130,
+   1130
+  ],
+  "precision": 80,
+  "kind": "hull-down",
+  "title": "Houses south of C",
+  "note": "Hold the left side of the houses. You hit tanks on C and can even reach the south-west spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=8RDZqAVI6UQ",
+   "site": "YouTube",
+   "date": "2025-02-25"
+  },
+  "layout": "Domination (large)",
+  "side": 1,
+  "looks": [
+   1300,
+   1400
+  ],
+  "beat": "Go wide round the south field and shoot it from behind, or hit it from the hills across the lake.",
+  "via": [
+   [
+    1142,
+    1462
+   ],
+   [
+    1350,
+    800
+   ],
+   [
+    1950,
+    720
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   1210,
+   2420
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "Hill by the west spawn",
+  "note": "Easy first spot. You shoot tanks crossing the open field north of town. Look left now and then for people sneaking along the edge.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=8RDZqAVI6UQ",
+   "site": "YouTube",
+   "date": "2025-02-25"
+  },
+  "layout": "Domination (large)",
+  "side": 2,
+  "looks": [
+   2000,
+   2650
+  ],
+  "beat": "Follow the north edge of the map and you come out on its left.",
+  "via": [
+   [
+    2739,
+    2121
+   ],
+   [
+    2350,
+    2850
+   ],
+   [
+    1500,
+    2870
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2350,
+   2450
+  ],
+  "precision": 90,
+  "kind": "spawn-watch",
+  "title": "Rise north-east of town",
+  "note": "Work along the north side to get here. You look right at the east spawn and part of C.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=8RDZqAVI6UQ",
+   "site": "YouTube",
+   "date": "2025-02-25"
+  },
+  "layout": "Domination (large)",
+  "side": 2,
+  "looks": [
+   2739,
+   2121
+  ],
+  "beat": "Leave the spawn on the far side and loop north so you get its left side.",
+  "via": [
+   [
+    2739,
+    2121
+   ],
+   [
+    2950,
+    2500
+   ],
+   [
+    2600,
+    2780
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2234,
+   2102
+  ],
+  "precision": 70,
+  "kind": "spawn-watch",
+  "title": "East edge of town",
+  "note": "The street by the church points at the east spawn exit. It works well with a gun that reloads fast.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=8RDZqAVI6UQ",
+   "site": "YouTube",
+   "date": "2025-02-25"
+  },
+  "layout": "Domination (large)",
+  "side": 2,
+  "looks": [
+   2700,
+   2110
+  ],
+  "beat": "Go into town from the south by B and come up the street behind it.",
+  "via": [
+   [
+    3254,
+    1587
+   ],
+   [
+    2520,
+    1820
+   ],
+   [
+    2180,
+    1950
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   1609,
+   614
+  ],
+  "precision": 90,
+  "kind": "hull-down",
+  "title": "Hills west of C",
+  "note": "Stop here before you go for C. You catch the first tanks at C and anyone on the hill by the lake.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=5sLtkg9EFgE",
+   "site": "YouTube",
+   "date": "2025-09-15"
+  },
+  "layout": "Fields of Poland",
+  "side": 2,
+  "looks": [
+   2200,
+   1000
+  ],
+  "beat": "The south edge is the way round. Pass below C and turn up behind the hills.",
+  "via": [
+   [
+    3681,
+    1089
+   ],
+   [
+    2700,
+    420
+   ],
+   [
+    1700,
+    330
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2420,
+   715
+  ],
+  "precision": 90,
+  "kind": "hull-down",
+  "title": "Trench east of C",
+  "note": "Once C is taken, drop into the long ditch past the buildings. You can peek out of it at half the enemy side and the south-east spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=5sLtkg9EFgE",
+   "site": "YouTube",
+   "date": "2025-09-15"
+  },
+  "layout": "Fields of Poland",
+  "side": 2,
+  "looks": [
+   3560,
+   1060
+  ],
+  "beat": "A ditch is bad if someone is in line with it. Come from the lake side in the north and shoot down into it.",
+  "via": [
+   [
+    3625,
+    2948
+   ],
+   [
+    3000,
+    1900
+   ],
+   [
+    2560,
+    1200
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   1160,
+   2481
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "First hill west of town",
+  "note": "Safe spot for tanks that can’t aim down much. You hit tanks going into town and across to A.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=5sLtkg9EFgE",
+   "site": "YouTube",
+   "date": "2025-09-15"
+  },
+  "layout": "Fields of Poland",
+  "side": 2,
+  "looks": [
+   2300,
+   2700
+  ],
+  "beat": "It falls once town is lost. Push through the houses and shoot it from its right side.",
+  "via": [
+   [
+    3625,
+    2948
+   ],
+   [
+    2350,
+    2150
+   ],
+   [
+    1650,
+    2080
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   1890,
+   3150
+  ],
+  "precision": 90,
+  "kind": "ambush",
+  "title": "Low spot south-west of A",
+  "note": "Take A, turn left and tuck in here. You guard the point and hit the traffic going into town.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=5sLtkg9EFgE",
+   "site": "YouTube",
+   "date": "2025-09-15"
+  },
+  "layout": "Fields of Poland",
+  "side": 1,
+  "looks": [
+   1300,
+   2650
+  ],
+  "beat": "Come at it from the woods on its right. It’s looking at the town road.",
+  "via": [
+   [
+    403,
+    2922
+   ],
+   [
+    1000,
+    3450
+   ],
+   [
+    1650,
+    3500
+   ]
+  ]
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2520,
+   2286
+  ],
+  "precision": 80,
+  "kind": "hull-down",
+  "title": "Hill east of town",
+  "note": "You see down the town road and can trade shots with the snipers on the far side.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=5sLtkg9EFgE",
+   "site": "YouTube",
+   "date": "2025-09-15"
+  },
+  "layout": "Fields of Poland",
+  "side": 1,
+  "looks": [
+   1700,
+   2500
+  ],
+  "beat": "The hill by the lake beats this one. Get there and you have its left side.",
+  "via": [
+   [
+    338,
+    1070
+   ],
+   [
+    1700,
+    1250
+   ],
+   [
+    2400,
+    1380
+   ],
+   [
+    2600,
+    1750
+   ]
+  ]
+ },
+ {
+  "map": "avg_arctic",
+  "at": [
+   2860,
+   3250
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "Hill east of A",
+  "note": "Go past A and turn left up the hill. You shoot tanks driving to B and the ones trying to cross the middle.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=GcvalZi19rw",
+   "site": "YouTube",
+   "date": "2025-06-16"
+  },
+  "layout": "Pier",
+  "side": 2,
+  "looks": [
+   2760,
+   2720
+  ],
+  "beat": "The rocks on its left are where it gets caught. Come up along the east shore.",
+  "via": [
+   [
+    2302,
+    2367
+   ],
+   [
+    2850,
+    2560
+   ],
+   [
+    3000,
+    2950
+   ]
+  ]
+ },
+ {
+  "map": "avg_arctic",
+  "at": [
+   2530,
+   2586
+  ],
+  "precision": 80,
+  "kind": "spawn-watch",
+  "title": "Hill south of B",
+  "note": "From here you see the middle and both south spawns.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=GcvalZi19rw",
+   "site": "YouTube",
+   "date": "2025-06-16"
+  },
+  "layout": "Pier",
+  "side": 2,
+  "looks": [
+   2200,
+   2390
+  ],
+  "beat": "It’s open to the middle. Shoot it from near the balloons while someone else comes out of spawn.",
+  "via": [
+   [
+    1758,
+    2322
+   ],
+   [
+    1900,
+    2850
+   ],
+   [
+    2350,
+    2950
+   ]
+  ]
+ },
+ {
+  "map": "avg_arctic",
+  "at": [
+   2930,
+   3022
+  ],
+  "precision": 80,
+  "kind": "hull-down",
+  "title": "Hill between A and B",
+  "note": "Drive past B to this hill. A tank that can aim down well sees most of the map from it.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=GcvalZi19rw",
+   "site": "YouTube",
+   "date": "2025-06-16"
+  },
+  "layout": "Pier",
+  "side": 1,
+  "looks": [
+   2550,
+   3500
+  ],
+  "beat": "Use the shoreline on the east side and come up behind it.",
+  "via": [
+   [
+    2252,
+    3670
+   ],
+   [
+    2800,
+    3560
+   ],
+   [
+    3030,
+    3300
+   ]
+  ]
+ },
+ {
+  "map": "avg_arctic",
+  "at": [
+   2925,
+   3523
+  ],
+  "precision": 80,
+  "kind": "spawn-watch",
+  "title": "Shore north-east of A",
+  "note": "Follow the shoreline past A. You end up looking at the side of tanks that leave the north spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=GcvalZi19rw",
+   "site": "YouTube",
+   "date": "2025-06-16"
+  },
+  "layout": "Pier",
+  "side": 1,
+  "looks": [
+   2290,
+   3650
+  ],
+  "beat": "It has the water at its back. Turn toward it as soon as you spawn, or go round south of A to get behind it.",
+  "via": [
+   [
+    1777,
+    3720
+   ],
+   [
+    2350,
+    3350
+   ],
+   [
+    2820,
+    3270
+   ]
+  ]
+ },
+ {
+  "map": "avg_mozdok",
+  "at": [
+   1775,
+   3140
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "West side of B",
+  "note": "First job from the lower spawn. Watch the gap between the two hills to the north and shoot tanks as they cross it.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=nScMScKUEes",
+   "site": "YouTube",
+   "date": "2025-01-16"
+  },
+  "layout": "Domination",
+  "side": 1,
+  "looks": [
+   1800,
+   3480
+  ],
+  "beat": "Use the second hill, the one on its left, and shoot it from there. Or cap A and come from behind.",
+  "via": [
+   [
+    2527,
+    3535
+   ],
+   [
+    1900,
+    3580
+   ],
+   [
+    1560,
+    3400
+   ]
+  ]
+ },
+ {
+  "map": "avg_mozdok",
+  "at": [
+   1885,
+   3218
+  ],
+  "precision": 70,
+  "kind": "hull-down",
+  "title": "North of B",
+  "note": "Move here when the hills are clear. You hit B, C and the road the other team drives down.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=nScMScKUEes",
+   "site": "YouTube",
+   "date": "2025-01-16"
+  },
+  "layout": "Domination",
+  "side": 1,
+  "looks": [
+   2280,
+   3100
+  ],
+  "beat": "Everyone looks at B, so the way in is around C and through the low ground south of it.",
+  "via": [
+   [
+    2527,
+    3535
+   ],
+   [
+    2450,
+    2900
+   ],
+   [
+    2050,
+    2780
+   ]
+  ]
+ },
+ {
+  "map": "avg_mozdok",
+  "at": [
+   1794,
+   3560
+  ],
+  "precision": 70,
+  "kind": "spawn-watch",
+  "title": "Hill on the north edge",
+  "note": "Final step for the lower team. You look straight along the edge at tanks leaving the upper spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=nScMScKUEes",
+   "site": "YouTube",
+   "date": "2025-01-16"
+  },
+  "layout": "Domination",
+  "side": 1,
+  "looks": [
+   2480,
+   3535
+  ],
+  "beat": "It only has that one view. Drop south toward B from the spawn and come up at its side.",
+  "via": [
+   [
+    2527,
+    3535
+   ],
+   [
+    2200,
+    3250
+   ],
+   [
+    1880,
+    3330
+   ]
+  ]
+ },
+ {
+  "map": "avg_mozdok",
+  "at": [
+   2174,
+   3384
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "First hill by the upper spawn",
+  "note": "Stop here on the way in. You see over to A and catch tanks coming up between the hills.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=nScMScKUEes",
+   "site": "YouTube",
+   "date": "2025-01-16"
+  },
+  "layout": "Domination",
+  "side": 2,
+  "looks": [
+   1600,
+   3250
+  ],
+  "beat": "Stay low past B and come up from the south while it looks west.",
+  "via": [
+   [
+    1481,
+    2411
+   ],
+   [
+    1950,
+    2750
+   ],
+   [
+    2230,
+    3100
+   ]
+  ]
+ },
+ {
+  "map": "avg_mozdok",
+  "at": [
+   1889,
+   3303
+  ],
+  "precision": 70,
+  "kind": "hull-down",
+  "title": "Hill between A and B",
+  "note": "Good view down on A and the way there from the lower spawn. Check your left every few seconds.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=nScMScKUEes",
+   "site": "YouTube",
+   "date": "2025-01-16"
+  },
+  "layout": "Domination",
+  "side": 2,
+  "looks": [
+   1500,
+   3000
+  ],
+  "beat": "The left side is its weak side. Go past B on the south and turn up toward it.",
+  "via": [
+   [
+    1481,
+    2411
+   ],
+   [
+    1800,
+    2750
+   ],
+   [
+    2050,
+    3120
+   ]
+  ]
+ },
+ {
+  "map": "avg_mozdok",
+  "at": [
+   1804,
+   3180
+  ],
+  "precision": 70,
+  "kind": "spawn-watch",
+  "title": "By B, facing the lower spawn",
+  "note": "Once B is yours, a narrow line opens down to the lower spawn from here.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=nScMScKUEes",
+   "site": "YouTube",
+   "date": "2025-01-16"
+  },
+  "layout": "Domination",
+  "side": 2,
+  "looks": [
+   1481,
+   2440
+  ],
+  "beat": "It’s a thin line, so step out of it. Go up through A and hit it from the west.",
+  "via": [
+   [
+    1481,
+    2411
+   ],
+   [
+    1340,
+    2800
+   ],
+   [
+    1480,
+    3150
+   ]
+  ]
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -2300,
+   2045
+  ],
+  "precision": 90,
+  "kind": "hull-down",
+  "title": "Hill south of B",
+  "note": "Covers the roads to both B and C, so you get shots at whichever way they pick.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=wKKupJoD4nU",
+   "site": "YouTube",
+   "date": "2025-08-05"
+  },
+  "layout": "Domination 2",
+  "side": 1,
+  "looks": [
+   -1950,
+   2650
+  ],
+  "beat": "The left side is open. Come out of town and shoot it from the west.",
+  "via": [
+   [
+    -2985,
+    3575
+   ],
+   [
+    -2640,
+    2750
+   ],
+   [
+    -2620,
+    2200
+   ]
+  ]
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -2565,
+   2070
+  ],
+  "precision": 90,
+  "kind": "hull-down",
+  "title": "Hill between A and B",
+  "note": "You can trade shots with the castle hill from here and still see the road over to C.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=wKKupJoD4nU",
+   "site": "YouTube",
+   "date": "2025-08-05"
+  },
+  "layout": "Domination 2",
+  "side": 1,
+  "looks": [
+   -2850,
+   2620
+  ],
+  "beat": "Most tanks here die to someone on their left. Go through town by A.",
+  "via": [
+   [
+    -2985,
+    3575
+   ],
+   [
+    -3420,
+    2900
+   ],
+   [
+    -3400,
+    2300
+   ],
+   [
+    -2950,
+    1960
+   ]
+  ]
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -2768,
+   2665
+  ],
+  "precision": 90,
+  "kind": "spawn-watch",
+  "title": "Hill by the castle",
+  "note": "Push up through town to this hill and you see both north spawn exits.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=wKKupJoD4nU",
+   "site": "YouTube",
+   "date": "2025-08-05"
+  },
+  "layout": "Domination 2",
+  "side": 1,
+  "looks": [
+   -2700,
+   3500
+  ],
+  "beat": "Come from the right hand spawn and circle in from the east.",
+  "via": [
+   [
+    -2035,
+    3597
+   ],
+   [
+    -2150,
+    2950
+   ],
+   [
+    -2420,
+    2600
+   ]
+  ]
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -1905,
+   2883
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "Hill north-east of B",
+  "note": "First stop from the north. You cover the road to C and the hills the south team likes.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=wKKupJoD4nU",
+   "site": "YouTube",
+   "date": "2025-08-05"
+  },
+  "layout": "Domination 2",
+  "side": 2,
+  "looks": [
+   -1450,
+   2300
+  ],
+  "beat": "It stops working if town is lost. Take the castle hill and you see its right side.",
+  "via": [
+   [
+    -2465,
+    835
+   ],
+   [
+    -2600,
+    1950
+   ],
+   [
+    -2600,
+    2500
+   ],
+   [
+    -2768,
+    2665
+   ]
+  ]
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -2195,
+   2660
+  ],
+  "precision": 90,
+  "kind": "hull-down",
+  "title": "Ridge north of B",
+  "note": "Shoots over B at the hills to the south. You can also catch tanks going from B to C.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=wKKupJoD4nU",
+   "site": "YouTube",
+   "date": "2025-08-05"
+  },
+  "layout": "Domination 2",
+  "side": 2,
+  "looks": [
+   -2300,
+   2050
+  ],
+  "beat": "People who reach the hill by the castle get its side.",
+  "via": [
+   [
+    -2465,
+    835
+   ],
+   [
+    -2600,
+    1900
+   ],
+   [
+    -2640,
+    2600
+   ]
+  ]
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -2340,
+   2205
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "Hill just south of B",
+  "note": "A fast tank can get here before the south team is set up. You see them drive out toward C.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=wKKupJoD4nU",
+   "site": "YouTube",
+   "date": "2025-08-05"
+  },
+  "layout": "Domination 2",
+  "side": 2,
+  "looks": [
+   -2150,
+   1300
+  ],
+  "beat": "It’s alone up there. Go round through C and shoot it from the right.",
+  "via": [
+   [
+    -1480,
+    1073
+   ],
+   [
+    -1650,
+    1900
+   ],
+   [
+    -1950,
+    2300
+   ]
+  ]
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -3700,
+   1920
+  ],
+  "precision": 120,
+  "kind": "flank",
+  "title": "River bank west of A",
+  "note": "Sneak out of town and follow the river. You end up with a long view across to the south spawn side, and few people look over here.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=wKKupJoD4nU",
+   "site": "YouTube",
+   "date": "2025-08-05"
+  },
+  "layout": "Domination 2",
+  "side": 2,
+  "looks": [
+   -2600,
+   1200
+  ],
+  "beat": "Leave someone on A. They pass right by it on the way out and have no cover by the water.",
+  "via": [
+   [
+    -2465,
+    835
+   ],
+   [
+    -2800,
+    1650
+   ],
+   [
+    -3400,
+    1900
+   ]
+  ]
+ },
+ {
+  "map": "avg_sector_montmedy",
+  "at": [
+   -1850,
+   2850
+  ],
+  "precision": 150,
+  "kind": "overwatch",
+  "title": "Ridge north of C",
+  "note": "From the right north spawn, climb to the small ridge. You see nearly all of C, and a bit further right you see B.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/lets-talk-about-ground-map-strategy/115607/7",
+   "site": "War Thunder forum",
+   "date": "2024-06-11"
+  },
+  "layout": "Domination",
+  "side": 2,
+  "looks": [
+   -1815,
+   2450
+  ],
+  "beat": "The hills south of C look right back at it, so one tank there pins it while another comes round the east.",
+  "via": [
+   [
+    -1810,
+    1735
+   ],
+   [
+    -1450,
+    2100
+   ],
+   [
+    -1480,
+    2750
+   ]
+  ]
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   5115,
+   -905
+  ],
+  "precision": 50,
+  "kind": "hull-down",
+  "title": "Hill between A and B",
+  "note": "Skip the cap and climb this early. You see most of the west half and catch tanks rushing around C.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=qk_DK9Pw-tU",
+   "site": "YouTube",
+   "date": "2025-04-27"
+  },
+  "side": 2,
+  "looks": [
+   4950,
+   -1230
+  ],
+  "beat": "The hill on the west side looks right at it. Climb that one, or take B and shoot down.",
+  "via": [
+   [
+    4765,
+    -1478
+   ],
+   [
+    4700,
+    -1200
+   ],
+   [
+    4750,
+    -1040
+   ]
+  ]
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   4733,
+   -820
+  ],
+  "precision": 50,
+  "kind": "ambush",
+  "title": "Corner of the west road",
+  "note": "Sit at the corner and shoot whatever drives up the west road. Best with strong front armor.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=qk_DK9Pw-tU",
+   "site": "YouTube",
+   "date": "2025-04-27"
+  },
+  "side": 2,
+  "looks": [
+   4700,
+   -1120
+  ],
+  "beat": "Don’t race down the road at it. Go up past C and drop in behind the corner.",
+  "via": [
+   [
+    4765,
+    -1478
+   ],
+   [
+    4920,
+    -1130
+   ],
+   [
+    4880,
+    -860
+   ]
+  ]
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   4750,
+   -1040
+  ],
+  "precision": 50,
+  "kind": "overwatch",
+  "title": "West hill",
+  "note": "Light tanks scout from up here. You hit tanks on A and anyone going from A to C.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=qk_DK9Pw-tU",
+   "site": "YouTube",
+   "date": "2025-04-27"
+  },
+  "side": 1,
+  "looks": [
+   5030,
+   -800
+  ],
+  "beat": "Good players check this hill first. Come down the west road and shoot it from below on its left.",
+  "via": [
+   [
+    4743,
+    -559
+   ],
+   [
+    4730,
+    -800
+   ],
+   [
+    4690,
+    -960
+   ]
+  ]
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   4700,
+   -1155
+  ],
+  "precision": 50,
+  "kind": "ambush",
+  "title": "Rocks on the west road",
+  "note": "A big rock and a small ridge to hide behind. Shoot tanks as they come round the bend, then pull back.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=qk_DK9Pw-tU",
+   "site": "YouTube",
+   "date": "2025-04-27"
+  },
+  "side": 1,
+  "looks": [
+   4725,
+   -870
+  ],
+  "beat": "Leave the road before the bend and come over the west hill, so you end up above it.",
+  "via": [
+   [
+    4743,
+    -559
+   ],
+   [
+    4880,
+    -880
+   ],
+   [
+    4780,
+    -1040
+   ]
+  ]
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   4965,
+   -1044
+  ],
+  "precision": 60,
+  "kind": "spawn-watch",
+  "title": "Rock north of C",
+  "note": "Only for something fast. You get early shots at tanks leaving the north-west spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=qk_DK9Pw-tU",
+   "site": "YouTube",
+   "date": "2025-04-27"
+  },
+  "side": 1,
+  "looks": [
+   4770,
+   -620
+  ],
+  "beat": "It’s easy to get stuck there. Anyone on B has its right side.",
+  "via": [
+   [
+    5695,
+    -779
+   ],
+   [
+    5450,
+    -930
+   ],
+   [
+    5264,
+    -983
+   ]
+  ]
+ },
+ {
+  "map": "avg_breslau",
+  "at": [
+   259,
+   -305
+  ],
+  "precision": 60,
+  "kind": "ambush",
+  "title": "Block south-east of C",
+  "note": "Drive round the south-west side and stop at this block. Wait half a minute and listen, then shoot tanks crossing the main street.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=PQk6PZzhARQ",
+   "site": "YouTube",
+   "date": "2024-07-05"
+  },
+  "side": 2,
+  "looks": [
+   560,
+   -440
+  ],
+  "beat": "It holds against one or two tanks, not three. Push together, and send one behind the block from C.",
+  "via": [
+   [
+    1272,
+    -358
+   ],
+   [
+    1090,
+    -360
+   ],
+   [
+    700,
+    -150
+   ],
+   [
+    330,
+    -90
+   ],
+   [
+    170,
+    -240
+   ]
+  ]
+ },
+ {
+  "map": "avg_breslau",
+  "at": [
+   573,
+   -376
+  ],
+  "precision": 70,
+  "kind": "spawn-watch",
+  "title": "Rise near the south-east spawn",
+  "note": "Last step of the south-west flank. You see tanks leaving the lower east spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=PQk6PZzhARQ",
+   "site": "YouTube",
+   "date": "2024-07-05"
+  },
+  "side": 2,
+  "looks": [
+   940,
+   -510
+  ],
+  "beat": "Use the other east spawn, cross the bridge and come at its left side.",
+  "via": [
+   [
+    1272,
+    -358
+   ],
+   [
+    1090,
+    -360
+   ],
+   [
+    1000,
+    -250
+   ],
+   [
+    720,
+    -240
+   ]
+  ]
+ },
+ {
+  "map": "avg_breslau",
+  "at": [
+   -148,
+   -260
+  ],
+  "precision": 70,
+  "kind": "ambush",
+  "title": "South-west streets past C",
+  "note": "Same flank from the east side. Stop before the last crossing and catch tanks that come round the edge of town.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=PQk6PZzhARQ",
+   "site": "YouTube",
+   "date": "2024-07-05"
+  },
+  "side": 1,
+  "looks": [
+   -330,
+   300
+  ],
+  "beat": "Go through the blocks by C instead of along the edge and you come out behind it.",
+  "via": [
+   [
+    -388,
+    470
+   ],
+   [
+    60,
+    120
+   ],
+   [
+    60,
+    -180
+   ]
+  ]
+ },
+ {
+  "map": "avg_breslau",
+  "at": [
+   -224,
+   114
+  ],
+  "precision": 70,
+  "kind": "spawn-watch",
+  "title": "Street below the west spawn",
+  "note": "If the way is clear, move up to here and watch the lower west spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=PQk6PZzhARQ",
+   "site": "YouTube",
+   "date": "2024-07-05"
+  },
+  "side": 1,
+  "looks": [
+   -370,
+   440
+  ],
+  "beat": "Take the north spawn and come over the river bridge onto its side.",
+  "via": [
+   [
+    -236,
+    863
+   ],
+   [
+    -140,
+    830
+   ],
+   [
+    240,
+    520
+   ],
+   [
+    230,
+    290
+   ],
+   [
+    -20,
+    180
+   ]
+  ]
+ },
+ {
+  "map": "avg_vietnam_hills",
+  "at": [
+   -289,
+   -1272
+  ],
+  "precision": 60,
+  "kind": "spawn-watch",
+  "title": "Temple west of the city",
+  "note": "You see around C and can shoot tanks leaving the south-west spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=afJgN_R2_kg",
+   "site": "YouTube",
+   "date": "2026-05-11"
+  },
+  "layout": "Domination 2",
+  "side": 1,
+  "looks": [
+   -900,
+   -1250
+  ],
+  "beat": "There’s a small ledge just south of the temple. Get on it and you snipe whoever is sitting there."
+ },
+ {
+  "map": "avg_vietnam_hills",
+  "at": [
+   615,
+   -1055
+  ],
+  "precision": 60,
+  "kind": "hull-down",
+  "title": "Ledge by the south-east spawn",
+  "note": "You cover almost everything between B and C. Tanks with little gun depression have to show too much of themselves.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=afJgN_R2_kg",
+   "site": "YouTube",
+   "date": "2026-05-11"
+  },
+  "layout": "Domination 2",
+  "side": 1,
+  "looks": [
+   100,
+   -850
+  ],
+  "beat": "Everyone knows it, so don’t drive at it from the front. Go through the city and shoot it from the south.",
+  "via": [
+   [
+    -960,
+    -1256
+   ],
+   [
+    -650,
+    -1070
+   ],
+   [
+    -330,
+    -1230
+   ],
+   [
+    450,
+    -1330
+   ]
+  ]
+ },
+ {
+  "map": "avg_vietnam_hills",
+  "at": [
+   140,
+   -770
+  ],
+  "precision": 70,
+  "kind": "ambush",
+  "title": "Rocks between B and C",
+  "note": "Little pockets in the rock to hide in. Wait and shoot tanks as they drive past.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=afJgN_R2_kg",
+   "site": "YouTube",
+   "date": "2026-05-11"
+  },
+  "layout": "Domination 2",
+  "side": 1,
+  "looks": [
+   -250,
+   -700
+  ],
+  "beat": "Pushing it head on puts you in front of its friends. Come from B in the north after you smoke the open side.",
+  "via": [
+   [
+    -996,
+    55
+   ],
+   [
+    -850,
+    -330
+   ],
+   [
+    -350,
+    -300
+   ],
+   [
+    60,
+    -480
+   ]
+  ]
+ },
+ {
+  "map": "avg_vietnam_hills",
+  "at": [
+   -281,
+   298
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "Hill north-west of A",
+  "note": "Good cover and a long view. It stops tanks trying to sneak round behind A.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=afJgN_R2_kg",
+   "site": "YouTube",
+   "date": "2026-05-11"
+  },
+  "layout": "Domination 2",
+  "side": 2,
+  "looks": [
+   250,
+   350
+  ],
+  "beat": "The rock across from it’s higher and few people look up there.",
+  "via": [
+   [
+    978,
+    160
+   ],
+   [
+    620,
+    330
+   ],
+   [
+    420,
+    520
+   ],
+   [
+    -60,
+    500
+   ]
+  ]
+ },
+ {
+  "map": "avg_vietnam_hills",
+  "at": [
+   4,
+   518
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "Temple ruins in the north",
+  "note": "The pillars stop a lot of shells. You can watch the way round behind A and the hill to the west.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=afJgN_R2_kg",
+   "site": "YouTube",
+   "date": "2026-05-11"
+  },
+  "layout": "Domination 2",
+  "looks": [
+   -270,
+   270
+  ],
+  "beat": "The gaps between the pillars are narrow. Shoot it from A where it has the worst view."
+ },
+ {
+  "map": "avg_vietnam_hills",
+  "at": [
+   735,
+   -1435
+  ],
+  "precision": 80,
+  "kind": "spawn-watch",
+  "title": "City corner by the sea",
+  "note": "You look over the water at the south-east spawn. Handy for picking off anti air that never leaves.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=afJgN_R2_kg",
+   "site": "YouTube",
+   "date": "2026-05-11"
+  },
+  "layout": "Domination 2",
+  "side": 2,
+  "looks": [
+   1080,
+   -1170
+  ],
+  "beat": "There isn’t much cover. Two shots from the spawn side and it has to leave."
+ },
+ {
+  "map": "avg_karpaty_passage",
+  "at": [
+   905,
+   1175
+  ],
+  "precision": 90,
+  "kind": "spawn-watch",
+  "title": "South side of A",
+  "note": "The team that holds A can shoot down at the other spawn from up here.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/to-counter-spawncamping/162176/32",
+   "site": "War Thunder forum",
+   "date": "2024-09-28"
+  },
+  "side": 2,
+  "looks": [
+   520,
+   640
+  ],
+  "beat": "Take the road round the west side of the hill and come up behind A.",
+  "via": [
+   [
+    480,
+    586
+   ],
+   [
+    640,
+    950
+   ],
+   [
+    640,
+    1300
+   ],
+   [
+    820,
+    1430
+   ]
+  ]
+ },
+ {
+  "map": "avg_karpaty_passage",
+  "at": [
+   970,
+   1350
+  ],
+  "precision": 90,
+  "kind": "spawn-watch",
+  "title": "North side of A",
+  "note": "Same hill, other way round. From the north edge you see tanks leaving the north-east spawns.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/to-counter-spawncamping/162176/32",
+   "site": "War Thunder forum",
+   "date": "2024-09-28"
+  },
+  "side": 1,
+  "looks": [
+   1380,
+   1720
+  ],
+  "beat": "Go past B and climb from the south side while it looks at the spawn.",
+  "via": [
+   [
+    1542,
+    1358
+   ],
+   [
+    1250,
+    1100
+   ],
+   [
+    1000,
+    1080
+   ]
+  ]
+ },
+ {
+  "map": "avg_finland",
+  "at": [
+   1224,
+   1044
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "High ground between B and C",
+  "note": "You get shots at both B and C and there are rocks to back up behind. Few players go up here.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=acX1Lm7y9-w",
+   "site": "YouTube",
+   "date": "2026-11-30"
+  },
+  "side": 2,
+  "looks": [
+   1030,
+   1180
+  ],
+  "beat": "Come from the C side. It’s busy with B most of the time.",
+  "via": [
+   [
+    1119,
+    1701
+   ],
+   [
+    1420,
+    1420
+   ],
+   [
+    1480,
+    1120
+   ]
+  ]
+ },
+ {
+  "map": "avg_finland",
+  "at": [
+   1190,
+   862
+  ],
+  "precision": 80,
+  "kind": "flank",
+  "title": "Slope south-east of B",
+  "note": "Drive up slowly by the odd route past B. You get the sides of tanks driving to C.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=acX1Lm7y9-w",
+   "site": "YouTube",
+   "date": "2026-11-30"
+  },
+  "side": 1,
+  "looks": [
+   1420,
+   760
+  ],
+  "beat": "You come out of the south spawn right behind it. Look left before you head for C.",
+  "via": [
+   [
+    1107,
+    398
+   ],
+   [
+    960,
+    560
+   ],
+   [
+    1050,
+    700
+   ]
+  ]
+ },
+ {
+  "map": "avg_finland",
+  "at": [
+   1486,
+   645
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "Trees north-east of the south spawn",
+  "note": "Sniper spot with trees for cover. You shoot at C and the open ground next to it.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=acX1Lm7y9-w",
+   "site": "YouTube",
+   "date": "2026-11-30"
+  },
+  "side": 2,
+  "looks": [
+   1580,
+   1050
+  ],
+  "beat": "Stay behind the rocks between B and C, then drop down on its left.",
+  "via": [
+   [
+    1119,
+    1701
+   ],
+   [
+    1200,
+    1080
+   ],
+   [
+    1210,
+    740
+   ]
+  ]
+ },
+ {
+  "map": "avg_soviet_range",
+  "at": [
+   1953,
+   1924
+  ],
+  "precision": 60,
+  "kind": "ambush",
+  "title": "Just south of B",
+  "note": "You can shoot into the side of tanks coming up to B from the south.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3iTH2HEbqXM",
+   "site": "YouTube",
+   "date": "2026-11-10"
+  },
+  "side": 2,
+  "looks": [
+   1900,
+   1550
+  ],
+  "beat": "Come along the wall from the C side instead of straight up the road.",
+  "via": [
+   [
+    2380,
+    1319
+   ],
+   [
+    2300,
+    1700
+   ],
+   [
+    2150,
+    1900
+   ]
+  ]
+ },
+ {
+  "map": "avg_soviet_range",
+  "at": [
+   2195,
+   2093
+  ],
+  "precision": 70,
+  "kind": "ambush",
+  "title": "Between B and C",
+  "note": "Good for tanks that move from one point to the other.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3iTH2HEbqXM",
+   "site": "YouTube",
+   "date": "2026-11-10"
+  },
+  "side": 1,
+  "looks": [
+   2380,
+   2450
+  ],
+  "beat": "It faces north. Go round B and get it from the west.",
+  "via": [
+   [
+    1570,
+    2708
+   ],
+   [
+    1780,
+    2200
+   ],
+   [
+    1960,
+    2110
+   ]
+  ]
+ },
+ {
+  "map": "avg_soviet_range",
+  "at": [
+   2636,
+   2300
+  ],
+  "precision": 80,
+  "kind": "flank",
+  "title": "North-east of C",
+  "note": "Push past C on the east side and you see tanks leaving the north-east spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=3iTH2HEbqXM",
+   "site": "YouTube",
+   "date": "2026-11-10"
+  },
+  "side": 1,
+  "looks": [
+   2430,
+   2650
+  ],
+  "beat": "You spawn very close to it. Turn right out of spawn and use the trees.",
+  "via": [
+   [
+    2423,
+    2700
+   ],
+   [
+    2620,
+    2680
+   ],
+   [
+    2760,
+    2450
+   ]
+  ]
+ },
+ {
+  "map": "avg_northern_india",
+  "at": [
+   -1070,
+   -2100
+  ],
+  "precision": 110,
+  "kind": "overwatch",
+  "title": "Hill at C, facing north",
+  "note": "From the hill by C the south team can shoot at the north-east spawn and the road out of it.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=V1PVC7JJOvU",
+   "site": "YouTube",
+   "date": "2023-06-30"
+  },
+  "layout": "Domination",
+  "side": 2,
+  "looks": [
+   -1480,
+   -1020
+  ],
+  "beat": "Don’t sit on the road. Go west of it and shoot across the river while a teammate pulls its attention.",
+  "via": [
+   [
+    -1894,
+    -652
+   ],
+   [
+    -2230,
+    -1100
+   ],
+   [
+    -1980,
+    -1750
+   ]
+  ]
+ },
+ {
+  "map": "avg_northern_india",
+  "at": [
+   -1040,
+   -2000
+  ],
+  "precision": 110,
+  "kind": "overwatch",
+  "title": "Hill at C, facing south",
+  "note": "Same hill for the north team. You cover the dam and the rail track the south team uses.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/fix-pradesh/300429/7",
+   "site": "War Thunder forum",
+   "date": "2026-01-14"
+  },
+  "layout": "Domination",
+  "side": 1,
+  "looks": [
+   -1400,
+   -2950
+  ],
+  "beat": "The rail track just past the tunnel looks back at it. The way there’s open for ten seconds or so.",
+  "via": [
+   [
+    -1381,
+    -3120
+   ],
+   [
+    -1130,
+    -2700
+   ],
+   [
+    -1080,
+    -2450
+   ]
+  ]
+ },
+ {
+  "map": "avg_northern_india",
+  "at": [
+   -2250,
+   -1110
+  ],
+  "precision": 130,
+  "kind": "overwatch",
+  "title": "High ground by the north-west spawn",
+  "note": "One of the strong north sniping spots. You shoot down into the bowl in the middle.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/fix-pradesh/300429/41",
+   "site": "War Thunder forum",
+   "date": "2026-01-14"
+  },
+  "side": 1,
+  "looks": [
+   -2200,
+   -2100
+  ],
+  "beat": "Stay out of the bowl. Go up the west road by A and get to its side.",
+  "via": [
+   [
+    -2234,
+    -3160
+   ],
+   [
+    -2690,
+    -2550
+   ],
+   [
+    -2740,
+    -1750
+   ]
+  ]
+ },
+ {
+  "map": "avg_northern_india",
+  "at": [
+   -2232,
+   -2624
+  ],
+  "precision": 130,
+  "kind": "overwatch",
+  "title": "South side of the bowl",
+  "note": "The south team only has this area to shoot back from. Shoot and move, the north snipers know it well.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/fix-pradesh/300429/41",
+   "site": "War Thunder forum",
+   "date": "2026-01-14"
+  },
+  "side": 2,
+  "looks": [
+   -2230,
+   -1300
+  ],
+  "beat": "Snipers on the north side can keep it quiet while someone drives down past A.",
+  "via": [
+   [
+    -2287,
+    -961
+   ],
+   [
+    -2760,
+    -1700
+   ],
+   [
+    -2660,
+    -2350
+   ]
+  ]
+ },
+ {
+  "map": "avg_northern_india",
+  "at": [
+   -2520,
+   -2090
+  ],
+  "precision": 110,
+  "kind": "ambush",
+  "title": "Low ground between A and B",
+  "note": "Hold this dip and nobody gets from A to B without passing you.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=V1PVC7JJOvU",
+   "site": "YouTube",
+   "date": "2023-06-30"
+  },
+  "layout": "Domination 2",
+  "looks": [
+   -2300,
+   -2050
+  ],
+  "beat": "It’s low, so get above it on the road by A and shoot down."
+ },
+ {
+  "map": "avg_abandoned_town",
+  "at": [
+   587,
+   335
+  ],
+  "precision": 50,
+  "kind": "ambush",
+  "title": "Street corner south of B",
+  "note": "A fast light tank gets here first. You shoot tanks going to B and the ones coming up from the east spawns.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=572yizql_VI",
+   "site": "YouTube",
+   "date": "2025-07-07"
+  },
+  "side": 1,
+  "looks": [
+   900,
+   250
+  ],
+  "beat": "When it gets hot it hides behind the building. Come along the river road and catch it there.",
+  "via": [
+   [
+    1297,
+    94
+   ],
+   [
+    900,
+    90
+   ],
+   [
+    700,
+    120
+   ],
+   [
+    480,
+    260
+   ]
+  ]
+ },
+ {
+  "map": "avg_abandoned_town",
+  "at": [
+   755,
+   430
+  ],
+  "precision": 80,
+  "kind": "flank",
+  "title": "Corner of the soccer field",
+  "note": "Come round by the south-west corner of the field, still in cover. People capping B tend to look straight ahead.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  },
+  "side": 2,
+  "looks": [
+   632,
+   511
+  ],
+  "beat": "Leave one tank looking at the field while the other one caps."
+ },
+ {
+  "map": "avg_arctic",
+  "at": [
+   1915,
+   1230
+  ],
+  "precision": 90,
+  "kind": "hull-down",
+  "title": "Low bank west of A",
+  "note": "You sit about 160 metres from A with only your turret showing and shoot whoever caps it.",
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=iAUqt69nJOc",
+   "site": "YouTube",
+   "date": "2025-03-23"
+  },
+  "layout": "Polar Base",
+  "looks": [
+   2080,
+   1190
+  ],
+  "beat": "It only looks at A. Come down from the north along the west edge and you’re behind it."
+ },
+ {
+  "map": "avg_iberian_castle",
+  "at": [
+   2330,
+   1990
+  ],
+  "precision": 100,
+  "kind": "spawn-watch",
+  "title": "Vineyards south of A",
+  "note": "From the vineyards near A there’s a clear line to the southern spawns.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/to-counter-spawncamping/162176/32",
+   "site": "War Thunder forum",
+   "date": "2024-09-28"
+  },
+  "side": 2,
+  "looks": [
+   2480,
+   1640
+  ],
+  "beat": "Go wide on the east side and come round by the big round field.",
+  "via": [
+   [
+    2498,
+    1598
+   ],
+   [
+    2610,
+    1900
+   ],
+   [
+    2520,
+    2090
+   ]
+  ]
+ },
+ {
+  "map": "avg_iberian_castle",
+  "at": [
+   2140,
+   2390
+  ],
+  "precision": 110,
+  "kind": "flank",
+  "title": "Round road by A",
+  "note": "The road round the big field is a good way to get behind A. The crops hide you but they don’t stop shells.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  },
+  "looks": [
+   2200,
+   2220
+  ],
+  "beat": "Shoot into the field when you see it move. There’s nothing solid to hide behind."
+ },
+ {
+  "map": "avg_alaska_town",
+  "at": [
+   1775,
+   1978
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "Between A and B",
+  "note": "Park between the buildings and look down the main road. It’s one of the longest shots in town.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  },
+  "looks": [
+   2300,
+   1980
+  ],
+  "beat": "Don’t cross the main road in the open. Go one street over and come up to the corner from the side."
+ }
+]

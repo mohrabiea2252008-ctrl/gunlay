@@ -1,0 +1,606 @@
+[
+  {
+    "map": "avg_abandoned_town",
+    "at": [
+      750,
+      410
+    ],
+    "precision": 80,
+    "kind": "flank",
+    "title": "South-west of the football pitch",
+    "note": "Work round to the outskirts just south-west of the football pitch and stay behind cover. Tanks holding the centre point mostly watch the road ahead, so you reach their sides.",
+    "looks": [
+      632,
+      511
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_american_valley",
+    "at": [
+      1650,
+      1870
+    ],
+    "precision": 150,
+    "kind": "flank",
+    "title": "Outside the railway station",
+    "note": "Go round the station on its outer side instead of through it, then shoot the sides of tanks heading for the town centre. The route suits the northern team best. The exact line round the station is our reading of the tip.",
+    "looks": [
+      1773,
+      1818
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_ardennes_snow",
+    "at": [
+      1330,
+      2400
+    ],
+    "precision": 80,
+    "kind": "overwatch",
+    "title": "Hill between the two outer points",
+    "note": "On the large layout, use the hill between the south-west point and the north-east point. It gives cover while you watch the ground between them. The tip was written for the summer map, which has the same points.",
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_breslau",
+    "at": [
+      -390,
+      -80
+    ],
+    "precision": 150,
+    "kind": "ambush",
+    "title": "Parallel roads in the south-west",
+    "note": "Take the bundle of roads on the south-west edge, then stop earlier than a flanker would and wait for the enemy flankers. You are exposed each time you cross a road.",
+    "looks": [
+      156,
+      -192
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_guadalcanal",
+    "at": [
+      912,
+      2190
+    ],
+    "precision": 120,
+    "kind": "hull-down",
+    "title": "Knoll at the southern tip",
+    "note": "Use the raised ground at the far south for side shots on tanks pushing the southern point. Bring something mobile with a turret, because you may need to leave quickly. The tip predates the 2025 rework, but the raised ground is still on the map.",
+    "looks": [
+      891,
+      2708
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/why-are-sniping-spots-being-removed-from-maps/32440/281",
+      "site": "War Thunder forum",
+      "date": "2023-11-09"
+    }
+  },
+  {
+    "map": "avg_normandy",
+    "at": [
+      2290,
+      3225
+    ],
+    "precision": 80,
+    "kind": "flank",
+    "title": "Road along the south edge of the town",
+    "note": "On the town layout, follow the road that runs along the outermost houses between the middle and southern points. It brings you in beside tanks fighting inside the town.",
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_normandy",
+    "at": [
+      2015,
+      2745
+    ],
+    "precision": 40,
+    "kind": "overwatch",
+    "title": "Church hill on the fields layout",
+    "note": "On Fields of Normandy, take the church hill west of the northern point. It overlooks the north-west spawn and covers tanks on the northern point, so expect both teams to want it.",
+    "looks": [
+      1508,
+      2883
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/why-i-see-updated-upgraded-map-worst-than-the-old-one/86006",
+      "site": "War Thunder forum",
+      "date": "2024-03-09"
+    }
+  },
+  {
+    "map": "avg_normandy",
+    "at": [
+      2400,
+      2150
+    ],
+    "precision": 250,
+    "kind": "flank",
+    "title": "Low ground east of the points",
+    "note": "On Fields of Normandy, the eastern team can use the large dip in the land east of the northern and middle points. It hides your hull while you move between them.",
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_normandy",
+    "at": [
+      2190,
+      1340
+    ],
+    "precision": 60,
+    "kind": "hull-down",
+    "title": "Sunken road by the southern point",
+    "note": "On Fields of Normandy, the eastern team can drop into the sunken road just east of the southern point. It covers your hull while you support the fight round the houses.",
+    "looks": [
+      2049,
+      1447
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://wikiwiki.jp/warthunder/Fields%20of%20Normandy%28%E9%99%B8%29",
+      "site": "War Thunder Wiki* (Japanese)",
+      "date": "2025-08-18"
+    }
+  },
+  {
+    "map": "avg_normandy",
+    "at": [
+      1230,
+      2890
+    ],
+    "precision": 125,
+    "kind": "spawn-watch",
+    "title": "High ground in the north-west corner",
+    "note": "On Fields of Normandy, the ground in square A1 stands well above the north-west spawn. Expect tanks that have just spawned to look for you here.",
+    "looks": [
+      1508,
+      2883
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/normandy-fields-map/286984",
+      "site": "War Thunder forum",
+      "date": "2025-11-27"
+    }
+  },
+  {
+    "map": "avg_nuclear_incident",
+    "at": [
+      1785,
+      1985
+    ],
+    "precision": 90,
+    "kind": "overwatch",
+    "title": "Buildings by the central road",
+    "note": "Set up among the buildings between the western and middle points. You get a long line down the road that runs through the centre of the map.",
+    "looks": [
+      2300,
+      1985
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_port_novorossiysk",
+    "at": [
+      1340,
+      2480
+    ],
+    "precision": 100,
+    "kind": "ambush",
+    "title": "Railway junction in the north",
+    "note": "On the rail yard layout, use the junction at the north side as cover, or go round it to the north to flank. The lines of wagons block some views and leave gaps, so check each gap before you cross.",
+    "looks": [
+      1329,
+      2489
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_port_novorossiysk",
+    "at": [
+      1050,
+      760
+    ],
+    "precision": 120,
+    "kind": "brawl",
+    "title": "Blocks south-west of the park",
+    "note": "On the park layout, fight from the blocks of houses south-west of the round park. Move from block to block so that you are not found in the same place twice.",
+    "looks": [
+      1190,
+      870
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_red_desert",
+    "at": [
+      3000,
+      2045
+    ],
+    "precision": 250,
+    "kind": "flank",
+    "title": "River on the east side",
+    "note": "Work along the river on the east side of the map. The tip gives only this area, so pick your own bank and exit.",
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_sector_montmedy",
+    "at": [
+      -1130,
+      3125
+    ],
+    "precision": 100,
+    "kind": "overwatch",
+    "title": "Small ridge by the north-east spawn",
+    "note": "From the northern team's eastern spawn, go up to the small ridge. You can fire at the eastern point and towards the middle village.",
+    "looks": [
+      -1318,
+      2528
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/lets-talk-about-ground-map-strategy/115607/7",
+      "site": "War Thunder forum",
+      "date": "2024-06-11"
+    }
+  },
+  {
+    "map": "avg_sector_montmedy",
+    "at": [
+      -2013,
+      2273
+    ],
+    "precision": 80,
+    "kind": "ambush",
+    "title": "Low ridge east of the middle village",
+    "note": "Wait behind the low ridge just east of the middle village and hit tanks crossing from the eastern point. If your team loses the village, you can be overrun from behind.",
+    "looks": [
+      -1395,
+      2592
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/lets-talk-about-ground-map-strategy/115607/7",
+      "site": "War Thunder forum",
+      "date": "2024-06-11"
+    }
+  },
+  {
+    "map": "avg_sector_montmedy",
+    "at": [
+      -2880,
+      850
+    ],
+    "precision": 100,
+    "kind": "overwatch",
+    "title": "Small hill by the southern spawn",
+    "note": "Stay on the small hill to the left of the southern spawn to protect it. You catch flankers who come round the west side of the town.",
+    "looks": [
+      -3137,
+      2048
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/lets-talk-about-ground-map-strategy/115607/7",
+      "site": "War Thunder forum",
+      "date": "2024-06-11"
+    }
+  },
+  {
+    "map": "avg_sector_montmedy",
+    "at": [
+      -3720,
+      2350
+    ],
+    "precision": 150,
+    "kind": "flank",
+    "title": "Land inside the river bend",
+    "note": "Take an amphibious vehicle across the river to the land west of the town. From there you can hit tanks that cross on the west side of the fortress. Vehicles that cannot swim cannot follow you.",
+    "looks": [
+      -3200,
+      2550
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/lets-talk-about-ground-map-strategy/115607/8",
+      "site": "War Thunder forum",
+      "date": "2024-06-12"
+    }
+  },
+  {
+    "map": "avg_snow_alps",
+    "at": [
+      1069,
+      1329
+    ],
+    "precision": 150,
+    "kind": "flank",
+    "title": "Gap south of the rock massif",
+    "note": "The northern team can slip through squares B4 and B5 to reach the north-eastern town. From B4 you can also fire at the eastern spawn's exits.",
+    "looks": [
+      1394,
+      1426
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/war-thunder-need-profesional-maps-creators-not-diorama-builders/8139/68",
+      "site": "War Thunder forum",
+      "date": "2024-07-14"
+    }
+  },
+  {
+    "map": "avg_snow_alps",
+    "at": [
+      945,
+      1085
+    ],
+    "precision": 80,
+    "kind": "overwatch",
+    "title": "Hill west of the central road",
+    "note": "Take the hill on the west side of the central road and shoot down at tanks taking the middle point. The hill opposite can shoot back at you.",
+    "looks": [
+      1023,
+      1025
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://web.archive.org/web/20210624082342/https://wiki.warthunder.com/Frozen_Pass",
+      "site": "War Thunder Wiki (archived copy)",
+      "date": "2021-06-24"
+    }
+  },
+  {
+    "map": "avg_snow_alps",
+    "at": [
+      1115,
+      1080
+    ],
+    "precision": 80,
+    "kind": "overwatch",
+    "title": "Hill east of the central road",
+    "note": "Take the hill on the east side of the central road and shoot down at tanks taking the middle point. The hill opposite can shoot back at you.",
+    "looks": [
+      1023,
+      1025
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://web.archive.org/web/20210624082342/https://wiki.warthunder.com/Frozen_Pass",
+      "site": "War Thunder Wiki (archived copy)",
+      "date": "2021-06-24"
+    }
+  },
+  {
+    "map": "avg_snow_alps",
+    "at": [
+      745,
+      640
+    ],
+    "precision": 80,
+    "kind": "flank",
+    "title": "Road round the tunnel hill",
+    "note": "Drive the road that runs round the edge of the tunnel hill instead of entering the tunnel. It brings you to the side of tanks fighting for the point inside.",
+    "looks": [
+      598,
+      611
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://web.archive.org/web/20210624082342/https://wiki.warthunder.com/Frozen_Pass",
+      "site": "War Thunder Wiki (archived copy)",
+      "date": "2021-06-24"
+    }
+  },
+  {
+    "map": "avg_soviet_range",
+    "at": [
+      1480,
+      1710
+    ],
+    "precision": 130,
+    "kind": "hull-down",
+    "title": "Big hill south of the western point",
+    "note": "From the southern spawn, use the big hill that looks over the western point. Expect duels at about 900 m, and watch for light tanks coming round through the low ground to the west.",
+    "looks": [
+      1536,
+      2036
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/stop-removing-sniper-positions-from-long-range-maps/70470/215",
+      "site": "War Thunder forum",
+      "date": "2024-02-06"
+    }
+  },
+  {
+    "map": "avg_soviet_range",
+    "at": [
+      1360,
+      2030
+    ],
+    "precision": 130,
+    "kind": "flank",
+    "title": "Behind the hills west of the western point",
+    "note": "Pass the western point on its outer side and stop behind the hills. It is the one flank on this map that works.",
+    "looks": [
+      1536,
+      2036
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_volokolamsk",
+    "at": [
+      -1595,
+      430
+    ],
+    "precision": 100,
+    "kind": "hull-down",
+    "title": "Small hills in the middle of Zhdanovo",
+    "note": "Use the small hills round the cluster of four buildings in the middle of the town. They let you show only your turret towards the rest of the town.",
+    "looks": [
+      -1332,
+      408
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://web.archive.org/web/20240121081707/https://wiki.warthunder.com/Volokolamsk",
+      "site": "War Thunder Wiki (archived copy)",
+      "date": "2024-01-21"
+    }
+  },
+  {
+    "map": "avg_volokolamsk",
+    "at": [
+      -270,
+      1480
+    ],
+    "precision": 150,
+    "kind": "flank",
+    "title": "Low ground north of Bolshoe Nikolskoe",
+    "note": "On the large layout, use the low ground north of the town to come at its defenders from the side. The town sits higher than the forest edge, so you stay below it until you climb.",
+    "looks": [
+      -236,
+      1133
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://web.archive.org/web/20240121081707/https://wiki.warthunder.com/Volokolamsk",
+      "site": "War Thunder Wiki (archived copy)",
+      "date": "2024-01-21"
+    }
+  },
+  {
+    "map": "avg_western_europe",
+    "at": [
+      -193,
+      -258
+    ],
+    "precision": 30,
+    "kind": "spawn-watch",
+    "title": "Parking storey facing the north-east spawn",
+    "note": "Park on the south side of the large dark building and fire through its open storey at the north-east spawn. You need a vehicle with a high gun, such as the Vilkas or Vickers Mk.11.",
+    "looks": [
+      541,
+      446
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/did-you-know-you-can-spawn-camp-spaceport-in-30-seconds-with-the-correct-tank/64939",
+      "site": "War Thunder forum",
+      "date": "2024-01-05"
+    }
+  },
+  {
+    "map": "avg_western_europe",
+    "at": [
+      -300,
+      260
+    ],
+    "precision": 130,
+    "kind": "flank",
+    "title": "Hills north-west of the first point",
+    "note": "Go round the north-western point and stop in the hills beyond it. The hills give cover and long lines back to the point.",
+    "looks": [
+      -98,
+      28
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_western_europe",
+    "at": [
+      -93,
+      -137
+    ],
+    "precision": 50,
+    "kind": "spawn-watch",
+    "title": "South end of the long road by the first point",
+    "note": "In the one-point mode by the north-western point, stop where the long straight road meets the block south of the point. The road runs straight to the north-east spawn, so a well armoured tank can hold it alone. The enemy has the same clear line back at you.",
+    "looks": [
+      541,
+      446
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/conquest-1-spaceport-awful-map-design/178418",
+      "site": "War Thunder forum",
+      "date": "2024-10-31"
+    }
+  }
+]

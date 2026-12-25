@@ -1,0 +1,396 @@
+[
+ {
+  "map": "avg_hurtgen",
+  "at": [
+   2239,
+   3441
+  ],
+  "precision": 120,
+  "kind": "overwatch",
+  "title": "Hill settlement north of Vossenack",
+  "note": "Climb the big hill across the valley and work from the ruined houses on top. You shoot south over the valley at tanks fighting along the north edge of the town. In some layouts this is a capture point, so expect company.",
+  "looks": [
+   2300,
+   2780
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Battle_of_Hurtgen_Forest_(Ground_Forces)",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_finland",
+  "at": [
+   1570,
+   1487
+  ],
+  "precision": 120,
+  "kind": "overwatch",
+  "title": "North ridge above the village",
+  "note": "Use the ridge line on the north side to watch tanks heading into the eastern village. Tanks on the south ridge look straight back at you, so check it before you settle.",
+  "looks": [
+   1590,
+   1096
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Finland",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_finland",
+  "at": [
+   1570,
+   675
+  ],
+  "precision": 120,
+  "kind": "overwatch",
+  "title": "South ridge below the village",
+  "note": "This is the mirror of the north ridge. Watch the approaches to the eastern village from here, and expect return fire from the ridge opposite.",
+  "looks": [
+   1590,
+   1096
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Finland",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_finland",
+  "at": [
+   1300,
+   1100
+  ],
+  "precision": 150,
+  "kind": "flank",
+  "title": "Rocky hill between middle and village",
+  "note": "A rocky hill splits the open middle from the eastern village. Climb it to shoot into either side, or cross it to change lanes. Both sides can also shoot at you.",
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Finland",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   4660,
+   -1010
+  ],
+  "precision": 100,
+  "kind": "flank",
+  "title": "Low road on the west edge",
+  "note": "Take the low road along the far west side, behind the wooded hill. It is a quick way across the map and ends close to the enemy spawn, where you can set an ambush. Others know the road too, so expect to meet someone on it.",
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Karelia_(Ground_Forces)",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   5110,
+   -983
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "West lip of the centre hill",
+  "note": "From the western edge of the middle hill you look down on the low ground to the west. The hill top is often fought over as a capture point, so watch your back.",
+  "looks": [
+   4800,
+   -983
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Karelia_(Ground_Forces)",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_fulda",
+  "at": [
+   2440,
+   1870
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "Castle on the hill",
+  "note": "Get into the castle and shoot down the slope to the south-east. Trees and folds in the ground cover the drive up. Fights inside the walls are at very short range.",
+  "looks": [
+   2911,
+   1444
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Fulda",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_stalingrad_factory",
+  "at": [
+   3200,
+   2050
+  ],
+  "precision": 130,
+  "kind": "overwatch",
+  "title": "Rail yard lanes",
+  "note": "The rail lines through the middle are among the few long lanes on this map. Shoot along the tracks, and remember that many of the wagons do not stop a shell. The same goes for the wagon you hide behind.",
+  "looks": [
+   2840,
+   1640
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Stalingrad_(Ground_Forces)",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_soviet_suburban",
+  "at": [
+   1460,
+   2121
+  ],
+  "precision": 250,
+  "kind": "hull-down",
+  "title": "Hills around A",
+  "note": "The ground around A is all small hills, which suits a tank whose gun points well below level. Show only the turret over a crest. If your side breaks through here, the enemy spawn is close.",
+  "origin": "player",
+  "source": {
+   "url": "https://wardevops.github.io/maps/seversk-13/",
+   "site": "WarDevOps"
+  }
+ },
+ {
+  "map": "avg_soviet_suburban",
+  "at": [
+   1765,
+   2090
+  ],
+  "precision": 120,
+  "kind": "flank",
+  "title": "Low ground east of the highway",
+  "note": "To slip between A and B in something fast, stay in the lower ground just east of the highway. The road itself is open to fire from far away.",
+  "origin": "player",
+  "source": {
+   "url": "https://wardevops.github.io/maps/seversk-13/",
+   "site": "WarDevOps"
+  }
+ },
+ {
+  "map": "avg_rheinland",
+  "at": [
+   3448,
+   2135
+  ],
+  "precision": 100,
+  "kind": "brawl",
+  "title": "Corners around A",
+  "note": "With thick armour, take a building corner near A and trade shots from it. This side is usually crowded, so expect several guns on you at once.",
+  "origin": "player",
+  "source": {
+   "url": "https://croseneder.wordpress.com/2022/05/31/war-thunder-map-guide-advance-to-the-rhine-domination/",
+   "site": "croseneder blog",
+   "date": "2022-07-20"
+  }
+ },
+ {
+  "map": "avg_rheinland",
+  "at": [
+   3620,
+   2060
+  ],
+  "precision": 200,
+  "kind": "overwatch",
+  "title": "Centre blocks",
+  "note": "From the middle blocks you can catch tanks heading for A, and others using the road between B and C. Rounds go through many walls here, so do not sit still.",
+  "origin": "player",
+  "source": {
+   "url": "https://croseneder.wordpress.com/2022/05/31/war-thunder-map-guide-advance-to-the-rhine-domination/",
+   "site": "croseneder blog",
+   "date": "2022-07-20"
+  }
+ },
+ {
+  "map": "avg_rheinland",
+  "at": [
+   4055,
+   1950
+  ],
+  "precision": 130,
+  "kind": "ambush",
+  "title": "Outer east road",
+  "note": "The road on the far right past B and C looks like a safe way round, but it has several ambush corners. Wait in one, or check each before you drive by.",
+  "origin": "player",
+  "source": {
+   "url": "https://croseneder.wordpress.com/2022/05/31/war-thunder-map-guide-advance-to-the-rhine-domination/",
+   "site": "croseneder blog",
+   "date": "2022-07-20"
+  }
+ },
+ {
+  "map": "avg_ireland",
+  "at": [
+   600,
+   1475
+  ],
+  "precision": 110,
+  "kind": "overwatch",
+  "title": "North-west corner over B",
+  "note": "From the high ground in the north-west corner you can fire down towards B in the middle. The tip is from 2019 and the map has had a visual rework since, so check the view first.",
+  "looks": [
+   1033,
+   1091
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.mmocs.com/news/how-to-maximize-your-winning-rate-in-ash-river-map-in-war-thunder.html",
+   "site": "MMOCS",
+   "date": "2019-01-10"
+  }
+ },
+ {
+  "map": "avg_ireland",
+  "at": [
+   846,
+   648
+  ],
+  "precision": 110,
+  "kind": "flank",
+  "title": "South-west valley",
+  "note": "From the west spawn, follow the sunken valley along the south instead of climbing straight over the hill to the point. Tanks often get stuck and shot on that hill. The tip is from 2019.",
+  "looks": [
+   1000,
+   772
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.mmocs.com/news/how-to-maximize-your-winning-rate-in-ash-river-map-in-war-thunder.html",
+   "site": "MMOCS",
+   "date": "2019-01-10"
+  }
+ },
+ {
+  "map": "avg_ireland",
+  "at": [
+   1010,
+   573
+  ],
+  "precision": 130,
+  "kind": "overwatch",
+  "title": "Middle of the southern hills",
+  "note": "Rocks and small hills along the south edge give cover for shots down at the southern point and out over the middle of the map. A tank that can take a hit does best here.",
+  "looks": [
+   1000,
+   772
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/Ash_River",
+   "site": "War Thunder Wiki (old)"
+  }
+ },
+ {
+  "map": "avg_northern_india",
+  "at": [
+   -1006,
+   -2048
+  ],
+  "precision": 120,
+  "kind": "overwatch",
+  "title": "Point C on the high ground",
+  "note": "C is the highest of the capture points, so you see a long way from it. There is very little cover up there, so shoot and leave.",
+  "origin": "player",
+  "source": {
+   "url": "https://wardevops.github.io/maps/pradesh/",
+   "site": "WarDevOps"
+  }
+ },
+ {
+  "map": "avg_sector_montmedy_snow",
+  "at": [
+   -2550,
+   2300
+  ],
+  "precision": 170,
+  "kind": "hull-down",
+  "title": "Hills between A and B",
+  "note": "Work the hilly strip between A and B. From there you put pressure on both points, and a push through can open the way to the enemy spawn.",
+  "origin": "player",
+  "source": {
+   "url": "https://wardevops.github.io/maps/maginot-line/",
+   "site": "WarDevOps"
+  }
+ },
+ {
+  "map": "avg_netherlands",
+  "at": [
+   -950,
+   -50
+  ],
+  "precision": 250,
+  "kind": "flank",
+  "title": "Open fields west of town",
+  "note": "The fields west of the town are the main way round the crowd at B, and some players snipe from them. There is little cover, and tanks from the south spawn have an exposed drive to get here.",
+  "origin": "player",
+  "source": {
+   "url": "https://steamcommunity.com/app/236390/discussions/0/4360122995638822024/",
+   "site": "Steam discussions",
+   "date": "2024-04-20"
+  }
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   5138,
+   -935
+  ],
+  "precision": 45,
+  "kind": "spawn-watch",
+  "title": "E5, left side of the centre hill",
+  "note": "In square E5, on the middle of its left side, tree cover lets you sit hull-down with only the turret showing. It can look into the enemy spawn. Rocks have been added on this hill over time, so check the view first.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/karelia-map-is-broken-entirely/327572",
+   "site": "War Thunder forum"
+  }
+ },
+ {
+  "map": "avg_karelia_forest_a",
+  "at": [
+   5311,
+   -892
+  ],
+  "precision": 65,
+  "kind": "spawn-watch",
+  "title": "E6, top edge of the centre hill",
+  "note": "Along the top edge of square E6 there is a line into the eastern spawn of the blue team. Tanks coming up to the hill point arrive close behind you.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/karelia-map-is-broken-entirely/327572",
+   "site": "War Thunder forum"
+  }
+ },
+ {
+  "map": "avg_european_fortress",
+  "at": [
+   -560,
+   -1857
+  ],
+  "precision": 150,
+  "kind": "ambush",
+  "title": "Outer ditch west of the walls",
+  "note": "The ditches round the outer wall hide a tank well. Wait there to catch anyone driving through the moat, or use them to come in from the side. The page describes the map before its 2026 rework.",
+  "origin": "player",
+  "source": {
+   "url": "https://old-wiki.warthunder.com/White_Rock_Fortress",
+   "site": "War Thunder Wiki (old)"
+  }
+ }
+]

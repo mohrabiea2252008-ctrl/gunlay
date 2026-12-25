@@ -1,0 +1,1229 @@
+{
+ "9M39 Igla": {
+  "name": "9M39 Igla",
+  "guidance": "ir-all",
+  "speed": 579,
+  "rangeKm": 5.2,
+  "g": 10.2,
+  "burn": 8.5,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 6 km. At 10.2 g it only hits targets flying straight. Its seeker resists flares."
+ },
+ "9M336 Verba": {
+  "name": "9M336 Verba",
+  "guidance": "ir-all",
+  "speed": 579,
+  "rangeKm": 6,
+  "g": 12,
+  "burn": 8.5,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 6.5 km. At 12 g it only hits targets flying straight. Its seeker resists flares."
+ },
+ "A-91": {
+  "name": "A-91",
+  "guidance": "ir",
+  "speed": 579,
+  "rangeKm": 9,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. At 10 g it only hits targets flying straight."
+ },
+ "AA-20 Nord": {
+  "name": "AA-20 Nord",
+  "guidance": "other",
+  "speed": 579,
+  "burn": 16.3,
+  "use": "You steer it yourself onto the target, so use it only on bombers and other targets that fly straight."
+ },
+ "AAM-3": {
+  "name": "AAM-3",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 40,
+  "burn": 5.2,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. At 40 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "AAM-4": {
+  "name": "AAM-4",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 100,
+  "g": 32,
+  "burn": 9,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 21 km against a jet that flies towards you."
+ },
+ "AIM-4F Super Falcon": {
+  "name": "AIM-4F Super Falcon",
+  "guidance": "sarh",
+  "speed": 1021,
+  "rangeKm": 10,
+  "g": 27,
+  "burn": 4.7,
+  "use": "It follows your radar, so keep the lock until it hits. It loses a target that has ground behind it, so fire upwards."
+ },
+ "AIM-4G Super Falcon": {
+  "name": "AIM-4G Super Falcon",
+  "guidance": "ir",
+  "speed": 1021,
+  "rangeKm": 10,
+  "g": 27,
+  "burn": 4.7,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 27 g."
+ },
+ "AIM-7C Sparrow": {
+  "name": "AIM-7C Sparrow",
+  "guidance": "sarh",
+  "speed": 1021,
+  "rangeKm": 25,
+  "g": 15,
+  "burn": 2,
+  "use": "It follows your radar, so keep the lock until it hits. At 15 g it misses anything that turns hard."
+ },
+ "AIM-7D Sparrow": {
+  "name": "AIM-7D Sparrow",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 45,
+  "g": 15,
+  "burn": 2.1,
+  "use": "It follows your radar, so keep the lock until it hits. At 15 g it misses anything that turns hard."
+ },
+ "AIM-7E Sparrow": {
+  "name": "AIM-7E Sparrow",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 50,
+  "g": 25,
+  "burn": 2.8,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 11 km against a jet that flies towards you."
+ },
+ "AIM-7E-2 Sparrow (Dogfight)": {
+  "name": "AIM-7E-2 Sparrow (Dogfight)",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 50,
+  "g": 25,
+  "burn": 2.8,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 11 km against a jet that flies towards you."
+ },
+ "AIM-7F Sparrow": {
+  "name": "AIM-7F Sparrow",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 100,
+  "g": 25,
+  "burn": 15.5,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 23 km against a jet that flies towards you."
+ },
+ "AIM-7M Sparrow": {
+  "name": "AIM-7M Sparrow",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 100,
+  "g": 25,
+  "burn": 15.5,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 23 km against a jet that flies towards you."
+ },
+ "AIM-7P Sparrow": {
+  "name": "AIM-7P Sparrow",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 100,
+  "g": 25,
+  "burn": 15.5,
+  "datalink": true,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 23 km against a jet that flies towards you. Your radar can correct its course on the way, so losing the lock for a moment matters less."
+ },
+ "AIM-9B FGW.2 Sidewinder": {
+  "name": "AIM-9B FGW.2 Sidewinder",
+  "guidance": "ir",
+  "speed": 579,
+  "rangeKm": 18,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. At 10 g it only hits targets flying straight."
+ },
+ "AIM-9B Sidewinder": {
+  "name": "AIM-9B Sidewinder",
+  "guidance": "ir",
+  "speed": 579,
+  "rangeKm": 18,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. At 10 g it only hits targets flying straight."
+ },
+ "AIM-9C Sidewinder": {
+  "name": "AIM-9C Sidewinder",
+  "guidance": "sarh",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 18,
+  "burn": 5,
+  "use": "It follows your radar, so keep the lock until it hits. It loses a target that has ground behind it, so fire upwards."
+ },
+ "AIM-9D Sidewinder": {
+  "name": "AIM-9D Sidewinder",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 18,
+  "burn": 5,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 18 g."
+ },
+ "AIM-9E Sidewinder": {
+  "name": "AIM-9E Sidewinder",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. At 10 g it only hits targets flying straight."
+ },
+ "AIM-9G Sidewinder": {
+  "name": "AIM-9G Sidewinder",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 18,
+  "burn": 5,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 18 g."
+ },
+ "AIM-9H Sidewinder": {
+  "name": "AIM-9H Sidewinder",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 18,
+  "burn": 5,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 18 g."
+ },
+ "AIM-9J Sidewinder": {
+  "name": "AIM-9J Sidewinder",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 20,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 20 g."
+ },
+ "AIM-9L Sidewinder": {
+  "name": "AIM-9L Sidewinder",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 30,
+  "burn": 5.3,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 30 g."
+ },
+ "AIM-9L/I Sidewinder": {
+  "name": "AIM-9L/I Sidewinder",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 30,
+  "burn": 5.3,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 30 g. Its seeker resists flares."
+ },
+ "AIM-9L/I-1 Sidewinder": {
+  "name": "AIM-9L/I-1 Sidewinder",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 30,
+  "burn": 5.3,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 30 g. Its seeker resists flares."
+ },
+ "AIM-9M Sidewinder": {
+  "name": "AIM-9M Sidewinder",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 30,
+  "burn": 5.3,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 30 g. Its seeker resists flares."
+ },
+ "AIM-9N Sidewinder": {
+  "name": "AIM-9N Sidewinder",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 20,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 20 g."
+ },
+ "AIM-9P Sidewinder": {
+  "name": "AIM-9P Sidewinder",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 20,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 20 g."
+ },
+ "AIM-9P-4 Sidewinder": {
+  "name": "AIM-9P-4 Sidewinder",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 20,
+  "burn": 2.2,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 20 g."
+ },
+ "AIM-9P-5 Sidewinder": {
+  "name": "AIM-9P-5 Sidewinder",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 20,
+  "burn": 2.2,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 20 g. Its seeker resists flares."
+ },
+ "AIM-9X Block II Sidewinder": {
+  "name": "AIM-9X Block II Sidewinder",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 40,
+  "g": 50,
+  "burn": 5.2,
+  "datalink": true,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 50 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "AIM-26B Falcon": {
+  "name": "AIM-26B Falcon",
+  "guidance": "sarh",
+  "speed": 1208,
+  "rangeKm": 19,
+  "g": 28,
+  "burn": 2.1,
+  "use": "It follows your radar, so keep the lock until it hits. It loses a target that has ground behind it, so fire upwards."
+ },
+ "AIM-54A Phoenix": {
+  "name": "AIM-54A Phoenix",
+  "guidance": "arh",
+  "speed": 1940,
+  "rangeKm": 185,
+  "g": 22,
+  "burn": 27.8,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 17 km against a jet that flies towards you. It pulls only 22 g, so it suits targets that don’t see it coming."
+ },
+ "AIM-54C Phoenix": {
+  "name": "AIM-54C Phoenix",
+  "guidance": "arh",
+  "speed": 1940,
+  "rangeKm": 185,
+  "g": 25,
+  "burn": 27.8,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 17 km against a jet that flies towards you. It pulls only 25 g, so it suits targets that don’t see it coming."
+ },
+ "AIM-54C+ Phoenix": {
+  "name": "AIM-54C+ Phoenix",
+  "guidance": "arh",
+  "speed": 1940,
+  "rangeKm": 185,
+  "g": 25,
+  "burn": 27.8,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 17 km against a jet that flies towards you. It pulls only 25 g, so it suits targets that don’t see it coming."
+ },
+ "AIM-120A AMRAAM": {
+  "name": "AIM-120A AMRAAM",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 35,
+  "burn": 6.7,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 20 km against a jet that flies towards you."
+ },
+ "AIM-120B AMRAAM": {
+  "name": "AIM-120B AMRAAM",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 35,
+  "burn": 6.7,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 20 km against a jet that flies towards you."
+ },
+ "AIM-120C-5 AMRAAM": {
+  "name": "AIM-120C-5 AMRAAM",
+  "guidance": "arh",
+  "speed": 1497,
+  "rangeKm": 120,
+  "g": 35,
+  "burn": 7.8,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 21 km against a jet that flies towards you."
+ },
+ "AIM-120D AMRAAM": {
+  "name": "AIM-120D AMRAAM",
+  "guidance": "arh",
+  "speed": 1497,
+  "rangeKm": 185,
+  "g": 35,
+  "burn": 7.8,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 21 km against a jet that flies towards you."
+ },
+ "AIM-132 ASRAAM": {
+  "name": "AIM-132 ASRAAM",
+  "guidance": "ir-all",
+  "speed": 1191,
+  "rangeKm": 50,
+  "g": 50,
+  "burn": 4,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 50 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "AIM-2000 IRIS-T": {
+  "name": "AIM-2000 IRIS-T",
+  "guidance": "ir-all",
+  "speed": 1021,
+  "rangeKm": 25,
+  "g": 50,
+  "burn": 5,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 50 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "Aspide-1A": {
+  "name": "Aspide-1A",
+  "guidance": "sarh",
+  "speed": 1702,
+  "rangeKm": 80,
+  "g": 25,
+  "burn": 3.5,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 21 km against a jet that flies towards you."
+ },
+ "ATAS (AIM-92)": {
+  "name": "ATAS (AIM-92)",
+  "guidance": "ir-all",
+  "speed": 681,
+  "rangeKm": 5,
+  "g": 13,
+  "burn": 7,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 6 km. At 13 g it only hits targets flying straight. Its seeker resists flares."
+ },
+ "Derby": {
+  "name": "Derby",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 40,
+  "burn": 6.5,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 19 km against a jet that flies towards you."
+ },
+ "Fakour-90": {
+  "name": "Fakour-90",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 150,
+  "g": 20,
+  "burn": 26,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. It pulls only 20 g, so it suits targets that don’t see it coming."
+ },
+ "Fireflash": {
+  "name": "Fireflash",
+  "guidance": "other",
+  "rangeKm": 4,
+  "g": 10,
+  "burn": 1.5,
+  "use": "You steer it yourself onto the target, so use it only on bombers and other targets that fly straight."
+ },
+ "Firestreak": {
+  "name": "Firestreak",
+  "guidance": "ir",
+  "speed": 1157,
+  "rangeKm": 7,
+  "g": 15,
+  "burn": 1.9,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. At 15 g it only hits targets flying straight."
+ },
+ "Flz Lwf 63": {
+  "name": "Flz Lwf 63",
+  "guidance": "ir",
+  "speed": 579,
+  "rangeKm": 18,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. At 10 g it only hits targets flying straight."
+ },
+ "Flz Lwf 63/80": {
+  "name": "Flz Lwf 63/80",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 20,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 20 g."
+ },
+ "Flz Lwf 63/90": {
+  "name": "Flz Lwf 63/90",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 20,
+  "burn": 2.2,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 20 g."
+ },
+ "Flz Lwf LL 63/75 SIWA": {
+  "name": "Flz Lwf LL 63/75 SIWA",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. At 10 g it only hits targets flying straight."
+ },
+ "Flz Lwf LL 64/79 FALCO": {
+  "name": "Flz Lwf LL 64/79 FALCO",
+  "guidance": "sarh",
+  "speed": 1208,
+  "rangeKm": 19,
+  "g": 28,
+  "burn": 2.1,
+  "use": "It follows your radar, so keep the lock until it hits. It loses a target that has ground behind it, so fire upwards."
+ },
+ "Flz Lwl LL 97 AMRAAM": {
+  "name": "Flz Lwl LL 97 AMRAAM",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 35,
+  "burn": 6.7,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 20 km against a jet that flies towards you."
+ },
+ "Flz Lwl LL 97 AMRAAM 120C-5": {
+  "name": "Flz Lwl LL 97 AMRAAM 120C-5",
+  "guidance": "arh",
+  "speed": 1497,
+  "rangeKm": 120,
+  "g": 35,
+  "burn": 7.8,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 21 km against a jet that flies towards you."
+ },
+ "MAA-1 Piranha": {
+  "name": "MAA-1 Piranha",
+  "guidance": "ir-all",
+  "speed": 1191,
+  "rangeKm": 18,
+  "g": 45,
+  "burn": 2.1,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. At 45 g it’s hard to out-turn."
+ },
+ "Matra R511": {
+  "name": "Matra R511",
+  "guidance": "sarh",
+  "speed": 613,
+  "rangeKm": 8,
+  "g": 12,
+  "burn": 16.5,
+  "use": "It follows your radar, so keep the lock until it hits. It loses a target that has ground behind it, so fire upwards. At 12 g it misses anything that turns hard."
+ },
+ "Matra R530": {
+  "name": "Matra R530",
+  "guidance": "sarh",
+  "speed": 919,
+  "rangeKm": 18,
+  "g": 15,
+  "burn": 9.2,
+  "use": "It follows your radar, so keep the lock until it hits. It loses a target that has ground behind it, so fire upwards. At 15 g it misses anything that turns hard."
+ },
+ "Matra R530E": {
+  "name": "Matra R530E",
+  "guidance": "ir",
+  "speed": 919,
+  "rangeKm": 18,
+  "g": 15,
+  "burn": 9.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. At 15 g it only hits targets flying straight."
+ },
+ "Matra R550 Magic 1": {
+  "name": "Matra R550 Magic 1",
+  "guidance": "ir",
+  "speed": 1021,
+  "rangeKm": 10,
+  "g": 35,
+  "burn": 2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 35 g."
+ },
+ "Matra R550 Magic 2": {
+  "name": "Matra R550 Magic 2",
+  "guidance": "ir-all",
+  "speed": 1021,
+  "rangeKm": 10,
+  "g": 35,
+  "burn": 2,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3.4 km. It pulls 35 g. Its seeker resists flares."
+ },
+ "Matra Super 530D": {
+  "name": "Matra Super 530D",
+  "guidance": "sarh",
+  "speed": 1702,
+  "rangeKm": 40,
+  "g": 30,
+  "burn": 10,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 10 km against a jet that flies towards you."
+ },
+ "Matra Super 530F": {
+  "name": "Matra Super 530F",
+  "guidance": "sarh",
+  "speed": 1531,
+  "rangeKm": 40,
+  "g": 20,
+  "burn": 6,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 8 km against a jet that flies towards you. It loses a target that has ground behind it, so fire upwards."
+ },
+ "MICA-EM": {
+  "name": "MICA-EM",
+  "guidance": "arh",
+  "speed": 1531,
+  "rangeKm": 80,
+  "g": 50,
+  "burn": 3.5,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 21 km against a jet that flies towards you. It pulls 50 g, so it’s also strong close in."
+ },
+ "MICA-IR": {
+  "name": "MICA-IR",
+  "guidance": "ir-all",
+  "speed": 1531,
+  "rangeKm": 60,
+  "g": 50,
+  "burn": 3.5,
+  "datalink": true,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 50 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "Mistral": {
+  "name": "Mistral",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 6,
+  "g": 16,
+  "burn": 2.2,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 6 km. It pulls 16 g. Its seeker resists flares."
+ },
+ "PL-2": {
+  "name": "PL-2",
+  "guidance": "ir",
+  "speed": 579,
+  "rangeKm": 9,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. At 10 g it only hits targets flying straight."
+ },
+ "PL-5B": {
+  "name": "PL-5B",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 16,
+  "g": 30,
+  "burn": 2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 30 g."
+ },
+ "PL-5C": {
+  "name": "PL-5C",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 16,
+  "g": 30,
+  "burn": 2,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 2.5 km. It pulls 30 g."
+ },
+ "PL-5EII": {
+  "name": "PL-5EII",
+  "guidance": "ir-all",
+  "speed": 1021,
+  "rangeKm": 16,
+  "g": 35,
+  "burn": 2,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3.4 km. It pulls 35 g. Its seeker resists flares."
+ },
+ "PL-7": {
+  "name": "PL-7",
+  "guidance": "ir",
+  "speed": 1021,
+  "rangeKm": 10,
+  "g": 35,
+  "burn": 2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 35 g."
+ },
+ "PL-8": {
+  "name": "PL-8",
+  "guidance": "ir-all",
+  "speed": 1191,
+  "rangeKm": 18,
+  "g": 40,
+  "burn": 3.6,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. At 40 g it’s hard to out-turn."
+ },
+ "PL-8B": {
+  "name": "PL-8B",
+  "guidance": "ir-all",
+  "speed": 1191,
+  "rangeKm": 18,
+  "g": 40,
+  "burn": 3.6,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3.4 km. At 40 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "PL-10": {
+  "name": "PL-10",
+  "guidance": "ir-all",
+  "speed": 1021,
+  "rangeKm": 20,
+  "g": 60,
+  "burn": 3.8,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 60 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "PL-12": {
+  "name": "PL-12",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 38,
+  "burn": 7.5,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. One of the longest reaches in the game: at 5,000 m height it works inside about 25 km against a jet that flies towards you."
+ },
+ "PL-12A": {
+  "name": "PL-12A",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 120,
+  "g": 38,
+  "burn": 8.5,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. One of the longest reaches in the game: at 5,000 m height it works inside about 27 km against a jet that flies towards you."
+ },
+ "Python 3": {
+  "name": "Python 3",
+  "guidance": "ir-all",
+  "speed": 1191,
+  "rangeKm": 18,
+  "g": 40,
+  "burn": 3.6,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. At 40 g it’s hard to out-turn."
+ },
+ "Python 4": {
+  "name": "Python 4",
+  "guidance": "ir-all",
+  "speed": 1361,
+  "rangeKm": 18,
+  "g": 50,
+  "burn": 9.5,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3.4 km. At 50 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "Python 5": {
+  "name": "Python 5",
+  "guidance": "ir-all",
+  "speed": 1361,
+  "rangeKm": 20,
+  "g": 50,
+  "burn": 9.5,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 50 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "R-3R": {
+  "name": "R-3R",
+  "guidance": "sarh",
+  "speed": 579,
+  "rangeKm": 9,
+  "g": 10,
+  "burn": 2.2,
+  "use": "It follows your radar, so keep the lock until it hits. It loses a target that has ground behind it, so fire upwards. At 10 g it misses anything that turns hard."
+ },
+ "R-3S": {
+  "name": "R-3S",
+  "guidance": "ir",
+  "speed": 579,
+  "rangeKm": 9,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. At 10 g it only hits targets flying straight."
+ },
+ "R-13M1": {
+  "name": "R-13M1",
+  "guidance": "ir",
+  "speed": 817,
+  "rangeKm": 16,
+  "g": 20,
+  "burn": 2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 20 g."
+ },
+ "R-23R": {
+  "name": "R-23R",
+  "guidance": "sarh",
+  "speed": 1021,
+  "rangeKm": 27,
+  "g": 20,
+  "burn": 1.9,
+  "use": "It follows your radar, so keep the lock until it hits."
+ },
+ "R-23T": {
+  "name": "R-23T",
+  "guidance": "ir-all",
+  "speed": 1021,
+  "rangeKm": 27,
+  "g": 20,
+  "burn": 1.9,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 2.3 km. It pulls 20 g."
+ },
+ "R-24R": {
+  "name": "R-24R",
+  "guidance": "sarh",
+  "speed": 1191,
+  "rangeKm": 50,
+  "g": 24,
+  "burn": 3,
+  "use": "It follows your radar, so keep the lock until it hits."
+ },
+ "R-24T": {
+  "name": "R-24T",
+  "guidance": "ir-all",
+  "speed": 1191,
+  "rangeKm": 50,
+  "g": 24,
+  "burn": 3,
+  "use": "Locks an engine from behind at about 16 km and from the front at about 4.3 km. It pulls 24 g."
+ },
+ "R-27ER": {
+  "name": "R-27ER",
+  "guidance": "sarh",
+  "speed": 1957,
+  "rangeKm": 100,
+  "g": 35,
+  "burn": 8,
+  "datalink": true,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 18 km against a jet that flies towards you. Your radar can correct its course on the way, so losing the lock for a moment matters less."
+ },
+ "R-27ER1": {
+  "name": "R-27ER1",
+  "guidance": "sarh",
+  "speed": 1957,
+  "rangeKm": 100,
+  "g": 35,
+  "burn": 8,
+  "datalink": true,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 18 km against a jet that flies towards you. Your radar can correct its course on the way, so losing the lock for a moment matters less."
+ },
+ "R-27ET": {
+  "name": "R-27ET",
+  "guidance": "ir-all",
+  "speed": 1957,
+  "rangeKm": 100,
+  "g": 35,
+  "burn": 8,
+  "use": "Locks an engine from behind at about 18 km and from the front at about 4.8 km. It pulls 35 g. Its seeker resists flares."
+ },
+ "R-27ET1": {
+  "name": "R-27ET1",
+  "guidance": "ir-all",
+  "speed": 1957,
+  "rangeKm": 100,
+  "g": 35,
+  "burn": 8,
+  "use": "Locks an engine from behind at about 18 km and from the front at about 4.8 km. It pulls 35 g. Its seeker resists flares."
+ },
+ "R-27R": {
+  "name": "R-27R",
+  "guidance": "sarh",
+  "speed": 1191,
+  "rangeKm": 55,
+  "g": 35,
+  "burn": 6,
+  "datalink": true,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 8 km against a jet that flies towards you. Your radar can correct its course on the way, so losing the lock for a moment matters less."
+ },
+ "R-27R1": {
+  "name": "R-27R1",
+  "guidance": "sarh",
+  "speed": 1191,
+  "rangeKm": 55,
+  "g": 35,
+  "burn": 6,
+  "datalink": true,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 8 km against a jet that flies towards you. Your radar can correct its course on the way, so losing the lock for a moment matters less."
+ },
+ "R-27T": {
+  "name": "R-27T",
+  "guidance": "ir-all",
+  "speed": 1191,
+  "rangeKm": 50,
+  "g": 35,
+  "burn": 6,
+  "use": "Locks an engine from behind at about 18 km and from the front at about 4.8 km. It pulls 35 g. Its seeker resists flares."
+ },
+ "R-27T1": {
+  "name": "R-27T1",
+  "guidance": "ir-all",
+  "speed": 1191,
+  "rangeKm": 50,
+  "g": 35,
+  "burn": 6,
+  "use": "Locks an engine from behind at about 18 km and from the front at about 4.8 km. It pulls 35 g. Its seeker resists flares."
+ },
+ "R-40RD": {
+  "name": "R-40RD",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 72,
+  "g": 20,
+  "burn": 4,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 9 km against a jet that flies towards you."
+ },
+ "R-40TD": {
+  "name": "R-40TD",
+  "guidance": "ir-all",
+  "speed": 1361,
+  "rangeKm": 72,
+  "g": 20,
+  "burn": 4,
+  "use": "Locks an engine from behind at about 16 km and from the front at about 4.3 km. It pulls 20 g."
+ },
+ "R-60": {
+  "name": "R-60",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 16,
+  "g": 30,
+  "burn": 3,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5 km. It pulls 30 g."
+ },
+ "R-60M": {
+  "name": "R-60M",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 16,
+  "g": 30,
+  "burn": 3,
+  "use": "Locks an engine from behind at about 7.4 km and from the front at about 2 km. It pulls 30 g."
+ },
+ "R-60MK": {
+  "name": "R-60MK",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 16,
+  "g": 30,
+  "burn": 3,
+  "use": "Locks an engine from behind at about 7.4 km and from the front at about 2 km. It pulls 30 g."
+ },
+ "R-73": {
+  "name": "R-73",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 30,
+  "g": 60,
+  "burn": 4.8,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3.4 km. At 60 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "R-73E": {
+  "name": "R-73E",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 30,
+  "g": 60,
+  "burn": 4.8,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3.4 km. At 60 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "R-74M": {
+  "name": "R-74M",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 40,
+  "g": 60,
+  "burn": 4.8,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3.4 km. At 60 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "R-74M2": {
+  "name": "R-74M2",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 50,
+  "g": 60,
+  "burn": 6.3,
+  "datalink": true,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 60 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "R-77": {
+  "name": "R-77",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 50,
+  "burn": 6,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 14 km against a jet that flies towards you. It pulls 50 g, so it’s also strong close in."
+ },
+ "R-77-1": {
+  "name": "R-77-1",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 120,
+  "g": 50,
+  "burn": 7,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 23 km against a jet that flies towards you. It pulls 50 g, so it’s also strong close in."
+ },
+ "R-98MR": {
+  "name": "R-98MR",
+  "guidance": "sarh",
+  "speed": 1191,
+  "rangeKm": 50,
+  "g": 15,
+  "burn": 4,
+  "use": "It follows your radar, so keep the lock until it hits. At 15 g it misses anything that turns hard."
+ },
+ "R-98MT": {
+  "name": "R-98MT",
+  "guidance": "ir",
+  "speed": 1191,
+  "rangeKm": 50,
+  "g": 15,
+  "burn": 4,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 6.9 km. At 15 g it only hits targets flying straight."
+ },
+ "R-Darter": {
+  "name": "R-Darter",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 40,
+  "burn": 6.5,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 19 km against a jet that flies towards you."
+ },
+ "RB 74": {
+  "name": "RB 74",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 30,
+  "burn": 5.3,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 30 g."
+ },
+ "RB 74(M)": {
+  "name": "RB 74(M)",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 30,
+  "burn": 5.3,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3 km. It pulls 30 g. Its seeker resists flares."
+ },
+ "RB 98": {
+  "name": "RB 98",
+  "guidance": "ir-all",
+  "speed": 1021,
+  "rangeKm": 25,
+  "g": 50,
+  "burn": 5,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 50 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "RB 99": {
+  "name": "RB 99",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 35,
+  "burn": 6.7,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 20 km against a jet that flies towards you."
+ },
+ "RB24": {
+  "name": "RB24",
+  "guidance": "ir",
+  "speed": 579,
+  "rangeKm": 18,
+  "g": 10,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. At 10 g it only hits targets flying straight."
+ },
+ "RB24J": {
+  "name": "RB24J",
+  "guidance": "ir",
+  "speed": 851,
+  "rangeKm": 18,
+  "g": 20,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 20 g."
+ },
+ "RB27": {
+  "name": "RB27",
+  "guidance": "sarh",
+  "speed": 1208,
+  "rangeKm": 19,
+  "g": 28,
+  "burn": 2.1,
+  "use": "It follows your radar, so keep the lock until it hits. It loses a target that has ground behind it, so fire upwards."
+ },
+ "RB28": {
+  "name": "RB28",
+  "guidance": "ir",
+  "speed": 1021,
+  "rangeKm": 10,
+  "g": 27,
+  "burn": 1.4,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 27 g."
+ },
+ "RB71 (Dogfight)": {
+  "name": "RB71 (Dogfight)",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 50,
+  "g": 25,
+  "burn": 2.8,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 11 km against a jet that flies towards you."
+ },
+ "Red Top": {
+  "name": "Red Top",
+  "guidance": "ir",
+  "speed": 1157,
+  "rangeKm": 20,
+  "g": 12,
+  "burn": 2.5,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 6 km. At 12 g it only hits targets flying straight."
+ },
+ "Ruhrstahl X-4": {
+  "name": "Ruhrstahl X-4",
+  "guidance": "other",
+  "speed": 306,
+  "burn": 33,
+  "use": "You steer it yourself onto the target, so use it only on bombers and other targets that fly straight."
+ },
+ "RVV-AE": {
+  "name": "RVV-AE",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 80,
+  "g": 50,
+  "burn": 6,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 14 km against a jet that flies towards you. It pulls 50 g, so it’s also strong close in."
+ },
+ "RVV-MD": {
+  "name": "RVV-MD",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 40,
+  "g": 60,
+  "burn": 4.8,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 3.4 km. At 60 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "RVV-MD2": {
+  "name": "RVV-MD2",
+  "guidance": "ir-all",
+  "speed": 851,
+  "rangeKm": 50,
+  "g": 60,
+  "burn": 6.3,
+  "datalink": true,
+  "use": "Locks an engine from behind at about 12 km and from the front at about 6.8 km. At 60 g it’s hard to out-turn. Its seeker resists flares."
+ },
+ "RVV-SD": {
+  "name": "RVV-SD",
+  "guidance": "arh",
+  "speed": 1361,
+  "rangeKm": 120,
+  "g": 50,
+  "burn": 7,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. At 5,000 m height it works inside about 23 km against a jet that flies towards you. It pulls 50 g, so it’s also strong close in."
+ },
+ "SD-10(A)": {
+  "name": "SD-10(A)",
+  "guidance": "arh",
+  "speed": 1702,
+  "rangeKm": 80,
+  "g": 38,
+  "burn": 7.5,
+  "activeKm": 16,
+  "datalink": true,
+  "use": "Your radar updates it on the way, then its own radar takes over about 16 km from the target, so you can turn away. One of the longest reaches in the game: at 5,000 m height it works inside about 25 km against a jet that flies towards you."
+ },
+ "Sedjeel": {
+  "name": "Sedjeel",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 135,
+  "g": 20,
+  "burn": 26,
+  "use": "It follows your radar, so keep the lock until it hits."
+ },
+ "Shafrir": {
+  "name": "Shafrir",
+  "guidance": "ir",
+  "speed": 579,
+  "rangeKm": 10,
+  "g": 11,
+  "burn": 2.2,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. At 11 g it only hits targets flying straight."
+ },
+ "Shafrir 2": {
+  "name": "Shafrir 2",
+  "guidance": "ir",
+  "speed": 715,
+  "rangeKm": 20,
+  "g": 18,
+  "burn": 5,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 5.5 km. It pulls 18 g."
+ },
+ "Skyflash (Dogfight)": {
+  "name": "Skyflash (Dogfight)",
+  "guidance": "sarh",
+  "speed": 1361,
+  "rangeKm": 50,
+  "g": 25,
+  "burn": 2.8,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 11 km against a jet that flies towards you."
+ },
+ "Skyflash SuperTEMP": {
+  "name": "Skyflash SuperTEMP",
+  "guidance": "sarh",
+  "speed": 1497,
+  "rangeKm": 50,
+  "g": 25,
+  "burn": 7,
+  "use": "It follows your radar, so keep the lock until it hits. At 5,000 m height it works inside about 12 km against a jet that flies towards you."
+ },
+ "SRAAM": {
+  "name": "SRAAM",
+  "guidance": "ir",
+  "speed": 817,
+  "rangeKm": 3,
+  "g": 20,
+  "burn": 5.8,
+  "use": "Needs to see the hot exhaust, so fire it from behind. It locks at about 4 km. It pulls 20 g."
+ },
+ "TY-90": {
+  "name": "TY-90",
+  "guidance": "ir-all",
+  "speed": 749,
+  "rangeKm": 6,
+  "g": 20,
+  "burn": 10,
+  "use": "Locks an engine from behind at about 11 km and from the front at about 6 km. It pulls 20 g. Its seeker resists flares."
+ }
+}

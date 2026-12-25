@@ -1,0 +1,205 @@
+{
+ "air:norway": {
+  "notes": [
+   {
+    "for": "Propeller aircraft, both teams",
+    "text": [
+     "Each side has three bases and they don’t come back. When a base falls, that team loses tickets, and this often decides the match.",
+     "Ground vehicles and guns barely move the tickets. Bases, light cruiser groups and, late in the match, landing craft do.",
+     "Take fuel for about 25 minutes. Above roughly 6 km you’re fairly safe.",
+     "Stay out of the turning fight over the small airfield in the middle until every enemy has been seen."
+    ]
+   },
+   {
+    "for": "Germany and Italy",
+    "text": [
+     "Stop bombers and fighters with bombs before your three bases are gone. High bombers fly straight from their spawn. To find the low ones, look for ships firing at them.",
+     "Make one pass and leave.",
+     "Don’t waste ammo on the ground units on the allied islands."
+    ]
+   },
+   {
+    "for": "The other side",
+    "text": [
+     "Your bombers can go round to the north, hit the bases from there and leave the same way.",
+     "Come back to finish a damaged base after the fighters have gone.",
+     "When you lead on tickets, stay alive and stay away from the centre."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/air-rb-map-guides-norway-at-prop-brs-how-to-win-outside-tdm-mode/335755",
+   "site": "Real_K_Soze, War Thunder forum",
+   "date": "2026-06-23"
+  }
+ },
+ "ground:avg_tunisia_desert": {
+  "notes": [
+   {
+    "for": "Three points in a row",
+    "text": [
+     "Most enemies drive into the town at A, and B is often empty at the start. Take B first. From there you can defend it or turn on A or C from a side they don’t expect.",
+     "Ignore the tanks on the high ground above A unless they block your only way."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_berlin": {
+  "notes": [
+   {
+    "for": "Three points in a row",
+    "text": [
+     "B is often left alone at the start. Start there, then help at A or C, whichever needs it."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_egypt_sinai": {
+  "notes": [
+   {
+    "for": "Three points in a row",
+    "text": [
+     "Choose a spawn with two points close together.",
+     "Attack B from the west. Most players don’t, so few guns point that way.",
+     "Learn the rock above C too."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_mozdok": {
+  "notes": [
+   {
+    "for": "One point on each side",
+    "text": [
+     "The match is decided at B. If you start in the west, close the enemy’s way into B before you drive onto it.",
+     "Leave the tanks that shoot from C alone if you can go round them."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_krymsk": {
+  "notes": [
+   {
+    "for": "One point on each side",
+    "text": [
+     "B decides the match. Take the spawn from which you can reach both A and B."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_eastern_europe": {
+  "notes": [
+   {
+    "for": "One point on each side",
+    "text": [
+     "Each team can hold the point on its own side, so go straight to B. That’s where the match is won."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_ardennes": {
+  "notes": [
+   {
+    "for": "One point on each side",
+    "text": [
+     "Each team can hold the point on its own side, so go straight to B. That’s where the match is won."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_poland": {
+  "notes": [
+   {
+    "for": "The church at B",
+    "text": [
+     "Take the small street to the south to reach the church, not the main street. It works from both sides."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_fulda": {
+  "notes": [
+   {
+    "for": "One point in the west",
+    "text": [
+     "When the only point is in the west, don’t take the long way past the eastern castle, and don’t chase tanks that do. They hardly ever meet anyone, and your team needs you at the point."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_ardennes_snow": {
+  "notes": [
+   {
+    "for": "One point on each side",
+    "text": [
+     "Each team can hold the point on its own side, so go straight to B. That’s where the match is won."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ },
+ "ground:avg_poland_snow": {
+  "notes": [
+   {
+    "for": "The church at B",
+    "text": [
+     "Take the small street to the south to reach the church, not the main street. It works from both sides."
+    ]
+   }
+  ],
+  "source": {
+   "url": "https://forum.warthunder.com/t/tutorial-how-to-maximize-your-impact-in-tank-battles-and-improve-your-win-rate/45052",
+   "site": "No_Camping, War Thunder forum",
+   "date": "2023-11"
+  }
+ }
+}

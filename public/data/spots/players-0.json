@@ -1,0 +1,334 @@
+[
+ {
+  "map": "avg_karpaty_passage",
+  "at": [
+   934,
+   1169
+  ],
+  "precision": 25,
+  "kind": "overwatch",
+  "title": "South edge of A",
+  "note": "Your first stop from the western spawn. You look across the map to the road past C and the far side of it.",
+  "side": 1,
+  "origin": "player",
+  "drawn": true,
+  "way": [
+   [
+    455,
+    733
+   ],
+   [
+    584,
+    877
+   ],
+   [
+    728,
+    1040
+   ],
+   [
+    844,
+    1108
+   ]
+  ],
+  "sights": [
+   [
+    1648,
+    777
+   ],
+   [
+    1469,
+    521
+   ]
+  ],
+  "looks": [
+   1648,
+   777
+  ],
+  "then": [
+   1051,
+   1256
+  ]
+ },
+ {
+  "map": "avg_karpaty_passage",
+  "at": [
+   1051,
+   1256
+  ],
+  "precision": 25,
+  "kind": "brawl",
+  "title": "North-east edge of A",
+  "note": "Move up here once A is safe. You can shoot north, north-west and at both ways out of the northern spawns.",
+  "side": 1,
+  "origin": "player",
+  "drawn": true,
+  "way": [
+   [
+    455,
+    733
+   ],
+   [
+    584,
+    877
+   ],
+   [
+    728,
+    1040
+   ],
+   [
+    844,
+    1108
+   ],
+   [
+    934,
+    1169
+   ],
+   [
+    1007,
+    1233
+   ]
+  ],
+  "sights": [
+   [
+    1396,
+    1646
+   ],
+   [
+    840,
+    1636
+   ],
+   [
+    703,
+    1492
+   ],
+   [
+    1344,
+    1194
+   ]
+  ],
+  "looks": [
+   1396,
+   1646
+  ]
+ },
+ {
+  "map": "avg_karpaty_passage",
+  "at": [
+   1363,
+   536
+  ],
+  "precision": 25,
+  "kind": "flank",
+  "title": "South-west of C",
+  "note": "Go down the east side and round the bottom of C. You come out below C and look west.",
+  "side": 2,
+  "origin": "player",
+  "drawn": true,
+  "way": [
+   [
+    1469,
+    1175
+   ],
+   [
+    1536,
+    983
+   ],
+   [
+    1623,
+    829
+   ],
+   [
+    1661,
+    713
+   ],
+   [
+    1623,
+    700
+   ],
+   [
+    1661,
+    579
+   ],
+   [
+    1574,
+    531
+   ]
+  ],
+  "sights": [
+   [
+    1263,
+    569
+   ]
+  ],
+  "looks": [
+   1263,
+   569
+  ],
+  "then": [
+   1388,
+   617
+  ],
+  "peek": {
+   "at": [
+    1623,
+    700
+   ],
+   "sights": [
+    [
+     869,
+     1046
+    ],
+    [
+     859,
+     967
+    ]
+   ]
+  }
+ },
+ {
+  "map": "avg_karpaty_passage",
+  "at": [
+   1388,
+   617
+  ],
+  "precision": 25,
+  "kind": "flank",
+  "title": "Trees south of C",
+  "note": "The next step up from the bottom of C. You look north over the ground next to C.",
+  "side": 2,
+  "origin": "player",
+  "drawn": true,
+  "way": [
+   [
+    1469,
+    1175
+   ],
+   [
+    1536,
+    983
+   ],
+   [
+    1623,
+    829
+   ],
+   [
+    1661,
+    713
+   ],
+   [
+    1623,
+    700
+   ],
+   [
+    1661,
+    579
+   ],
+   [
+    1574,
+    531
+   ],
+   [
+    1363,
+    536
+   ]
+  ],
+  "sights": [
+   [
+    1349,
+    690
+   ]
+  ],
+  "looks": [
+   1349,
+   690
+  ],
+  "then": [
+   1199,
+   709
+  ],
+  "peek": {
+   "at": [
+    1623,
+    700
+   ],
+   "sights": [
+    [
+     869,
+     1046
+    ],
+    [
+     859,
+     967
+    ]
+   ]
+  }
+ },
+ {
+  "map": "avg_karpaty_passage",
+  "at": [
+   1199,
+   709
+  ],
+  "precision": 25,
+  "kind": "flank",
+  "title": "Hill west of C",
+  "note": "The last push. From here you’re on the side of everyone coming up from the south.",
+  "side": 2,
+  "origin": "player",
+  "drawn": true,
+  "way": [
+   [
+    1469,
+    1175
+   ],
+   [
+    1536,
+    983
+   ],
+   [
+    1623,
+    829
+   ],
+   [
+    1661,
+    713
+   ],
+   [
+    1623,
+    700
+   ],
+   [
+    1661,
+    579
+   ],
+   [
+    1574,
+    531
+   ],
+   [
+    1363,
+    536
+   ],
+   [
+    1388,
+    617
+   ]
+  ],
+  "peek": {
+   "at": [
+    1623,
+    700
+   ],
+   "sights": [
+    [
+     869,
+     1046
+    ],
+    [
+     859,
+     967
+    ]
+   ]
+  }
+ }
+]

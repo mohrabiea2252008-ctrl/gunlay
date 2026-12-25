@@ -1,0 +1,1003 @@
+[
+  {
+    "map": "avg_abandoned_factory",
+    "at": [
+      2620,
+      1908
+    ],
+    "precision": 50,
+    "kind": "spawn-watch",
+    "title": "East edge past A",
+    "note": "Drive out past A to the last yard on the east side. The north-east and south-east spawn exits are both open to you, so turn to whichever is busier. Tanks leaving either spawn can shoot back, and the crowd fighting for A is just behind you.",
+    "looks": [
+      2245,
+      2413
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+      "site": "War Thunder forum",
+      "date": "2025-02-11"
+    }
+  },
+  {
+    "map": "avg_abandoned_factory",
+    "at": [
+      2390,
+      1945
+    ],
+    "precision": 50,
+    "kind": "spawn-watch",
+    "title": "Buildings beside A",
+    "note": "Stay among the buildings on the raised ground west of A and move between the gaps. There are lines from here to both eastern spawn exits. Change gap after each shot, because A is the point most tanks drive to first.",
+    "looks": [
+      2238,
+      1446
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+      "site": "War Thunder forum",
+      "date": "2025-02-11"
+    }
+  },
+  {
+    "map": "avg_abandoned_factory",
+    "at": [
+      2015,
+      2080
+    ],
+    "precision": 50,
+    "kind": "overwatch",
+    "title": "Hall corner north-west of B",
+    "note": "Stop at the corner of the long hall on the main north to south road. You look north-east across the yards to the north-east spawn exit. Tanks fighting for B can come up the road behind you.",
+    "looks": [
+      2245,
+      2413
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866",
+      "site": "War Thunder forum",
+      "date": "2025-02-11"
+    }
+  },
+  {
+    "map": "avg_abandoned_factory",
+    "at": [
+      1570,
+      1939
+    ],
+    "precision": 170,
+    "kind": "flank",
+    "title": "West edge past C",
+    "note": "While most tanks go to A, take a fast vehicle along the rail yards on the far west side. The lane passes C and leads round to the other team's spawn. It is narrow and has few ways out, so stop and listen before each gap.",
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/map-design-of-abandoned-factory-has-to-be-changed/210866/12",
+      "site": "War Thunder forum",
+      "date": "2025-02-12"
+    }
+  },
+  {
+    "map": "avg_alaska_town",
+    "at": [
+      1720,
+      1985
+    ],
+    "precision": 100,
+    "kind": "overwatch",
+    "title": "Town road between A and B",
+    "note": "Park between the buildings from A to B and look east along the main road. It runs straight through the middle of the map, so you catch tanks crossing it. Side streets open on both flanks, so keep a building close on at least one side.",
+    "looks": [
+      2386,
+      1981
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_ardennes",
+    "at": [
+      1270,
+      2330
+    ],
+    "precision": 130,
+    "kind": "overwatch",
+    "title": "Rise between A and B",
+    "note": "On the large layout, use the rise beside the road from the town at A to the village at B. It gives cover and a view towards the village. Tanks leaving the town come up behind you, so watch that side too.",
+    "looks": [
+      1478,
+      2142
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_ardennes",
+    "at": [
+      650,
+      2560
+    ],
+    "precision": 180,
+    "kind": "flank",
+    "title": "Fields west of the town",
+    "note": "On the small town layout, go round through the fields on the west side instead of fighting in the streets. You come out facing the side of tanks around A. There is little to hide behind if someone is already watching the field.",
+    "looks": [
+      841,
+      2366
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_berlin",
+    "at": [
+      2566,
+      1438
+    ],
+    "precision": 93,
+    "kind": "overwatch",
+    "title": "Buildings by the north-east bridge road",
+    "note": "From the northern spawn, set up among the last buildings before the river bridge. You can cover the road to C and the approach to A. Seeing that much means many tanks can see you, so fire, back off and reload in cover.",
+    "looks": [
+      2633,
+      1115
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=hF4m-Y9ITgg",
+      "site": "The Shooting Range 251 (official video)",
+      "date": "2021-05-09"
+    }
+  },
+  {
+    "map": "avg_berlin",
+    "at": [
+      2475,
+      1252
+    ],
+    "precision": 90,
+    "kind": "overwatch",
+    "title": "Canal bank north-east of B",
+    "note": "From the northern spawn, stop beside the canal just outside the ring road. You watch the approaches to B and C. When it is quiet, drop to the water and use the bank as cover on the way to B.",
+    "looks": [
+      2633,
+      1115
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=hF4m-Y9ITgg",
+      "site": "The Shooting Range 251 (official video)",
+      "date": "2021-05-09"
+    }
+  },
+  {
+    "map": "avg_berlin",
+    "at": [
+      2008,
+      1067
+    ],
+    "precision": 93,
+    "kind": "flank",
+    "title": "Blocks south-west of A",
+    "note": "Follow the river bank west, then come down behind A into these blocks. A fast tank that arrives first gets side shots on enemies driving to A. The southern team wants the same streets, so expect a close fight.",
+    "looks": [
+      2113,
+      1119
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=hF4m-Y9ITgg",
+      "site": "The Shooting Range 251 (official video)",
+      "date": "2021-05-09"
+    }
+  },
+  {
+    "map": "avg_karpaty_passage",
+    "at": [
+      911,
+      1246
+    ],
+    "precision": 100,
+    "kind": "overwatch",
+    "title": "Hill at A",
+    "note": "Take the hill at A and use the rocks and ruins along its edge. It looks down on C and, from the right edge, on the enemy spawn, whichever side you started on. Everyone knows this hill, so expect return fire and aircraft.",
+    "looks": [
+      1436,
+      742
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/free-spaas-are-too-powerful/293756/609",
+      "site": "War Thunder forum",
+      "date": "2026-02-06"
+    }
+  },
+  {
+    "map": "avg_karpaty_passage",
+    "at": [
+      1353,
+      578
+    ],
+    "precision": 50,
+    "kind": "ambush",
+    "title": "Rock corner on the south valley road",
+    "note": "From the north-east spawn, take a fast tank down the east valley and stop where the road bends round the rock-ringed hill. You see tanks driving along the road to C before they expect company. Light tanks may come round the hill behind you.",
+    "looks": [
+      1200,
+      510
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/favoured-approach-routes-behaviors-copied-from-others-e-g-dieseluftwaffel/125076",
+      "site": "War Thunder forum",
+      "date": "2024-07-08"
+    }
+  },
+  {
+    "map": "avg_karpaty_passage",
+    "at": [
+      1436,
+      742
+    ],
+    "precision": 100,
+    "kind": "overwatch",
+    "title": "C, the quiet point",
+    "note": "Fewer tanks come to C, and from the ground around it you can shoot across at both A and B. Stay beside the rocks. A tank on the hill at A looks straight down on you.",
+    "looks": [
+      1129,
+      989
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_africa_desert",
+    "at": [
+      1286,
+      1327
+    ],
+    "precision": 200,
+    "kind": "hull-down",
+    "title": "Dunes around A",
+    "note": "If your gun points well below level, as on the Leopards, fight from the dunes around A. Go hull-down: keep the hull behind the crest and show only the turret. Tanks that cannot lower the gun, such as the T-72 and T-80, have to expose much more here.",
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/grb-map-knowledge-and-movement/171020/9",
+      "site": "War Thunder forum",
+      "date": "2024-10-17"
+    }
+  },
+  {
+    "map": "avg_vlaanderen",
+    "at": [
+      461,
+      1298
+    ],
+    "precision": 170,
+    "kind": "overwatch",
+    "title": "Fields north of A",
+    "note": "From the north-west spawn, stay back in the fields and cover the ground around A. The terrain here suits the northern team, and tanks attacking A have to come through it. Bombs are a danger because this is a popular place to wait.",
+    "looks": [
+      513,
+      1018
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/flanders-map-is-garbage/41481/62",
+      "site": "War Thunder forum",
+      "date": "2023-11-07"
+    }
+  },
+  {
+    "map": "avg_vlaanderen",
+    "at": [
+      1600,
+      680
+    ],
+    "precision": 100,
+    "kind": "hull-down",
+    "title": "Railway high ground south of C",
+    "note": "From the south spawn, use the high ground by the railway and shoot at tanks in the northern positions around C. Keep the hull behind the bank. Crossing over the top puts you in view of the whole northern side.",
+    "looks": [
+      1512,
+      1025
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/flanders-map-is-garbage/41481/62",
+      "site": "War Thunder forum",
+      "date": "2023-11-07"
+    }
+  },
+  {
+    "map": "avg_vlaanderen",
+    "at": [
+      200,
+      1050
+    ],
+    "precision": 200,
+    "kind": "flank",
+    "title": "West edge by the wrecked airship",
+    "note": "Follow the hills on the west edge, past the airship wreck, to get near the northern spawn. It works well, so expect some defenders to look for you. Go slowly over the crests.",
+    "looks": [
+      487,
+      1765
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/flanders-map-is-garbage/41481/104",
+      "site": "War Thunder forum",
+      "date": "2023-11-25"
+    }
+  },
+  {
+    "map": "avg_japan",
+    "at": [
+      2355,
+      1950
+    ],
+    "precision": 120,
+    "kind": "overwatch",
+    "title": "Hill between B and C",
+    "note": "Climb the hill east of B. From its edges you can cover B on one side and C on the other. Do not sit on the bare top, where tanks at both points can see you.",
+    "looks": [
+      2029,
+      2113
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://steamcommunity.com/app/236390/discussions/0/777534492476737252/",
+      "site": "Steam discussions",
+      "date": "2025-01-21"
+    }
+  },
+  {
+    "map": "avg_japan",
+    "at": [
+      2230,
+      1450
+    ],
+    "precision": 115,
+    "kind": "spawn-watch",
+    "title": "Rocks and hollow in grid G5",
+    "note": "From the northern team, get round to the rocks and deep hollow east of the southern spawn. Raise the third-person camera to look over the edge before you drive up to fire. You are far behind enemy lines, so plan on staying until you are found.",
+    "looks": [
+      1786,
+      1493
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/free-spaas-are-too-powerful/293756/609",
+      "site": "War Thunder forum",
+      "date": "2026-02-06"
+    }
+  },
+  {
+    "map": "avg_krymsk",
+    "at": [
+      2640,
+      1570
+    ],
+    "precision": 115,
+    "kind": "overwatch",
+    "title": "Hill north of C",
+    "note": "Take the rock-ringed hill in grid E6 early with a light or medium tank. You see the approach to C and part of the ground towards B. The usual answer is a flank from the rear, so check behind you.",
+    "looks": [
+      2623,
+      1314
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/war-thunder-need-profesional-maps-creators-not-diorama-builders/8139/68",
+      "site": "War Thunder forum",
+      "date": "2024-07-14"
+    }
+  },
+  {
+    "map": "avg_krymsk",
+    "at": [
+      2623,
+      1314
+    ],
+    "precision": 110,
+    "kind": "flank",
+    "title": "Houses around C",
+    "note": "Go round C through the houses to reach the side of tanks watching the point. The wooden houses do not stop shells, so a wall hides you but does not protect you. Watch the hill to the north as you leave.",
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_krymsk",
+    "at": [
+      1990,
+      2215
+    ],
+    "precision": 115,
+    "kind": "hull-down",
+    "title": "Hill north-east of A",
+    "note": "Use a tank with a strong turret and a gun that points well down. From this hill, in grid B3, you can cover A and the bypass road. Quick tanks may reach the hollows between A and B before you do and come up beside you.",
+    "looks": [
+      1901,
+      2070
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=sbEOsa_3iBg",
+      "site": "The Shooting Range 240 (official video)",
+      "date": "2021-02-21"
+    }
+  },
+  {
+    "map": "avg_mozdok",
+    "at": [
+      1899,
+      3113
+    ],
+    "precision": 120,
+    "kind": "spawn-watch",
+    "title": "Hill at B",
+    "note": "From the edges of the hill at B you can find lines towards both spawns. You need a different edge for each, so choose the one facing the enemy. It is a capture point, so tanks will come to you from several sides.",
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/free-spaas-are-too-powerful/293756/609",
+      "site": "War Thunder forum",
+      "date": "2026-02-06"
+    }
+  },
+  {
+    "map": "avg_mozdok",
+    "at": [
+      2313,
+      3014
+    ],
+    "precision": 80,
+    "kind": "spawn-watch",
+    "title": "Slope at the east point",
+    "note": "From the northern team, use the slope at the eastern point to watch the southern spawn far to the south-west. This is a common position, so expect shots aimed at it early. Move after you fire.",
+    "looks": [
+      1457,
+      2396
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/free-spaas-are-too-powerful/293756/609",
+      "site": "War Thunder forum",
+      "date": "2026-02-06"
+    }
+  },
+  {
+    "map": "avg_poland_snow",
+    "at": [
+      2225,
+      1373
+    ],
+    "precision": 110,
+    "kind": "spawn-watch",
+    "title": "Hill at C, south of the lake",
+    "note": "On the small layout, take the hill at C. It has lines to both spawns, whichever side you start on. Use the crest to hide the hull, and expect the other team to want the same hill.",
+    "looks": [
+      2549,
+      1926
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/free-spaas-are-too-powerful/293756/609",
+      "site": "War Thunder forum",
+      "date": "2026-02-06"
+    }
+  },
+  {
+    "map": "avg_egypt_sinai",
+    "at": [
+      2940,
+      2820
+    ],
+    "precision": 110,
+    "kind": "overwatch",
+    "title": "Hill behind the north-west spawn",
+    "note": "On the small layout, the northern team has a hill with good cover just behind its western spawn. Use it to hold tanks that push towards that spawn. It is a long way from the points, so move up once the push is over.",
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_egypt_sinai",
+    "at": [
+      2713,
+      2212
+    ],
+    "precision": 100,
+    "kind": "flank",
+    "title": "Round A from the south",
+    "note": "On the small layout, the southern team can go round the A side, close to the big rocks. Wait there and let the enemy drive past before you go further. Leaving early puts you in front of tanks coming down from the north.",
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_egypt_sinai",
+    "at": [
+      932,
+      2355
+    ],
+    "precision": 200,
+    "kind": "hull-down",
+    "title": "Dunes around A on the large layout",
+    "note": "With a long-range gun on the Sands of Sinai layout, use the dunes around A. Show the turret over a crest, fire and drop back. The ground is wide open, so aircraft and tanks on other dunes will find you if you stay still.",
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+      "site": "War Thunder forum",
+      "date": "2024-07-31"
+    }
+  },
+  {
+    "map": "avg_egypt_sinai",
+    "at": [
+      1350,
+      2350
+    ],
+    "precision": 171,
+    "kind": "spawn-watch",
+    "title": "Grid D4 on the large layout",
+    "note": "From the southern team on Sands of Sinai, this square has a line to the north-east spawn over a kilometre away. It is covered from everything except that spawn. The exact place inside the square is yours to find.",
+    "looks": [
+      2383,
+      3309
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/sands-of-sinai-made-worse-fot-the-thrid-time-in-a-row/225262",
+      "site": "War Thunder forum",
+      "date": "2025-03-31"
+    }
+  },
+  {
+    "map": "avg_sweden",
+    "at": [
+      -650,
+      100
+    ],
+    "precision": 100,
+    "kind": "flank",
+    "title": "Streets north of A",
+    "note": "Bring a heavy tank round the outside of A, through the streets to the north. You meet the light tanks that try to slip past the point. Corners are close here, so stop before each one and listen.",
+    "looks": [
+      -663,
+      -85
+    ],
+    "origin": "player",
+    "source": {
+      "url": "https://forum.warthunder.com/t/stop-removing-sniper-positions-from-long-range-maps/70470/227",
+      "site": "War Thunder forum",
+      "date": "2024-02-07"
+    }
+  },
+  {
+    "map": "avg_mozdok",
+    "at": [
+      1799,
+      3113
+    ],
+    "precision": 100,
+    "kind": "ambush",
+    "title": "Just west of B, grid C3",
+    "note": "From the north spawn, stop about 100 metres west of B. You catch southern tanks on their way to A and B. In one count of 111 replays this was the best first position for the north, at about 800 points per first life.",
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=NmRYWq4hixk",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-01"
+    }
+  },
+  {
+    "map": "avg_mozdok",
+    "at": [
+      1722,
+      3290
+    ],
+    "precision": 100,
+    "kind": "ambush",
+    "title": "North-west of B, grid B3",
+    "note": "From the north spawn, use this as the second choice to the ground just west of B. You hit the same tanks driving to A and B from a little further north. Players here averaged about 530 points in the replays counted.",
+    "looks": [
+      1899,
+      3113
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=NmRYWq4hixk",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-01"
+    }
+  },
+  {
+    "map": "avg_mozdok",
+    "at": [
+      2040,
+      2972
+    ],
+    "precision": 100,
+    "kind": "overwatch",
+    "title": "South-east of B, grid D4",
+    "note": "From the south spawn, set up about 200 metres south-east of B. You shoot over the hill towards C and as far as the northern spawn. Players here averaged about 590 points in the replays counted.",
+    "looks": [
+      2313,
+      3014
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=NmRYWq4hixk",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-01"
+    }
+  },
+  {
+    "map": "avg_mozdok",
+    "at": [
+      1907,
+      2396
+    ],
+    "precision": 110,
+    "kind": "overwatch",
+    "title": "Sniping ground in grid G4",
+    "note": "From the south spawn, drive about 450 metres east and stay there with a long-range gun. You pick off tanks busy fighting at B and C. Stopping right beside the spawn scores far less, so make the drive.",
+    "looks": [
+      1899,
+      3113
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=NmRYWq4hixk",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-01"
+    }
+  },
+  {
+    "map": "avg_egypt_sinai",
+    "at": [
+      3628,
+      2225
+    ],
+    "precision": 100,
+    "kind": "overwatch",
+    "title": "West of C, grid D6",
+    "note": "On the small layout, the northern team does best about 200 metres west of C. Your side is covered and you shoot at tanks driving to B. The other team knows this place well, so expect shells aimed at it.",
+    "looks": [
+      3116,
+      2189
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=cuUilWQWCsU",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "map": "avg_egypt_sinai",
+    "at": [
+      3637,
+      2514
+    ],
+    "precision": 110,
+    "kind": "hull-down",
+    "title": "Hill south-east of the north-east spawn, grid B6",
+    "note": "On the small layout, bring a tank whose gun points well down. Fire over this hill at tanks driving to B or crossing between B and C. It is about 250 metres from your own spawn, so you arrive early.",
+    "looks": [
+      3472,
+      2207
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=cuUilWQWCsU",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "map": "avg_egypt_sinai",
+    "at": [
+      2650,
+      2555
+    ],
+    "precision": 110,
+    "kind": "flank",
+    "title": "North of A, grid B1",
+    "note": "On the small layout, the southern team wins the corridor on the west side first, then settles about 350 metres north of A. The way to the northern spawn is open from there. Only 3 per cent of the team went here in 143 replays, for the best average score.",
+    "looks": [
+      2964,
+      2712
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=cuUilWQWCsU",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "map": "avg_egypt_sinai",
+    "at": [
+      2713,
+      2212
+    ],
+    "precision": 80,
+    "kind": "ambush",
+    "title": "Silos at A",
+    "note": "On the small layout, take A with the southern team and hide behind the silos. Wait for tanks that come to take the point back. Players here averaged about 550 points per first life in the replays counted.",
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=cuUilWQWCsU",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "map": "avg_japan",
+    "at": [
+      1729,
+      2113
+    ],
+    "precision": 115,
+    "kind": "ambush",
+    "title": "West of B, grid D3",
+    "note": "From the north spawn, wait about 300 metres west of B. You hit tanks driving to A and tanks driving to B. Few players go here, and those who did averaged about 750 points per first life.",
+    "looks": [
+      2029,
+      2113
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=5uxhdEwBXj0",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-20"
+    }
+  },
+  {
+    "map": "avg_japan",
+    "at": [
+      2422,
+      2057
+    ],
+    "precision": 115,
+    "kind": "flank",
+    "title": "North-west of C, grid D6",
+    "note": "From the south spawn, go round to the ground about 250 metres north-west of C, with the hill covering you. Clear the tanks sitting on C from the side, then wait for those driving down from the north. This was the best area for the south in the replays counted.",
+    "looks": [
+      2599,
+      1880
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=5uxhdEwBXj0",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-20"
+    }
+  },
+  {
+    "map": "avg_japan",
+    "at": [
+      1817,
+      2325
+    ],
+    "precision": 115,
+    "kind": "ambush",
+    "title": "North-west of B, grid C3",
+    "note": "From the south spawn, stop about 300 metres north-west of B with the hill on one side of you. You flank tanks heading for A and B. Stay there, because more will follow the same way.",
+    "looks": [
+      2029,
+      2113
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=5uxhdEwBXj0",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-20"
+    }
+  },
+  {
+    "map": "avg_japan",
+    "at": [
+      2449,
+      1880
+    ],
+    "precision": 100,
+    "kind": "ambush",
+    "title": "Bamboo west of C, grid E6",
+    "note": "From the north spawn, hide in the bamboo about 150 metres west of C. You can hit tanks on C and those driving from the eastern part of the southern spawn to B.",
+    "looks": [
+      2599,
+      1880
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=5uxhdEwBXj0",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-20"
+    }
+  },
+  {
+    "map": "avg_vlaanderen",
+    "at": [
+      1022,
+      810
+    ],
+    "precision": 110,
+    "kind": "ambush",
+    "title": "South of B, grid E4",
+    "note": "From the north spawn, push past B and stop about 200 metres south of it. The embankment splits the map, so few southern tanks look for an enemy on their own half. Players here averaged about 810 points per first life, the best on the map.",
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=4C_0lPtNggw",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "map": "avg_vlaanderen",
+    "at": [
+      690,
+      841
+    ],
+    "precision": 110,
+    "kind": "overwatch",
+    "title": "Bunker south-east of A, grid E3",
+    "note": "From the north spawn, come through A or B and stop behind the bunker about 250 metres south-east of A. The ground is raised, so you can shoot a long way across the map. You are on the southern side of the embankment, so watch behind you.",
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=4C_0lPtNggw",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "map": "avg_vlaanderen",
+    "at": [
+      1222,
+      1010
+    ],
+    "precision": 110,
+    "kind": "ambush",
+    "title": "East of B, grid D5",
+    "note": "Wait about 200 metres east of B and let the enemy come past on the way to B or C. It works for both teams.",
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=4C_0lPtNggw",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "map": "avg_vlaanderen",
+    "at": [
+      1022,
+      1010
+    ],
+    "precision": 80,
+    "kind": "overwatch",
+    "title": "B, held from the south",
+    "note": "From the south spawn, win B and stay to use it. You get a good view of northern tanks driving from their spawn to C. Players here averaged about 710 points per first life, the best area for the south.",
+    "looks": [
+      1512,
+      1025
+    ],
+    "side": 1,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=4C_0lPtNggw",
+      "site": "Narzgel WT, replay analysis",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "map": "avg_alaska_town",
+    "at": [
+      1480,
+      1985
+    ],
+    "precision": 80,
+    "kind": "ambush",
+    "title": "Under the road interchange at A",
+    "note": "Use the pillars of the interchange beside A as cover and shoot through the gaps between them. Either team can stop tanks here before they reach the sniping ground on the far side. The gaps are narrow, so watch for tanks coming round the side.",
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=3BbIiDovPPk",
+      "site": "The Shooting Range 139 (official video)",
+      "date": "2019-03-17"
+    }
+  },
+  {
+    "map": "avg_alaska_town",
+    "at": [
+      2386,
+      1981
+    ],
+    "precision": 90,
+    "kind": "brawl",
+    "title": "Public garden at C",
+    "note": "Go into the garden by the lake at C if you want a close fight. There is enough cover to get near another tank before it can use its range. Tanks with a strong turret do well, since many places here hide the hull.",
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=3BbIiDovPPk",
+      "site": "The Shooting Range 139 (official video)",
+      "date": "2019-03-17"
+    }
+  },
+  {
+    "map": "avg_sweden",
+    "at": [
+      -372,
+      -94
+    ],
+    "precision": 107,
+    "kind": "ambush",
+    "title": "Streets between A and B, grid D3",
+    "note": "From the north spawn, come down through this square instead of driving straight to the western point. You catch tanks that cross the open square to reach it. The streets are narrow, so somebody may be waiting for you as well.",
+    "looks": [
+      -663,
+      -85
+    ],
+    "side": 2,
+    "origin": "player",
+    "source": {
+      "url": "https://www.youtube.com/watch?v=CDl68kOR9ig",
+      "site": "The Shooting Range 191 (official video)",
+      "date": "2020-03-15"
+    }
+  }
+]

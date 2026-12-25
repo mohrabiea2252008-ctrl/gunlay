@@ -1,0 +1,680 @@
+[
+ {
+  "map": "avg_greece",
+  "at": [
+   -103,
+   -272
+  ],
+  "precision": 60,
+  "kind": "overwatch",
+  "title": "Gap south of the hamlet",
+  "note": "Come up from the south-west spawn and stop where the rocks open, just short of the hamlet. You shoot north across the capture point at tanks on the opposite ridge. They have the same view of you, so fire and drop back.",
+  "looks": [
+   -120,
+   160
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/a-guid-to-the-attica/214840",
+   "site": "War Thunder forum",
+   "date": "2025-02-27"
+  }
+ },
+ {
+  "map": "avg_greece",
+  "at": [
+   -90,
+   165
+  ],
+  "precision": 60,
+  "kind": "overwatch",
+  "title": "Ridge north of the hamlet",
+  "note": "Coming from the north-west spawn, stop at the rock ridge above the hamlet and shoot south over the capture point. Tanks waiting in the gap to the south can hit you here, so keep only the turret in view.",
+  "looks": [
+   -80,
+   -150
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/a-guid-to-the-attica/214840",
+   "site": "War Thunder forum",
+   "date": "2025-02-27"
+  }
+ },
+ {
+  "map": "avg_greece",
+  "at": [
+   600,
+   30
+  ],
+  "precision": 60,
+  "kind": "ambush",
+  "title": "Behind the stone theatre",
+  "note": "Take a light vehicle round the back of the theatre, on its east side. Wait for the enemy to start the capture, then come round into their side. Rocks near the building give you a second place to hide.",
+  "looks": [
+   500,
+   0
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/a-guid-to-the-attica/214840",
+   "site": "War Thunder forum",
+   "date": "2025-02-27"
+  }
+ },
+ {
+  "map": "avg_greece",
+  "at": [
+   -420,
+   -480
+  ],
+  "precision": 60,
+  "kind": "spawn-watch",
+  "title": "Rocks above the south-west spawn",
+  "note": "These rocks beside the road are the usual place to hunt the south-west spawn from. If you spawn there, look here first or leave to the west. Anyone who spawns after you sit down can come at you from below.",
+  "looks": [
+   -375,
+   -670
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/a-guid-to-the-attica/214840",
+   "site": "War Thunder forum",
+   "date": "2025-02-27"
+  }
+ },
+ {
+  "map": "avg_greece",
+  "at": [
+   280,
+   -453
+  ],
+  "precision": 60,
+  "kind": "spawn-watch",
+  "title": "Road bend above the south-east spawn",
+  "note": "Enemies who break past the theatre stop at this bend and watch the south-east spawn. If you spawn there, check it before you follow the road, or swing out to the east.",
+  "looks": [
+   331,
+   -670
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/a-guid-to-the-attica/214840",
+   "site": "War Thunder forum",
+   "date": "2025-02-27"
+  }
+ },
+ {
+  "map": "avg_greece",
+  "at": [
+   375,
+   228
+  ],
+  "precision": 60,
+  "kind": "flank",
+  "title": "Rocks on the road north of the theatre",
+  "note": "The stop for main battle tanks from the south-east spawn: drive round the east side of the theatre and halt here. You end up on the road the northern team uses to reach the point, so expect them head on.",
+  "looks": [
+   375,
+   500
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/a-guid-to-the-attica/214840",
+   "site": "War Thunder forum",
+   "date": "2025-02-27"
+  }
+ },
+ {
+  "map": "avg_greece",
+  "at": [
+   422,
+   -149
+  ],
+  "precision": 60,
+  "kind": "flank",
+  "title": "Road just south of the theatre",
+  "note": "The same plan for the northern team: pass the theatre on its east side and stop here in a main battle tank. You sit on the road that brings the southern team to the point.",
+  "looks": [
+   331,
+   -500
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/a-guid-to-the-attica/214840",
+   "site": "War Thunder forum",
+   "date": "2025-02-27"
+  }
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2225,
+   1373
+  ],
+  "precision": 120,
+  "kind": "spawn-watch",
+  "title": "Hill at C, south of the lake",
+  "note": "On the small version, take C and use the hill there. It looks towards both spawns whichever side you start on. The other team knows it too, so expect to fight for it.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/free-spaas-are-too-powerful/293756/609",
+   "site": "War Thunder forum",
+   "date": "2026-02-06"
+  }
+ },
+ {
+  "map": "avg_syria",
+  "at": [
+   530,
+   -436
+  ],
+  "precision": 100,
+  "kind": "overwatch",
+  "title": "Rocks west of the road between A and B",
+  "note": "Sit in the rocks between A and B on the western side. From the eastern spawn, use the matching rocks on that side.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_syria",
+  "at": [
+   967,
+   -443
+  ],
+  "precision": 100,
+  "kind": "overwatch",
+  "title": "Rocks east of the road between A and B",
+  "note": "Sit in the rocks between A and B on the eastern side. This is the mirror of the western rocks, so check across for someone doing the same.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_northern_valley",
+  "at": [
+   -16,
+   -1201
+  ],
+  "precision": 220,
+  "kind": "flank",
+  "title": "Dirt mounds round the great excavator",
+  "note": "On the large version at high battle ratings, go round the great excavator in the south. The heaps of dirt there give you cover as you move.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_iberian_castle",
+  "at": [
+   2385,
+   2347
+  ],
+  "precision": 260,
+  "kind": "flank",
+  "title": "Round field road north-east of the town",
+  "note": "Follow the road that rings the round field and come at the enemy from the side. There is little solid cover, only things that hide you from view, so keep moving.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_israel",
+  "at": [
+   2065,
+   1934
+  ],
+  "precision": 130,
+  "kind": "flank",
+  "title": "Park between B and C",
+  "note": "Use the walled park between B and C. Depending on your spawn you either see onto the two points or come round behind the players holding them.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_korea_lake",
+  "at": [
+   1398,
+   1002
+  ],
+  "precision": 200,
+  "kind": "flank",
+  "title": "River round the B point",
+  "note": "Use the river that runs round B to get to the side of the enemy. The way there has plenty of cover and few tanks use it.",
+  "looks": [
+   1203,
+   1008
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_tunisia_desert",
+  "at": [
+   2134,
+   1937
+  ],
+  "precision": 150,
+  "kind": "spawn-watch",
+  "title": "Bridge point on the large map",
+  "note": "On the large version, B is at the bridge. Go there because the spawns can be watched from the point.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_tunisia_desert",
+  "at": [
+   2703,
+   2117
+  ],
+  "precision": 150,
+  "kind": "ambush",
+  "title": "Open ground round B on the small map",
+  "note": "On the small version, wait round the edge of the open area at B and shoot at tanks that come for the point.",
+  "looks": [
+   2703,
+   2117
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   2811,
+   2342
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "Windmills east of the river",
+  "note": "On the large version (European Province) the windmills stand between the two eastern spawns. Either team can reach them, and from there you see a large part of the map.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_kursk_villages",
+  "at": [
+   3075,
+   3144
+  ],
+  "precision": 350,
+  "kind": "flank",
+  "title": "River in the north-east",
+  "note": "On the large version, drive along the river in the north-east to get round the enemy. The ground elsewhere is open, so this is the way to stay out of sight.",
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_container_port",
+  "at": [
+   455,
+   18
+  ],
+  "precision": 200,
+  "kind": "flank",
+  "title": "Slanted road between B and C",
+  "note": "Take the slanted road between B and C to come round the side of B.",
+  "looks": [
+   181,
+   0
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_arctic",
+  "at": [
+   1950,
+   1050
+  ],
+  "precision": 250,
+  "kind": "flank",
+  "title": "South-west of A at Polar Base",
+  "note": "On the Polar Base version, go round the south-west side of A instead of driving straight at the point.",
+  "looks": [
+   2093,
+   1187
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   2386,
+   1385
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "South edge of town, below C",
+  "note": "From the eastern spawn, pass C and stop at the south edge of town. You watch tanks moving between A and B and those crossing the fields to the south. Return fire comes from the western spawn side.",
+  "looks": [
+   2050,
+   1500
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=ZXAYtdBHErk",
+   "site": "YouTube, McKong gaming",
+   "date": "2021-09-27"
+  }
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   2088,
+   1291
+  ],
+  "precision": 70,
+  "kind": "flank",
+  "title": "Trees south of A and B",
+  "note": "The next step from the south edge of town. You look north at the streets round A and B. Enemies can be in the town ahead and in the fields south and west of you.",
+  "looks": [
+   2020,
+   1580
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=ZXAYtdBHErk",
+   "site": "YouTube, McKong gaming",
+   "date": "2021-09-27"
+  }
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   2166,
+   1863
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "North bank above B",
+  "note": "From the eastern spawn, go round over the north bank and stop here. You watch the riverside at B across the water. Enemies come from the west on your own bank.",
+  "looks": [
+   2040,
+   1660
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=ZXAYtdBHErk",
+   "site": "YouTube, McKong gaming",
+   "date": "2021-09-27"
+  }
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   1830,
+   1291
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "Fields south of A",
+  "note": "From the western spawn, swing south of the town and stop here. You watch the road along the south side towards C. Enemies near C can shoot straight down the same line.",
+  "looks": [
+   2300,
+   1550
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=ZXAYtdBHErk",
+   "site": "YouTube, McKong gaming",
+   "date": "2021-09-27"
+  }
+ },
+ {
+  "map": "avg_eastern_europe",
+  "at": [
+   1986,
+   1792
+  ],
+  "precision": 70,
+  "kind": "overwatch",
+  "title": "North bank, west side",
+  "note": "From the western spawn, cross the river early and stop here. You watch the riverside at B. Another enemy often holds the next blocks to the east on this bank.",
+  "looks": [
+   2190,
+   1660
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=ZXAYtdBHErk",
+   "site": "YouTube, McKong gaming",
+   "date": "2021-09-27"
+  }
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2245,
+   2510
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "Fields north-east of the town",
+  "note": "From the eastern spawn, swing north and stop short of the town. You watch its northern streets and the fields to the north-west. Few players use this route, so do not count on help.",
+  "looks": [
+   1880,
+   2270
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=_7vVrT6ltoY",
+   "site": "YouTube, McKong gaming",
+   "date": "2023-03-19"
+  }
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2428,
+   1862
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "Rocks on the east shore of the lake",
+  "note": "From the eastern spawn, use the rocks at the water as cover and watch the south-east side of the town. The hill at C, across the water, can see you, and so can the west shore.",
+  "looks": [
+   1950,
+   2000
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=_7vVrT6ltoY",
+   "site": "YouTube, McKong gaming",
+   "date": "2023-03-19"
+  }
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2288,
+   1214
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "South of C",
+  "note": "From the south-east spawn, go to the ground just south of C and watch the enemy come along from the west. Look south-west often, since tanks also come round on that side.",
+  "looks": [
+   1990,
+   1270
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=_7vVrT6ltoY",
+   "site": "YouTube, McKong gaming",
+   "date": "2023-03-19"
+  }
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   2300,
+   2056
+  ],
+  "precision": 90,
+  "kind": "overwatch",
+  "title": "East edge of the town",
+  "note": "From inside the town, move to its eastern edge and watch the fields towards the eastern spawn. Tanks at C can shoot you here from across the lake.",
+  "looks": [
+   2550,
+   2110
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=_7vVrT6ltoY",
+   "site": "YouTube, McKong gaming",
+   "date": "2023-03-19"
+  }
+ },
+ {
+  "map": "avg_poland",
+  "at": [
+   1729,
+   2715
+  ],
+  "precision": 90,
+  "kind": "spawn-watch",
+  "title": "High field north-west of the town",
+  "note": "Enemies use this field to shoot at the western spawn. If you start in the west and take fire from the north, look here first.",
+  "looks": [
+   1375,
+   2070
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=_7vVrT6ltoY",
+   "site": "YouTube, McKong gaming",
+   "date": "2023-03-19"
+  }
+ },
+ {
+  "map": "avg_syria",
+  "at": [
+   644,
+   -343
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "Ridge south-west of A",
+  "note": "From the western spawns, drive to this ridge and watch A and the open ground east of B. Move when someone aims at you. The danger is a tank on the high ground to the north-east.",
+  "looks": [
+   830,
+   -267
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=kx45q0MMbm4",
+   "site": "YouTube, McKong gaming",
+   "date": "2024-04-28"
+  }
+ },
+ {
+  "map": "avg_syria",
+  "at": [
+   694,
+   -758
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "West streets between B and C",
+  "note": "From the south-west spawn, drive into the west side of the town and watch the ground east of B. Once it is quiet, move one block east. Enemies come at you from the north-east and the south-east.",
+  "looks": [
+   1110,
+   -665
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=kx45q0MMbm4",
+   "site": "YouTube, McKong gaming",
+   "date": "2024-04-28"
+  }
+ },
+ {
+  "map": "avg_syria",
+  "at": [
+   1016,
+   -809
+  ],
+  "precision": 80,
+  "kind": "overwatch",
+  "title": "East streets between B and C",
+  "note": "From the eastern spawns, stop on the east side of the town, where you can watch both B and C. Expect a push from the west side of the town sooner or later.",
+  "looks": [
+   830,
+   -626
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=kx45q0MMbm4",
+   "site": "YouTube, McKong gaming",
+   "date": "2024-04-28"
+  }
+ },
+ {
+  "map": "avg_syria",
+  "at": [
+   830,
+   -1010
+  ],
+  "precision": 80,
+  "kind": "brawl",
+  "title": "C by the south road",
+  "note": "From the south-west spawn, follow the road along the south of the town to C and fight there at close range. Enemies come from the streets to the north-east.",
+  "looks": [
+   950,
+   -1000
+  ],
+  "origin": "player",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=kx45q0MMbm4",
+   "site": "YouTube, McKong gaming",
+   "date": "2024-04-28"
+  }
+ }
+]
