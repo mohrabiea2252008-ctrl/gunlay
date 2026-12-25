@@ -84,17 +84,21 @@ function homeward(v, side, at, p) {
 
 /** Off the ground a tank can drive on, so routes.py finds no way there. */
 const UNREACHED = new Set(['avg_japan:2355,1950', 'avg_korea_lake:1725,524', 'avg_ireland:1010,573', 'avg_sector_montmedy:-3720,2350', 'avg_sector_montmedy_snow:-3720,2350'])
+/** The video a note comes from. Once its places are read off the minimap, the older notes from it that only name a grid square go. */
+const video = (s) => /[?&]v=([\w-]{11})/.exec(s.source?.url ?? '')?.[1]
+const watched = new Set(all.filter((s) => s.seen).map((s) => `${s.map}:${video(s)}`))
 const dropped = new Map(), drop = (why) => dropped.set(why, (dropped.get(why) ?? 0) + 1)
 const kept = []
-for (const raw of all.filter((s) => s.origin === 'player').sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn) || Number(!!b.seen) - Number(!!a.seen) || Number(!!(b.flank ?? b.beat)) - Number(!!(a.flank ?? a.beat)))) {
+for (const raw of all.filter((s) => s.origin === 'player').sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn) || Number(!!b.marked) - Number(!!a.marked) || Number(!!b.seen) - Number(!!a.seen) || Number(!!(b.flank ?? b.beat)) - Number(!!(a.flank ?? a.beat)))) {
   const m = maps.get(raw.map)
   if (!m || !within(m, raw.at)) { drop('outside the map'); continue }
   if (UNREACHED.has(`${raw.map}:${Math.round(raw.at[0])},${Math.round(raw.at[1])}`)) { drop('no way there'); continue }
-  if (!raw.drawn && !/^https:\/\//.test(raw.source?.url ?? '')) { drop('no source'); continue }
+  if (!raw.drawn && !raw.marked && !/^https:\/\//.test(raw.source?.url ?? '')) { drop('no source'); continue }
   // The maps were rebuilt since: a note from before 2022 may describe ground that is gone.
   if ((raw.source?.date ?? '9') < '2022') { drop('before 2022'); continue }
-  const { layout: _, fixed, ...s } = raw, at = versions(raw)
+  const { layout: _, fixed, marked, ...s } = raw, at = versions(raw)
   if (!s.side) delete s.side
+  if (!s.seen && !fixed && !marked && s.precision > 60 && watched.has(`${s.map}:${video(s)}`)) { drop('read off the video instead'); continue }
   if (!raw.drawn) {
     const to = ground[`${s.map}:${Math.round(s.at[0])},${Math.round(s.at[1])}`]
     if (to === null) { drop('no way there'); continue }
@@ -108,7 +112,7 @@ for (const raw of all.filter((s) => s.origin === 'player').sort((a, b) => Number
       const bad = [1, 2].filter((side) => homeward(v, side, s.at, s.looks))
       if (s.side && bad.includes(s.side)) { if (s.kind === 'spawn-watch') o.side = 3 - s.side; else delete o.looks } else if (!s.side && bad.length === 1) o.side = 3 - bad[0]
     }
-    if (!s.drawn && kept.some((k) => k.map === s.map && k.layout === layout && gap(k.at, s.at) < (k.seen && !s.seen && s.precision > 60 ? 130 : k.kind === s.kind || !k.side || !o.side || k.side === o.side ? 90 : 60))) { drop('said twice'); continue }
+    if (!s.drawn && kept.some((k) => k.map === s.map && k.layout === layout && gap(k.at, s.at) < (k.seen && !s.seen && s.precision > 60 ? 130 : !k.side || !o.side || k.side === o.side ? 90 : 60))) { drop('said twice'); continue }
     kept.push(o)
   }
 }

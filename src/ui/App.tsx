@@ -166,7 +166,7 @@ function Frame({ data }: { data: GameData }) {
         <Suspense fallback={<main className="soon"><p>Loading</p></main>}>
           {route.section === 'duel' && <Duel data={data} me={vehicle} foe={foe} onPick={(who) => { setForFoe(who === 'foe'); setGarage(true) }} onSwap={() => setDuel(foe.id, vehicle.id)} onAim={() => go({ section: 'aim' })} />}
           {route.section === 'lineup' && <Lineup data={data} nation={crewNation} ids={route.a ? (route.b?.split('+').filter(Boolean) ?? []) : [vehicle.id]} onChange={(a, ids) => go({ section: 'lineup', a, b: ids.join('+') })} onDuel={setDuel} />}
-          {route.section === 'maps' && <Maps data={data} group={route.a} id={route.b} onOpen={(a, b) => go({ section: 'maps', a, b })} onAim={(map) => { setSetup((s) => complete({ ...s, map, from: null, to: null }, data)); go({ section: 'aim' }) }} />}
+          {route.section === 'maps' && <Maps data={data} group={route.a} id={route.b} onOpen={(a, b) => go({ section: 'maps', a, b })} onAim={(map, layout) => { setSetup((s) => complete({ ...s, map, layout, from: null, to: null }, data)); go({ section: 'aim' }) }} />}
           {route.section === 'guides' && <Guides id={route.a} vehicle={vehicle} onOpen={(a) => go(a ? { section: 'guides', a } : { section: 'guides' })} />}
         </Suspense>
         </Fault>

@@ -1,6 +1,7 @@
 import { ChevronDown, Crosshair, Maximize, Minus, Plus } from 'lucide-react'
 import { type KeyboardEvent, type PointerEvent, type RefObject, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { BattleMap } from '../types'
+import type { MapVersion } from '../types2'
 import { bearing, clampToMap, distance, gridRef, letter, lift, m, type Point } from './geo'
 import { reducedMotion } from './motion'
 import { useSize } from './useSize'
@@ -22,13 +23,16 @@ interface Props {
   onTool: (t: Tool) => void
   onPlace: (t: Tool, p: Point) => void
   onChoose: () => void
+  versions?: MapVersion[]
+  version?: MapVersion | undefined
+  onVersion?: (key: string) => void
   /** Filled with a function from world metres to a place in the window. */
   project?: RefObject<((q: Point) => { x: number; y: number }) | null>
 }
 
 const ARROWS: Record<string, Point> = { ArrowUp: [0, 1], ArrowDown: [0, -1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] }
 
-export function MapView({ map, gun, target, tool, fall, willHit, round, onTool, onPlace, onChoose, project }: Props) {
+export function MapView({ map, gun, target, tool, fall, willHit, round, onTool, onPlace, onChoose, project, versions = [], version, onVersion }: Props) {
   const box = useRef<HTMLDivElement>(null)
   const [view, setView] = useState<View | null>(null)
   const viewRef = useRef<View | null>(null)
@@ -213,16 +217,12 @@ export function MapView({ map, gun, target, tool, fall, willHit, round, onTool, 
     overlay = (
       <svg className="overlay" width={w} height={h} aria-hidden={!gun && !target}>
         <g className="grid" aria-hidden="true">
-          {[...every(cols), cols].map((i) => (
-            <line key={`c${i}`} x1={gx + i * cw} x2={gx + i * cw} y1={gy} y2={gy + rows * rh} />
-          ))}
-          {[...every(rows), rows].map((i) => (
-            <line key={`r${i}`} y1={gy + i * rh} y2={gy + i * rh} x1={gx} x2={gx + cols * cw} />
-          ))}
+          {[...every(cols).map((i) => i * cw), gs[0] * view.s].map((d) => <line key={`c${d}`} x1={gx + d} x2={gx + d} y1={gy} y2={gy + gs[1] * view.s} />)}
+          {[...every(rows).map((i) => i * rh), gs[1] * view.s].map((d) => <line key={`r${d}`} y1={gy + d} y2={gy + d} x1={gx} x2={gx + gs[0] * view.s} />)}
         </g>
         <g className="grid-label" aria-hidden="true">
-          {every(cols).map((i) => <text key={`n${i}`} x={gx + (i + 0.5) * cw} y={labelY} textAnchor="middle">{i + 1}</text>)}
-          {every(rows).map((i) => <text key={`l${i}`} x={labelX} y={gy + (i + 0.5) * rh + 4}>{letter(i)}</text>)}
+          {every(cols).map((i) => <text key={`n${i}`} x={gx + (i * cw + Math.min((i + 1) * cw, gs[0] * view.s)) / 2} y={labelY} textAnchor="middle">{i + 1}</text>)}
+          {every(rows).map((i) => <text key={`l${i}`} x={labelX} y={gy + (i * rh + Math.min((i + 1) * rh, gs[1] * view.s)) / 2 + 4}>{letter(i)}</text>)}
         </g>
         {G && T && <><line className="shot-case" x1={G[0]} y1={G[1]} x2={T[0]} y2={T[1]} /><line className="shot-line" x1={G[0]} y1={G[1]} x2={T[0]} y2={T[1]} /></>}
         {F && !willHit && (
@@ -261,6 +261,11 @@ export function MapView({ map, gun, target, tool, fall, willHit, round, onTool, 
       {overlay}
       <button type="button" className="map-name" aria-haspopup="dialog" aria-label={`Map: ${map.name}. Change it`} onPointerDown={(e) => e.stopPropagation()} onClick={onChoose}>{map.name}<ChevronDown aria-hidden="true" /></button>
       <div className="map-tools" onPointerDown={(e) => e.stopPropagation()}>
+        {versions.length > 1 && (
+          <div className="segment" role="radiogroup" aria-label="Version of the map">
+            {versions.map((v) => <label key={v.key} className={v === version ? 'on' : undefined}><input type="radio" name="size" checked={v === version} onChange={() => onVersion?.(v.key!)} />{v.label}</label>)}
+          </div>
+        )}
         <div className="segment" role="radiogroup" aria-label="A click on the map places">
           {(['gun', 'target'] as const).map((t) => (
             <label key={t} className={tool === t ? 'on' : undefined}>

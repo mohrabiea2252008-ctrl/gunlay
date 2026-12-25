@@ -65,7 +65,7 @@ small { font-size: 13px; }
 @keyframes burst { from { transform: scale(0.2); opacity: 1; } to { transform: scale(1); opacity: 0.85; } }
 @keyframes appear { from { opacity: 0; } }
 .map-tools, .map-zoom { position: absolute; cursor: default; }
-.map-tools { left: 50%; bottom: 16px; transform: translateX(-50%); }
+.map-tools { left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; flex-wrap: wrap; gap: 8px; }
 .map-zoom { right: 16px; bottom: 16px; display: grid; gap: 4px; }
 .segment { display: flex; padding: 4px; gap: 2px; border-radius: 12px; background: var(--sheet); box-shadow: 0 0 0 1px var(--hair), 0 1px 3px oklch(0.2 0.03 var(--hue) / 0.16); }
 .segment label { position: relative; padding: 6px 12px; border-radius: 8px; white-space: nowrap; color: var(--text-2); cursor: pointer; transition: background-color var(--fast) var(--ease), color var(--fast) var(--ease); }

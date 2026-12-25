@@ -18,11 +18,14 @@ for (const file of readdirSync(folder).filter((f) => f.endsWith('.json')).sort()
   if (!inside(s.at, 0)) { say('outside the battle area'); continue }
   if (!KINDS.has(s.kind) || !s.title || !s.note || !/^https:\/\/www\.youtube\.com\/watch\?v=/.test(s.source?.url ?? '')) { say('incomplete'); continue }
   if (!(s.source.date >= '2022')) { say(`date ${s.source.date}`); continue }
+  // Two points fit many places, so a match on two only does not say where the tank stood.
+  if (/two-point match/i.test(s.evidence ?? '')) { say('place not certain'); continue }
+  if (/still rolling|tank rolling/i.test(s.evidence ?? '')) { say('only drove past'); continue }
   if (![1, 2].includes(s.side)) { say('no side'); continue }
   const near = out.find((o) => o.map === s.map && o.layout === (keyed ? s.layout : undefined) && gap(o.at, s.at) < 60)
-  if (near) { say(`same place as ${near.title}`); continue }
+  if (near) { say(`same place as ${near.title}`); if (near.side && near.side !== s.side) delete near.side; continue }
   const looks = s.looks && inside(s.looks, 200) && gap(s.looks, s.at) > 60 ? s.looks.map(Math.round) : undefined
-  out.push({ map: s.map, ...(keyed ? { layout: s.layout } : {}), at: s.at.map(Math.round), precision: 30, kind: s.kind, title: s.title.replace(/\.$/, ''), note: s.note, ...(s.beat ? { beat: s.beat } : {}), ...(looks ? { looks } : {}), side: s.side, origin: 'player', seen: true, source: s.source })
+  out.push({ map: s.map, ...(keyed ? { layout: s.layout } : {}), at: s.at.map(Math.round), precision: 30, kind: s.kind, title: s.title.replace(/\.$/, ''), note: s.note, ...(looks ? { looks } : {}), side: s.side, origin: 'player', seen: true, source: s.source })
 }
 writeFileSync('public/data/spots/players-9.json', `[\n${out.map((s) => JSON.stringify(s)).join(',\n')}\n]\n`)
 console.log(`${out.length} positions from video, ${bad.length} left out`); for (const b of bad) console.log(' ', b)

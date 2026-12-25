@@ -1,11 +1,12 @@
 import { Play } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { GameData } from '../data/load'
+import type { BattleMap } from '../types'
 import { useJson } from '../data/more'
 import type { AirPlan, MapVersion, Spot, SpotPlan, WideMap } from '../types2'
 import { Chart } from './Chart'
 import { plain } from './Garage'
-import { gridRef, lift, n0 } from './geo'
+import { battleGrid, gridRef, letter, lift, n0 } from './geo'
 import { Sheet } from './Picker'
 import { type Role, ROLES, SpotCard, SpotLines, spotKey, TEAM } from './Spot'
 import { clear, spread } from './spread'
@@ -23,7 +24,7 @@ const reach = (s: Spot, p: SpotPlan): [number, number] => { const n = Math.min(M
 
 interface MapAdvice { notes: { for: string; text: string[] }[]; source: { url: string; site: string; date: string } }
 
-interface Props { data: GameData; group: string | undefined; id: string | undefined; onOpen: (group: Kind, id: string) => void; onAim: (map: string) => void }
+interface Props { data: GameData; group: string | undefined; id: string | undefined; onOpen: (group: Kind, id: string) => void; onAim: (map: string, layout?: string) => void }
 
 export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
   // A link may name a version of the map and a position on it: avg_poland~big@2245,2510
@@ -58,6 +59,8 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
   const byGoal = goal && !key ? spots?.find((q) => q.map === map.id && q.at.map(Math.round).join() === goal)?.layout : undefined
   const version = versions.find((v) => v.key === (key ?? byGoal)) ?? versions[0]
   const title = version?.name ?? map.name
+  /** The map with the squares the game shows for this battle. */
+  const squares = useMemo(() => ground && version && { ...ground, grid: battleGrid(version) }, [ground, version])
   const marks = (kind === 'ground' ? { ...level, zones: version?.zones, spawns: version?.spawns } : map) as Partial<WideMap>
   const planOf = (q: Spot) => plansFor?.[spotKey(q)]
   /** Blue or red when only that side uses the position, nothing when both do. */
@@ -90,6 +93,14 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
     const i = all.findIndex((q) => q.at.map(Math.round).join() === goal)
     if (i >= 0) { setTeam(0); setRole(''); setFull(false); setPicked(i) }
   }, [goal, all])
+  /** Down to where the filters cover the map, so that the numbers of the squares stand below them. */
+  const [bar, setBar] = useState(0)
+  const filters = useCallback((el: HTMLDivElement | null) => {
+    if (!el) return
+    const ro = new ResizeObserver(() => setBar(getComputedStyle(el).position === 'absolute' ? el.offsetTop + el.offsetHeight : 0))
+    ro.observe(el)
+    return () => { ro.disconnect(); setBar(0) }
+  }, [])
   const onStop = useCallback((s: number, n: number) => setPassed((was) => (was[s] === n ? was : { ...was, [s]: n })), [])
   const open = (next: string, k = kind) => { setPicked(null); setPlan(0); setTeam(0); setRole(''); setFull(false); onOpen(k, next) }
 
@@ -108,7 +119,7 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
         )}
         <div className="hero-actions">
           <button type="button" className="primary" aria-haspopup="dialog" onClick={() => setChoosing(true)}>Choose a map</button>
-          {kind === 'ground' && <button type="button" className="secondary" onClick={() => onAim(map.id)}>Aim here</button>}
+          {kind === 'ground' && <button type="button" className="secondary" onClick={() => onAim(map.id, version?.key ?? undefined)}>Aim here</button>}
           {kind === 'ground' && level && <button type="button" className="secondary" aria-pressed={full} onClick={() => { setFull(!full); setPicked(null) }}>{full ? 'Battle area' : 'Whole map'}</button>}
         </div>
         {(kind !== 'ground' || full) && (
@@ -131,9 +142,9 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
           {here.map((s, i) => (
             <li key={`${s.at}${s.title}`} data-on={picked === i || undefined}>
               <button type="button" onClick={() => { setFull(false); setPicked(picked === i ? null : i) }} aria-expanded={picked === i}>
-                <b className={tone(s) || undefined}>{i + 1}</b><span>{s.title}</span><small>{(planOf(s)?.roles ?? []).map((r) => ROLES[r]).join(', ') || SPOT[s.kind]}{ground && gridRef(ground, s.at as [number, number]) ? `, ${gridRef(ground, s.at as [number, number])}` : ''}</small>
+                <b className={tone(s) || undefined}>{i + 1}</b><span>{s.title}</span><small>{(planOf(s)?.roles ?? []).map((r) => ROLES[r]).join(', ') || SPOT[s.kind]}{squares && gridRef(squares, s.at as [number, number]) ? `, ${gridRef(squares, s.at as [number, number])}` : ''}</small>
               </button>
-              {picked === i && ground && <SpotCard spot={s} plan={planOf(s)} map={ground} passed={passed} next={onward(s)} />}
+              {picked === i && ground && <SpotCard spot={s} plan={planOf(s)} map={squares ?? ground} passed={passed} next={onward(s)} />}
             </li>
           ))}
           {flight && (
@@ -151,6 +162,7 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
         {(at, k) => (
           <>
             {version && (() => { const [x, y] = at([version.sw[0], version.ne[1]]), [a, b] = at([area.sw[0], area.ne[1]]), [c, d] = at([area.ne[0], area.sw[1]]), w = (version.ne[0] - version.sw[0]) * k, h = (version.ne[1] - version.sw[1]) * k; return <><path className="outside" fillRule="evenodd" d={`M${a} ${b}H${c}V${d}H${a}ZM${x} ${y}h${w}v${h}h${-w}Z`} /><rect className="battle" x={x} y={y} width={w} height={h} /></> })()}
+            {squares && !full && <Squares grid={squares.grid} at={at} k={k} top={bar} />}
             {marks.zones?.map((z, i) => { const [x, y] = at(z.at); return <g key={`z${i}`} className="zone" transform={`translate(${x} ${y})`}><circle r={Math.max(z.r * k, 9)} />{z.name && <text y="5" textAnchor="middle">{z.name}</text>}</g> })}
             {(kind !== 'ground' || full) && marks.airfields?.map((f, i) => { const [x, y] = at(f.at); return <g key={`a${i}`} className={`post-mark side${f.side}`} transform={`translate(${x} ${y})`}><title>{`Airfield, team ${f.side}`}</title><rect x="-3.5" y="-13" width="7" height="26" rx="1.5" transform={`rotate(${f.heading ?? 0})`} /></g> })}
             {(kind !== 'ground' || full) && marks.bases?.map((f, i) => { const [x, y] = at(f.at); return <g key={`b${i}`} className={`post-mark side${f.side}`} transform={`translate(${x} ${y})`}><title>{`Base, team ${f.side}`}</title><path d="M-6 6V-6H6V6Z" /></g> })}
@@ -171,7 +183,7 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
         )}
       </Chart>
       {!full && all.length > 0 && (
-        <div className="map-filters">
+        <div className="map-filters" ref={filters}>
           <div role="radiogroup" aria-label="Side">{([0, 1, 2] as const).map((t) => <label key={t} className={team === t ? 'on' : undefined}><input type="radio" name="team" checked={team === t} onChange={() => { setTeam(t); setPicked(null) }} />{t ? <><i className={`team${t}`} aria-hidden="true" />{TEAM[t]} spawn</> : 'Both sides'}</label>)}</div>
           <div role="radiogroup" aria-label="Role">{(['', ...(Object.keys(ROLES) as Role[])] as const).map((r) => <label key={r} className={role === r ? 'on' : undefined}><input type="radio" name="role" checked={role === r} onChange={() => { setRole(r); setPicked(null) }} />{r ? ROLES[r] : 'All roles'}</label>)}</div>
           <label className={cones ? 'on' : undefined}><input type="checkbox" checked={cones} onChange={() => setCones(!cones)} />Sightlines</label>
@@ -184,6 +196,26 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
         <MapGrid list={kind === 'ground' && layouts ? data.maps.flatMap((x) => { const v = layouts[x.id] ?? []; return v.length > 1 ? v.map((o) => ({ id: `${x.id}~${o.key}`, name: o.name!, thumb: o.thumb!, sw: o.sw, ne: o.ne })) : [{ ...x, sw: v[0]?.sw ?? x.sw, ne: v[0]?.ne ?? x.ne }] }) : lists[kind]} current={version?.key ? `${map.id}~${version.key}` : map.id} onPick={(x) => { setChoosing(false); open(x) }} />
       </Sheet>
     </main>
+  )
+}
+
+/** The game's own squares: letters go down, numbers go across. The labels stay in view when you zoom in. */
+function Squares({ grid: { zero, step, size }, at, k, top }: { grid: BattleMap['grid']; at: (p: readonly number[]) => [number, number]; k: number; top: number }) {
+  const [x, y] = at(zero), s = step[0] * k, w = size[0] * k, h = size[1] * k
+  const lines = (n: number) => Array.from({ length: Math.ceil(n / s - 0.02) - 1 }, (_, i) => (i + 1) * s)
+  // The strip left over at the far edge gets a label only when there is room for one.
+  const names = (n: number) => Array.from({ length: Math.ceil(n / s - 0.02) }, (_, i) => [i, (i * s + Math.min((i + 1) * s, n)) / 2, Math.min(s, n - i * s)] as const).filter(([, , room]) => room > 16)
+  return (
+    <g aria-hidden="true">
+      <g className="grid">
+        {lines(w).map((d) => <line key={`c${d}`} x1={x + d} x2={x + d} y1={y} y2={y + h} />)}
+        {lines(h).map((d) => <line key={`r${d}`} y1={y + d} y2={y + d} x1={x} x2={x + w} />)}
+      </g>
+      <g className="grid-label">
+        {names(w).map(([i, d]) => <text key={`n${i}`} x={x + d} y={Math.max(y, top) + 16} textAnchor="middle">{i + 1}</text>)}
+        {names(h).map(([i, d]) => <text key={`l${i}`} x={Math.max(x, 0) + 7} y={y + d + 5}>{letter(i)}</text>)}
+      </g>
+    </g>
   )
 }
 

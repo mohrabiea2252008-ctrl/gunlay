@@ -3,12 +3,12 @@ import { type Dispatch, type SetStateAction, useDeferredValue, useEffect, useMem
 import { type GameData, type HeightAt, loadBuildings, loadHeight, loadRocks } from '../data/load'
 import { elevationForSight, fire, MIL, penAt, rangeTable, type ShotResult, solve } from '../engine'
 import type { BattleMap, Shell, Vehicle, VehicleGun } from '../types'
-import type { Armour, Art, TankStats } from '../types2'
+import type { Armour, Art, MapVersion, TankStats } from '../types2'
 import type { Zone } from '../duel/engine'
 import { sightFile, sightPath } from '../engine/sightFile'
 import { useJson } from '../data/more'
 import { Drum } from './Drum'
-import { bearing, distance, fixed, gridRef, m, n0, type Point, signed, wind } from './geo'
+import { battleGrid, bearing, distance, fixed, gridRef, m, n0, type Point, signed, wind } from './geo'
 import { Gunsight } from './Gunsight'
 import { Impact } from './Impact'
 import { MapView, type Tool } from './MapView'
@@ -33,7 +33,7 @@ const TARGETS = [
   { h: 3, label: 'Tall vehicle' },
 ]
 
-export interface Setup { map: string; vehicle: string; gun: number; shell: string; from: Point | null; to: Point | null; sight: number }
+export interface Setup { map: string; /** Which version of the map, where it has a big and a small one. */ layout?: string | undefined; vehicle: string; gun: number; shell: string; from: Point | null; to: Point | null; sight: number }
 
 const usable = (v: Vehicle, data: GameData) => v.guns.filter((g) => data.weapons[g.weapon] && g.shells.length)
 
@@ -68,7 +68,11 @@ export function Aim({ data, setup, setSetup, art, onGarage, onStep, onOpen, foe,
   const [house, setHouse] = useState<HeightAt | null | undefined>(undefined)
   const [shot, setShot] = useState<{ n: number; result: ShotResult; from: Point; turn: number } | null>(null)
 
-  const map = data.maps.find((x) => x.id === setup.map) as BattleMap
+  const layouts = useJson<Record<string, MapVersion[]>>('/data/layouts.json')
+  const versions = layouts?.[setup.map] ?? []
+  const version = versions.find((v) => v.key === setup.layout) ?? versions[0]
+  // The squares are the ones the game shows, so they depend on the version.
+  const map = useMemo(() => { const x = data.maps.find((q) => q.id === setup.map) as BattleMap; return version ? { ...x, grid: battleGrid(version) } : x }, [data.maps, setup.map, version])
   const vehicle = data.vehicles.find((v) => v.id === setup.vehicle) ?? (data.vehicles[0] as Vehicle)
   const guns = usable(vehicle, data)
   const gun = (guns[setup.gun] ?? guns[0]) as VehicleGun
@@ -347,7 +351,7 @@ export function Aim({ data, setup, setSetup, art, onGarage, onStep, onOpen, foe,
         <MapView map={map} gun={from} target={to} tool={tool} onTool={setTool} onPlace={place} willHit={preview?.outcome === 'hit'}
           fall={preview && from && !shot ? along(preview.impact.x, from, turn) : null}
           round={shot ? { at: along(at, shot.from, shot.turn), flying, hit: shot.result.outcome === 'hit' } : null}
-          onChoose={() => setSheet('map')} project={project} />
+          onChoose={() => setSheet('map')} project={project} versions={versions} version={version} onVersion={(layout) => change({ layout })} />
         <div className="below-map">
         {preview && range && <Profile shot={preview} range={range} dh={dh} targetHeight={targetHeight} ground={ground} houses={houses} unknown={house === null} time={time} />}
         {armoury && range !== null && <Impact shell={shell} range={range} target={foe} data={armoury} zone={plate} angle={angle} onZone={setPlate} onAngle={setAngle} onTarget={onFoe} onWeak={() => setSheet('weak')} />}
@@ -355,7 +359,7 @@ export function Aim({ data, setup, setSetup, art, onGarage, onStep, onOpen, foe,
       </section>
 
       <Sheet open={sheet === 'map'} title="Choose a map" wide onClose={() => setSheet(null)}>
-        <MapPicker maps={data.maps} current={map.id} onPick={(x) => { change({ map: x.id, from: null, to: null }); setManualRise(null); setTool('gun'); setSheet(null) }} />
+        <MapPicker maps={data.maps} current={map.id} onPick={(x) => { change({ map: x.id, layout: undefined, from: null, to: null }); setManualRise(null); setTool('gun'); setSheet(null) }} />
       </Sheet>
       <Sheet open={sheet === 'weak'} title={`${foe.name} against ${shell.name}`} wide onClose={() => setSheet(null)}>
         {armoury && <Weakspots target={foe} shell={shell} range={range ?? 500} data={armoury} />}

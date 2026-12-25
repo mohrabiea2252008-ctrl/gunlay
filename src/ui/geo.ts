@@ -23,6 +23,12 @@ export function gridRef(map: BattleMap, [x, z]: Point): string | null {
   return col < 0 || row < 0 || col >= cols || row >= rows ? null : `${letter(row)}${col + 1}`
 }
 
+/** The squares the game shows in a battle: about seven across, to the next 25 m down, from the top left corner of the battle area. */
+export function battleGrid({ sw, ne }: { sw: readonly number[]; ne: readonly number[] }): BattleMap['grid'] {
+  const w = ne[0]! - sw[0]!, h = ne[1]! - sw[1]!, step = Math.max(Math.floor(Math.max(w, h) / 175 + 1e-6) * 25, 25)
+  return { zero: [sw[0]!, ne[1]!], step: [step, step], size: [w, h] }
+}
+
 export const clampToMap = (map: BattleMap, [x, z]: Point): Point => [
   Math.min(Math.max(x, map.sw[0]), map.ne[0]),
   Math.min(Math.max(z, map.sw[1]), map.ne[1]),
