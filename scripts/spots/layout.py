@@ -15,6 +15,7 @@ from missions import MODES, Missions, box, overlap  # noqa: E402
 
 VARIANT = re.compile(r'^(night|aaa|ctf)_|_(inv|aslt)_')
 INFANTRY = re.compile(r'(infdom|infcon)$')
+MATCH = {'dom': 'Domination', 'bttl': 'Battle', 'conq': 'Conquest'}
 
 
 def as_list(v):
@@ -132,6 +133,64 @@ def layouts(missions, entry):
         if any(o['name'] == p['name'] for p in out[:i]):
             o['name'] = f"{MODES.get(o['mode'], 'Infantry')} {i + 1}"
     return versions(out)
+
+
+def matches(missions, entry, lays):
+    """Every match type a map is played with, on the version whose ground it uses: Domination with three zones, Battle with
+    one zone for each team, Conquest with a single one. Gives each layout a list of dicts (name, mode, zones, spawns, bounds)."""
+    for o in lays:
+        o['modes'] = [{'name': MATCH.get(o['mode'], 'Infantry'), 'mode': o['mode'], 'zones': o['zones'], 'spawns': o['spawns'], 'bounds': o['bounds']}]
+    sw, ne = entry['sw'], entry['ne']
+    for m in sorted(missions.on(entry['id']), key=lambda m: m.stem):
+        kind = re.search(r'(?:^|_)(bttl|conq\d)$', m.stem)
+        if not kind or VARIANT.search(m.stem) or INFANTRY.search(m.stem):
+            continue
+        groups = squads(missions, missions.load(next(k for k in missions.files if k.endswith(f'/{m.stem}.blkx'.lower()))), set())
+        if kind[1] == 'bttl':
+            zones, spawns, area = standard(m.areas, groups, 'bttl')
+            if len(zones) != 2:
+                continue
+        else:
+            found = {end: a for n, a in m.areas.items() if (e := re.match(r'conq_capture_area_\d+(_realistic|_arcade)$', n)) and (end := e[1])}
+            end = '_realistic' if '_realistic' in found and 'conq_t1_tank_spawn_01_realistic' in groups else '_arcade'
+            if end not in found:
+                continue
+            zones = [('A', *circle(found[end]))]
+            spawns = [(side, middle(m.areas, groups[n])) for side in (1, 2) for i in (1, 2, 3) if (n := f'conq_t{side}_tank_spawn_0{i}{end}') in groups]
+            area = m.areas.get(f'conq_battle_area{end}') or m.areas.get('conq_battle_area_arcade')
+        unique = []
+        for side, at in spawns:
+            if at and all(s != side or np.hypot(at[0] - a[0], at[1] - a[1]) > 25 for s, a in unique):
+                unique.append((side, at))
+        if len({s for s, _ in unique}) < 2:
+            continue
+        b = (box(area) if area else None) or None
+        if b:
+            b = max(b[0], sw[0]), max(b[1], sw[1]), min(b[2], ne[0]), min(b[3], ne[1])
+        number = lambda stem: re.search(r'_(\d\d)_', stem)[1] if re.search(r'_(\d\d)_', stem) else ''
+        home = max(lays, key=lambda o: (round(overlap(b, o['bounds']), 1) if b else 0, number(o['stem']) == number(m.stem)))
+        mode = 'bttl' if kind[1] == 'bttl' else 'conq'
+        same = lambda p: len(p['zones']) == len(zones) and all(np.hypot(x[1][0] - y[1][0], x[1][1] - y[1][1]) < 40 for x, y in zip(p['zones'], zones))
+        if any(same(p) for p in home['modes']):
+            continue
+        home['modes'].append({'name': MATCH[mode], 'mode': mode, 'zones': zones, 'spawns': unique, 'bounds': b or home['bounds'], 'stem': m.stem})
+    for o in lays:
+        o['modes'].sort(key=lambda p: ('dom', 'bttl', 'conq').index(p['mode']) if p['mode'] in ('dom', 'bttl', 'conq') else 0)
+        for mode in ('bttl', 'conq'):
+            same = [p for p in o['modes'] if p['mode'] == mode]
+            for i, p in enumerate(same, 1):
+                p['name'] = MATCH[mode] + (f' {i}' if len(same) > 1 else '')
+    return lays
+
+
+def extra(o):
+    """The matches of a version with other caps than its own, in the order layouts.json lists them."""
+    return [p for p in o.get('modes', []) if p['mode'] in ('bttl', 'conq') and p['zones'] is not o['zones']]
+
+
+def moved(o, p, room=150):
+    """Whether a team starts somewhere else in this match than in the main one."""
+    return any(all(t != s or np.hypot(a[0] - b[0], a[1] - b[1]) > room for t, b in o['spawns']) for s, a in p['spawns'])
 
 
 def versions(lays):

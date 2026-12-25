@@ -105,6 +105,14 @@ export interface MapVersion {
   spawns: { side: 1 | 2; at: [number, number] }[]
   /** "Big", "Big Poland", and the game's own name if it has one */
   label?: string; name?: string; game?: string; thumb?: string
+  /** The same ground with other caps: two (each side starts with one) or a single one */
+  matches?: Match[]
+}
+
+export interface Match {
+  sw: [number, number]; ne: [number, number]
+  zones: { at: [number, number]; r: number; side?: 1 | 2; name?: string }[]
+  spawns: { side: 1 | 2; at: [number, number] }[]
 }
 
 /** public/data/spots/*.json, merged into public/data/spots.json: Spot[] */

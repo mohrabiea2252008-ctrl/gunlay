@@ -3,7 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { GameData } from '../data/load'
 import type { BattleMap } from '../types'
 import { useJson } from '../data/more'
-import type { AirPlan, MapVersion, Spot, SpotPlan, WideMap } from '../types2'
+import type { AirPlan, MapVersion, Match, Spot, SpotPlan, WideMap } from '../types2'
 import { Chart } from './Chart'
 import { plain } from './Garage'
 import { battleGrid, gridRef, letter, lift, n0 } from './geo'
@@ -17,7 +17,15 @@ const SPOT: Record<Spot['kind'], string> = { overwatch: 'Long view', 'hull-down'
 const ROLE = { fighter: 'Fighter', missile: 'Missile fighter', strike: 'Ground attack' }
 const HEIGHT = { high: 'Go high', low: 'Stay low', either: 'High or low both work' }
 
+const CAPS = ['', '1 cap', '2 caps', '3 caps']
+/** How a match with one or two caps is won. */
+const RULES = ['', 'One cap for both teams. Whoever holds it drains the other team’s tickets, and every kill costs them more.', 'Each team starts with one cap. Lose yours and your tickets drop fast, so someone has to stay near it. Every kill costs the other team tickets too.']
+/** Whether a way starts at one of these spawns. */
+const starts = (m: Match, w: SpotPlan['ways'][number]) => { const p = w.line[0]?.pts[0]; return !!p && m.spawns.some((s) => s.side === w.side && Math.hypot(s.at[0] - p[0], s.at[1] - p[1]) < 150) }
+
 const across = (d: number) => `${(d / 1000).toFixed(d < 9950 ? 1 : 0)} km across`
+
+const inside = (m: Match, p: readonly number[]) => p[0]! >= m.sw[0] && p[0]! <= m.ne[0] && p[1]! >= m.sw[1] && p[1]! <= m.ne[1]
 
 /** A point in the middle of the view, up to 700 m out, so that the frame shows what the position looks at. */
 const reach = (s: Spot, p: SpotPlan): [number, number] => { const n = Math.min(Math.max(...p.cone.slice(7, 14)), 700), a = (p.dir * Math.PI) / 180; return [s.at[0] + Math.sin(a) * n, s.at[1] + Math.cos(a) * n] }
@@ -49,6 +57,7 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
   const [take, setTake] = useState(0)
   const [passed, setPassed] = useState<Record<number, number>>({})
   const [choosing, setChoosing] = useState(false)
+  const [game, setGame] = useState(0)
 
   const lists = { ground: data.maps, air: air ?? [], naval: naval ?? [] }
   const map = lists[kind].find((x) => x.id === id) ?? lists[kind].find((x) => x.id === 'avg_poland') ?? lists[kind][0] ?? data.maps.find((x) => x.id === 'avg_poland') ?? data.maps[0]!
@@ -57,19 +66,32 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
   const area = kind === 'ground' ? (full && level ? level : map) : map
   const versions = (kind === 'ground' && layouts?.[map.id]) || []
   const byGoal = goal && !key ? spots?.find((q) => q.map === map.id && q.at.map(Math.round).join() === goal)?.layout : undefined
-  const version = versions.find((v) => v.key === (key ?? byGoal)) ?? versions[0]
+  const base = versions.find((v) => v.key === (key ?? byGoal)) ?? versions[0]
+  /** Three caps first, then the same ground with two and with one. */
+  const matches = useMemo<Match[]>(() => (base ? [base, ...(base.matches ?? [])] : []), [base])
+  const match = matches[game] ?? matches[0]
+  const version = useMemo(() => base && match && { ...base, ...match }, [base, match])
+  const caps = match?.zones.length ?? 0
   const title = version?.name ?? map.name
   /** The map with the squares the game shows for this battle. */
   const squares = useMemo(() => ground && version && { ...ground, grid: battleGrid(version) }, [ground, version])
   const marks = (kind === 'ground' ? { ...level, zones: version?.zones, spawns: version?.spawns } : map) as Partial<WideMap>
-  const planOf = (q: Spot) => plansFor?.[spotKey(q)]
+  /** The way from the spawns of this match. Where a team starts somewhere else, routes-matches.json has its own. */
+  const others = useJson<Record<string, SpotPlan>>(match && match !== base ? '/data/routes-matches.json' : null)
+  const ready = useMemo(() => {
+    if (!plansFor || !match || match === base) return plansFor
+    if (others === undefined) return undefined
+    const n = matches.indexOf(match)
+    return Object.fromEntries(Object.entries(plansFor).filter(([k]) => k.startsWith(map.id)).flatMap(([k, p]) => { const own = others?.[`${k}#${n}`]; if (own) return [[k, own.next ? { ...own, next: { ...own.next, key: own.next.key.split('#')[0]! } } : own]]; const ways = p.ways.filter((w) => starts(match, w)); return ways.length ? [[k, { ...p, ways }]] : [] })) as Record<string, SpotPlan>
+  }, [plansFor, others, match, matches, base, map.id])
+  const planOf = (q: Spot) => ready?.[spotKey(q)]
   /** Blue or red when only that side uses the position, nothing when both do. */
   const tone = (q: Spot) => { const s = q.side ?? (planOf(q)?.ways.length === 1 ? planOf(q)!.ways[0]!.side : 0); return s ? `side${s}` : '' }
-  const all = useMemo(() => (kind === 'ground' ? spots ?? [] : []).filter((q) => q.map === map.id && (!q.layout || q.layout === version?.key)), [spots, map.id, kind, version])
+  const all = useMemo(() => (kind === 'ground' ? spots ?? [] : []).filter((q) => q.map === map.id && (!q.layout || q.layout === base?.key) && (!match || match === base || (!!ready?.[spotKey(q)] && inside(match, q.at)))), [spots, map.id, kind, base, match, ready])
   const here = useMemo(() => all.filter((q) => {
-    const p = plansFor?.[spotKey(q)]
+    const p = ready?.[spotKey(q)]
     return (!team || (p ? p.ways.some((w) => w.side === team) : q.side === team)) && (!role || p?.roles.includes(role))
-  }), [all, plansFor, team, role])
+  }), [all, ready, team, role])
   const routes = kind === 'air' ? plans?.[map.id] ?? [] : []
   const flight = routes[plan] ?? routes[0]
   const tips = advice?.[`${kind}:${map.id}`]
@@ -102,7 +124,7 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
     return () => { ro.disconnect(); setBar(0) }
   }, [])
   const onStop = useCallback((s: number, n: number) => setPassed((was) => (was[s] === n ? was : { ...was, [s]: n })), [])
-  const open = (next: string, k = kind) => { setPicked(null); setPlan(0); setTeam(0); setRole(''); setFull(false); onOpen(k, next) }
+  const open = (next: string, k = kind) => { setPicked(null); setGame(0); setPlan(0); setTeam(0); setRole(''); setFull(false); onOpen(k, next) }
 
   return (
     <main className="maps ops">
@@ -114,7 +136,19 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
         <p className="plate-kind">{version && !full ? `${across(version.ne[0] - version.sw[0])}${version.game ? `, called ${version.game} in the game` : ''}` : across(area.ne[0] - area.sw[0])}</p>
         {versions.length > 1 && (
           <div className="segment versions" role="radiogroup" aria-label="Version of the map">
-            {versions.map((v) => <label key={v.key} className={v === version ? 'on' : undefined}><input type="radio" name="version" checked={v === version} onChange={() => open(`${map.id}~${v.key}`)} />{v.label}</label>)}
+            {versions.map((v) => <label key={v.key} className={v === base ? 'on' : undefined}><input type="radio" name="version" checked={v === base} onChange={() => open(`${map.id}~${v.key}`)} />{v.label}</label>)}
+          </div>
+        )}
+        {matches.length > 1 && !full && (
+          <div className="caps">
+            <div className="segment" role="radiogroup" aria-label="Match type">
+              {[3, 2, 1].filter((n) => matches.some((x) => x.zones.length === n)).map((n) => <label key={n} className={caps === n ? 'on' : undefined}><input type="radio" name="caps" checked={caps === n} onChange={() => { setPicked(null); setGame(matches.findIndex((x) => x.zones.length === n)) }} />{CAPS[n]}</label>)}
+            </div>
+            {ground && matches.filter((x) => x.zones.length === caps).length > 1 && (
+              <div className="segment" role="radiogroup" aria-label="Where the cap is">
+                {matches.map((x, i) => x.zones.length === caps && <label key={i} className={x === match ? 'on' : undefined}><input type="radio" name="where" checked={x === match} onChange={() => { setPicked(null); setGame(i) }} />{gridRef({ ...ground, grid: battleGrid(x) }, x.zones[0]!.at) ?? i}</label>)}
+              </div>
+            )}
           </div>
         )}
         <div className="hero-actions">
@@ -134,7 +168,8 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
           </div>
         )}
         <ol className="spots" ref={list}>
-          {tips && (
+          {match && match !== base && <li className="route said"><section><h3>{caps === 2 ? 'One cap each' : 'One cap'}</h3><p>{RULES[caps]}</p><p>The pale letters show where the points are with three caps, because the tips use those names.</p></section></li>}
+          {tips && match === base && (
             <li className="route said">
               {tips.notes.map((x) => <section key={x.for}><h3>{x.for}</h3>{x.text.map((t) => <p key={t}>{t}</p>)}</section>)}
             </li>
@@ -163,7 +198,8 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
           <>
             {version && (() => { const [x, y] = at([version.sw[0], version.ne[1]]), [a, b] = at([area.sw[0], area.ne[1]]), [c, d] = at([area.ne[0], area.sw[1]]), w = (version.ne[0] - version.sw[0]) * k, h = (version.ne[1] - version.sw[1]) * k; return <><path className="outside" fillRule="evenodd" d={`M${a} ${b}H${c}V${d}H${a}ZM${x} ${y}h${w}v${h}h${-w}Z`} /><rect className="battle" x={x} y={y} width={w} height={h} /></> })()}
             {squares && !full && <Squares grid={squares.grid} at={at} k={k} top={bar} />}
-            {marks.zones?.map((z, i) => { const [x, y] = at(z.at); return <g key={`z${i}`} className="zone" transform={`translate(${x} ${y})`}><circle r={Math.max(z.r * k, 9)} />{z.name && <text y="5" textAnchor="middle">{z.name}</text>}</g> })}
+            {match !== base && !full && base?.zones.map((z) => { const [x, y] = at(z.at); return <text key={z.name} className="was-zone" x={x} y={y + 5} textAnchor="middle">{z.name}</text> })}
+            {marks.zones?.map((z, i) => { const [x, y] = at(z.at); return <g key={`z${i}`} className={`zone${'side' in z && z.side ? ` side${z.side}` : ''}`} transform={`translate(${x} ${y})`}><circle r={Math.max(z.r * k, 9)} />{z.name && <text y="5" textAnchor="middle">{z.name}</text>}</g> })}
             {(kind !== 'ground' || full) && marks.airfields?.map((f, i) => { const [x, y] = at(f.at); return <g key={`a${i}`} className={`post-mark side${f.side}`} transform={`translate(${x} ${y})`}><title>{`Airfield, team ${f.side}`}</title><rect x="-3.5" y="-13" width="7" height="26" rx="1.5" transform={`rotate(${f.heading ?? 0})`} /></g> })}
             {(kind !== 'ground' || full) && marks.bases?.map((f, i) => { const [x, y] = at(f.at); return <g key={`b${i}`} className={`post-mark side${f.side}`} transform={`translate(${x} ${y})`}><title>{`Base, team ${f.side}`}</title><path d="M-6 6V-6H6V6Z" /></g> })}
             {marks.spawns?.map((f, i) => { const [x, y] = at(f.at); return <g key={`s${i}`} className={`post-mark side${f.side}`} transform={`translate(${x} ${y})`}><title>{`Spawn, team ${f.side}`}</title><path d="M0-8 7 6-7 6Z" /></g> })}

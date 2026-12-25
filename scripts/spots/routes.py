@@ -27,7 +27,7 @@ from scipy.sparse.csgraph import dijkstra
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ground import Built  # noqa: E402
-from layout import Missions, layouts, versions  # noqa: E402
+from layout import Missions, extra, layouts, matches, moved, versions  # noqa: E402
 from terrain import COMPASS, GUN, HULL, REACH, TOP, Field, thin, water_level, zone_points  # noqa: E402
 
 SCOUT = 45  # km/h, an enemy who drives straight to his position
@@ -537,10 +537,10 @@ def one_map(job):
         return plans[li, side]
 
     out = {}
-    usable = [k for k, lay in enumerate(lays) if lay['zones']]
+    usable = [k for k, lay in enumerate(lays) if lay['zones'] and '#' not in (lay['key'] or '')]
     for key, s in spots:
         spot = np.array(s['at'], float)
-        named = [k for k in usable if s.get('layout') and lays[k]['key'] == s['layout']]
+        named = [k for k, lay in enumerate(lays) if lay['zones'] and s.get('layout') and lay['key'] == s['layout']]
 
         def fits(k):
             b = lays[k]['bounds']
@@ -644,6 +644,24 @@ def sheet(folder, public, maps, spots, routes):
         im.save(folder / f"{m['id']}.png")
 
 
+def with_matches(missions, entry, lays, spots):
+    """Adds the matches with one or two caps where a team starts somewhere else. Their layouts are called "big#2", their
+    positions "avg_poland~big:2245,2510:ambush#2": the number is the place in the list of matches in layouts.json."""
+    if not lays or 'stem' not in lays[0]:
+        return lays, spots
+    more, copies = [], []
+    for o in matches(missions, entry, lays):
+        for n, p in enumerate(extra(o), 1):
+            if not moved(o, p):
+                continue
+            names = ('the blue cap', 'the red cap') if p['mode'] == 'bttl' else ('the cap',)
+            key, b = f"{o['key'] or ''}#{n}", p['bounds']
+            more.append({**o, 'key': key, 'bounds': b, 'spawns': p['spawns'], 'zones': [(name, at, r) for name, (_, at, r) in zip(names, p['zones'])]})
+            copies += [(f'{k}#{n}', {**s, 'layout': key}) for k, s in spots if (not s.get('layout') or s['layout'] == o['key']) and not s.get('drawn')
+                       and b[0] <= s['at'][0] <= b[2] and b[1] <= s['at'][1] <= b[3]]
+    return lays + more, spots + copies
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('datamine', type=Path)
@@ -659,7 +677,10 @@ def main():
     have = {s['map'] for _, s in spots}
     maps = [m for m in maps if m['id'] in have and (not args.only or m['id'] in args.only)]
     zones = json.loads((args.public / 'data' / 'zones.json').read_text('utf8'))
-    jobs = [(m, layouts(missions, m) or saved(m, zones[m['id']]), args, water_level(args.datamine, m['id']), [(k, s) for k, s in spots if s['map'] == m['id']]) for m in maps]
+    jobs = []
+    for m in maps:
+        lays, own = with_matches(missions, m, layouts(missions, m) or saved(m, zones[m['id']]), [(k, s) for k, s in spots if s['map'] == m['id']])
+        jobs.append((m, lays, args, water_level(args.datamine, m['id']), own))
     routes = {}
     with ProcessPoolExecutor(5) as pool:
         for name, got in pool.map(one_map, jobs):
@@ -668,7 +689,13 @@ def main():
     path = args.out or args.public / 'data' / 'routes.json'
     if args.only and not args.out:  # a few maps again: the others stay
         routes = {k: v for k, v in json.loads(path.read_text('utf8')).items() if re.split('[:~]', k)[0] not in args.only} | routes
+    others = path.with_name(path.stem + '-matches.json')
+    more = {k: v for k, v in routes.items() if '#' in k}
+    if args.only and not args.out and others.exists():
+        more = {k: v for k, v in json.loads(others.read_text('utf8')).items() if re.split('[:~]', k)[0] not in args.only} | more
+    routes = {k: v for k, v in routes.items() if '#' not in k}
     path.write_text(json.dumps(routes, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf8')
+    others.write_text(json.dumps(more, ensure_ascii=False, separators=(',', ':')) + '\n', 'utf8')
     print(len(routes), 'of', sum(len(j[4]) for j in jobs), 'positions have a route')
     if args.sheet:
         sheet(args.sheet, args.public, maps, spots, routes)

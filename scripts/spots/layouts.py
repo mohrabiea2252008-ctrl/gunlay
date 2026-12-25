@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from layout import Missions, layouts  # noqa: E402
+from layout import Missions, extra, layouts, matches  # noqa: E402
 from routes import saved  # noqa: E402
 
 PUBLIC = Path(__file__).resolve().parents[2] / 'public'
@@ -29,12 +29,22 @@ def main():
     out, size = {}, 0
     for m in maps:
         lays = layouts(missions, m) or (saved(m, zones[m['id']]) if m['id'] in zones else [])
+        if lays and 'stem' in lays[0]:
+            matches(missions, m, lays)
         rows = []
         for o in lays:
             b = [round(v) for v in o['bounds']]
             row = {'key': o['key'], 'mission': o['name'], 'sw': b[:2], 'ne': b[2:],
                    'zones': [{'name': n, 'at': [round(v) for v in at], 'r': round(r)} for n, at, r in o['zones']],
                    'spawns': [{'side': s, 'at': [round(v) for v in at]} for s, at in o['spawns']]}
+            more = extra(o)
+            if more:  # the same ground with other caps
+                row['matches'] = []
+                for p in more:
+                    c = [round(v) for v in p['bounds']]
+                    row['matches'].append({'sw': c[:2], 'ne': c[2:],
+                                           'zones': [{'at': [round(v) for v in at], 'r': round(r), **({'side': i} if p['mode'] == 'bttl' else {})} for i, (_, at, r) in enumerate(p['zones'], 1)],
+                                           'spawns': [{'side': s, 'at': [round(v) for v in at]} for s, at in p['spawns']]})
             if o['key']:
                 word, _, n = o['key'].partition('-')
                 row['label'] = f'{WORD[word]} {n}'.strip()

@@ -404,6 +404,9 @@ input[type='range']::-moz-range-thumb { width: 12px; height: 28px; border: 0; bo
 .battle { fill: none; stroke: oklch(0.97 0.014 var(--hue) / 0.7); stroke-width: 1.5; }
 .outside { fill: oklch(0.17 0.02 var(--hue) / 0.62); pointer-events: none; }
 .zone circle { fill: oklch(0.97 0.014 var(--hue) / 0.2); stroke: var(--chalk); stroke-width: 1.5; }
+.zone.side1 circle { fill: oklch(0.8 0.09 235 / 0.24); stroke: oklch(0.8 0.09 235); } .zone.side2 circle { fill: oklch(0.6 0.2 28 / 0.26); stroke: oklch(0.72 0.17 28); }
+.was-zone { font: 500 14px 'Archivo Variable', sans-serif; fill: var(--chalk); opacity: 0.55; }
+.caps { display: flex; flex-wrap: wrap; gap: 8px; }
 .zone text, .pin text { font: 600 13px 'Archivo Variable', sans-serif; fill: var(--chalk); }
 .post-mark > * { stroke: var(--ink); stroke-width: 1.5; }
 .post-mark.side1 > * { fill: oklch(0.8 0.09 235); }
