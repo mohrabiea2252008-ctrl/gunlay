@@ -2,8 +2,8 @@
 //
 //   node scripts/spots/draw.mjs <folder with full-size map pictures> <output folder> [--only id ...] [--part 1/4]
 //
-// One folder for each version of a map, one picture for each match type. Red lines are routes, red circles positions, black
-// circles the places to stop for five seconds, blue lines sightlines.
+// One folder for each version of a map, one picture for each match type. Every team draws in its own colour: thick lines are
+// the ways, rings the positions, thin arrows what you look at. Black rings are places to stop for five seconds.
 import { existsSync, mkdirSync, readFileSync } from 'node:fs'
 import { inflateRawSync, inflateSync, gunzipSync } from 'node:zlib'
 import sharp from 'sharp'
@@ -14,7 +14,7 @@ const read = (f) => JSON.parse(readFileSync(`public/data/${f}.json`, 'utf8'))
 const maps = new Map(read('maps').map((m) => [m.id, m])), layouts = read('layouts'), spots = read('spots'), routes = read('routes')
 const others = existsSync('public/data/routes-matches.json') ? read('routes-matches') : {}
 const LIFT = { avg_sweden: 2, avg_nuclear_incident: 1.55, avg_alaska_town: 1.45, avg_lazzaro_italy_new_city: 1.45, avg_vietnam_hills: 1.45, avg_soviet_suburban: 1.4 }
-const PX = 2000, RED = '#e5171d', BLUE = '#1f8fff', BLACK = '#0c0c0c', WHITE = '#fff', TEAM = ['', '#58b9ff', '#ff4a3d']
+const PX = 2000, BLACK = '#0c0c0c', WHITE = '#fff', TEAM = ['', '#1a35ff', '#ff1414'], LOOK = ['', '#12a8f0', '#ff6a4d']
 const keyOf = (s) => `${s.map}${s.layout ? `~${s.layout}` : ''}:${s.at.map((v) => Math.floor(v + 0.5)).join()}:${s.kind}`
 const gap = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1])
 
@@ -56,39 +56,48 @@ function ring([x, y], r, rand) {
   for (let k = 0; k <= 26; k++) { const a = from + (turn * k) / 26, q = r * (1 + (k / 26 - 0.5) * 0.09 + (rand() - 0.5) * 0.025); p.push([x + Math.cos(a) * q, y + Math.sin(a) * q * squash]) }
   return smooth(p)
 }
-const LETTER = { A: [[[-0.5, 0.6], [0, -0.65], [0.5, 0.6]], [[-0.3, 0.16], [0.32, 0.14]]], B: [[[-0.36, -0.6], [-0.36, 0.6]], [[-0.36, -0.6], [0.2, -0.56], [0.33, -0.3], [0.14, -0.05], [-0.34, 0], [0.24, 0.05], [0.42, 0.32], [0.2, 0.58], [-0.38, 0.6]]], C: [[[0.42, -0.42], [0.1, -0.62], [-0.3, -0.45], [-0.46, 0], [-0.3, 0.44], [0.1, 0.62], [0.44, 0.42]]] }
+/** Ink on the map. A thin rim under it keeps every colour readable on every ground. */
+const ink = (d, color, w, rim = 4, under = '#00000088') => `<path d="${d}" stroke="${under}" stroke-width="${w + rim}"/><path d="${d}" stroke="${color}" stroke-width="${w}"/>`
 
-/** Ink on the map: a dark rim under it keeps every colour readable on every ground. */
-const ink = (d, color, w, extra = '') => `<path d="${d}" stroke="#0009" stroke-width="${w + 4}" ${extra}/><path d="${d}" stroke="${color}" stroke-width="${w}" ${extra}/>`
+
+/** A tank from the side, in the colour of its team. */
+const TANK = 'M-30 3L-27-5-13-6-9-16H9L13-11 34-13V-8.5L14-6.5 27-4 31 4 26 13H-24Z'
+const arrow = (from, to, color, w, rand) => {
+  const n = Math.max(gap(from, to), 1), u = [(to[0] - from[0]) / n, (to[1] - from[1]) / n], head = Math.min(w * 4.6, n * 0.4)
+  return ink([stroke([from, to], rand, 0.8), ...[2.55, -2.6].map((t) => { const [c, q] = [Math.cos(t), Math.sin(t)]; return stroke([to, [to[0] + (u[0] * c - u[1] * q) * head, to[1] + (u[0] * q + u[1] * c) * head]], rand, 0.5) })].join(''), color, w, 2)
+}
 
 function drawing(name, match, list, at, k) {
-  const rand = hand(name), under = [], lines = [], marks = []
+  const rand = hand(name), grid = [], looks = [], ways = [], marks = []
+  // The game's own squares, with a bar as long as one of them.
+  const step = Math.floor(Math.max(match.ne[0] - match.sw[0], match.ne[1] - match.sw[1]) / 7 / 25) * 25, [x0, y0] = at([match.sw[0], match.ne[1]]), [x1, y1] = at([match.ne[0], match.sw[1]]), size = step * k
+  const text = (x, y, t, anchor = 'middle', px = 46) => `<text x="${f1(x)}" y="${f1(y)}" text-anchor="${anchor}" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="${px}" fill="#0b0b0b" stroke="#ffffff" stroke-opacity=".5" stroke-width="7" paint-order="stroke">${t}</text>`
+  for (let x = x0 + size; x < x1 - 2; x += size) grid.push(`<path d="M${f1(x)} ${f1(y0)}V${f1(y1)}" stroke="#000" stroke-opacity=".5" stroke-width="3.5"/>`)
+  for (let y = y0 + size; y < y1 - 2; y += size) grid.push(`<path d="M${f1(x0)} ${f1(y)}H${f1(x1)}" stroke="#000" stroke-opacity=".5" stroke-width="3.5"/>`)
+  for (let i = 0; x0 + i * size < x1 - size * 0.3; i++) grid.push(text((x0 + i * size + Math.min(x0 + (i + 1) * size, x1)) / 2, y0 + 48, i + 1))
+  for (let i = 0; y0 + i * size < y1 - size * 0.3; i++) grid.push(text(x0 + 30, (y0 + i * size + Math.min(y0 + (i + 1) * size, y1)) / 2 + 15, 'abcdefghijklmn'[i]))
+  marks.push(`<path d="M${f1(x1 - 24 - size)} ${f1(y1 - 22)}H${f1(x1 - 24)}" stroke="#000" stroke-width="12" stroke-linecap="butt"/>`, text(x1 - 24, y1 - 40, `${step} m`, 'end'))
   match.zones.forEach((z, i) => {
-    const c = at(z.at), r = Math.max(z.r * k, 34), color = z.side ? TEAM[z.side] : WHITE
-    under.push(`<circle cx="${f1(c[0])}" cy="${f1(c[1])}" r="${f1(r)}" fill="${color}" fill-opacity=".16" stroke="none"/>`, ink(ring(c, r, rand), color, 7), ink(ring(c, r * 1.035, rand), color, 2.5))
-    const letter = LETTER[z.name] ?? LETTER['AB'[i]], s = Math.min(Math.max(r * 0.55, 26), 46)
-    marks.push(ink(letter.map((l) => smooth(l.map(([x, y]) => [c[0] + x * s + (rand() - 0.5) * 2, c[1] + y * s + (rand() - 0.5) * 2]))).join(''), color, 7))
+    const [x, y] = at(z.at), r = z.r * k, rim = z.side ? TEAM[z.side] : WHITE, d = 37
+    grid.push(`<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(r)}" fill="${rim}" fill-opacity=".14" stroke="${rim}" stroke-opacity=".9" stroke-width="4"/>`)
+    marks.push(`<path d="M${f1(x)} ${f1(y - d)}L${f1(x + d)} ${f1(y)} ${f1(x)} ${f1(y + d)} ${f1(x - d)} ${f1(y)}Z" fill="#fff" stroke="${z.side ? TEAM[z.side] : '#000'}" stroke-width="${z.side ? 8 : 4}"/><text x="${f1(x)}" y="${f1(y + 14)}" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="40" fill="#0b0b0b">${/^[A-Z]$/.test(z.name ?? '') ? z.name : 'ABC'[i]}</text>`)
   })
-  for (const s of match.spawns) {
-    const [x, y] = at(s.at), r = 25, p = [[0, -r], [r * 0.95, r * 0.75], [-r * 0.95, r * 0.78], [0.5, -r * 0.96]].map(([a, b]) => [x + a + (rand() - 0.5) * 3, y + b + (rand() - 0.5) * 3])
-    marks.push(`<path d="M${p.map((q) => q.map(f1).join(' ')).join('L')}Z" fill="${TEAM[s.side]}" stroke="#000b" stroke-width="10"/><path d="M${p.map((q) => q.map(f1).join(' ')).join('L')}Z" fill="${TEAM[s.side]}" stroke="#fff" stroke-width="4"/>`)
-  }
+  for (const s of match.spawns) { const [x, y] = at(s.at); marks.push(`<path d="${TANK}" transform="translate(${f1(x)} ${f1(y)}) scale(1.35)" fill="${TEAM[s.side]}" stroke="#000" stroke-opacity=".7" stroke-width="3"/>`) }
   for (const { s, p } of list) {
-    const spot = at(s.at)
-    for (const q of p.sights) { const to = at(q), n = gap(spot, to), u = [(to[0] - spot[0]) / n, (to[1] - spot[1]) / n]; if (n > 60) under.push(ink(stroke([[spot[0] + u[0] * 30, spot[1] + u[1] * 30], to], rand, 1.6), BLUE, 5)) }
+    const spot = at(s.at), team = p.ways[0].side
+    for (const q of p.sights) { const to = at(q), n = gap(spot, to), u = [(to[0] - spot[0]) / n, (to[1] - spot[1]) / n]; if (n > 60) looks.push(arrow([spot[0] + u[0] * 27, spot[1] + u[1] * 27], to, LOOK[team], 6, rand)) }
     for (const w of p.ways) {
       const way = corners(w.line.flatMap((l, i) => (i ? l.pts.slice(1) : l.pts)).map(at), 9)
-      // The stroke ends at the rim of the circle, with an arrow head.
-      let end = way.at(-1), i = way.length - 1
-      while (i > 0 && gap(way[i - 1], end) < 34) i--
-      const a = way[Math.max(i - 1, 0)], n = Math.max(gap(a, end), 1), u = [(end[0] - a[0]) / n, (end[1] - a[1]) / n], tip = [end[0] - u[0] * 30, end[1] - u[1] * 30]
-      lines.push(ink(stroke([...way.slice(0, Math.max(i, 1)), tip], rand), RED, 9))
-      for (const t of [2.55, -2.62]) { const [c, q] = [Math.cos(t), Math.sin(t)], l = 27 + rand() * 6; lines.push(ink(stroke([tip, [tip[0] + (u[0] * c - u[1] * q) * l, tip[1] + (u[0] * q + u[1] * c) * l]], rand, 1), RED, 8)) }
-      if (w.peek) marks.push(`<path d="${ring(at(w.peek.at), 23, rand)}" stroke="#fffc" stroke-width="14"/><path d="${ring(at(w.peek.at), 23, rand)}" stroke="${BLACK}" stroke-width="8"/>`)
+      let i = way.length - 1
+      const end = way[i]
+      while (i > 0 && gap(way[i - 1], end) < 30) i--
+      const a = way[Math.max(i - 1, 0)], n = Math.max(gap(a, end), 1)
+      ways.push(ink(stroke([...way.slice(0, Math.max(i, 1)), [end[0] - ((end[0] - a[0]) / n) * 24, end[1] - ((end[1] - a[1]) / n) * 24]], rand, 5), TEAM[w.side], 11, 3))
+      if (w.peek) marks.push(ink(ring(at(w.peek.at), 21, rand), BLACK, 8, 6, '#ffffffd0'))
     }
-    marks.push(ink(ring(spot, 27, rand), RED, 9))
+    marks.push(ink(ring(spot, 25, rand), TEAM[team], 9, 5, '#ffffffe0'))
   }
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${PX}" height="${PX}" fill="none" stroke-linecap="round" stroke-linejoin="round">${under.join('')}${lines.join('')}${marks.join('')}</svg>`
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${PX}" height="${PX}" fill="none" stroke-linecap="round" stroke-linejoin="round">${grid.join('')}${looks.join('')}${ways.join('')}${marks.join('')}</svg>`
 }
 
 const inflate = (b) => { for (const f of [gunzipSync, inflateSync, inflateRawSync]) try { return f(b) } catch { /* the next one */ } }
