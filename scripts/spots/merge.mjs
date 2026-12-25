@@ -12,7 +12,9 @@ const maps = new Map(read('public/data/maps.json').map((m) => [m.id, m]))
 const layouts = read('public/data/layouts.json')
 const plans = read(process.argv[2] ?? `${dir}/plans.json`)
 const files = readdirSync(dir).filter((f) => /^(players-\d+|terrain)\.json$/.test(f)).sort()
-const all = files.flatMap((f) => read(`${dir}/${f}`))
+// Places players told us to change, and grid squares whose middle is a rock: place.py works out where a tank can stand.
+const ground = read(`${dir}/ground.json`)
+const all = files.flatMap((f) => read(`${dir}/${f}`)).filter((s) => !/wardevops|thunderspots/i.test(s.source?.url ?? ''))
 // The winter maps are the same ground with the same zones, so what players say about the summer one holds there too.
 for (const winter of maps.keys()) {
   const summer = winter.replace(/_snow$/, ''), a = layouts[winter], b = layouts[summer]
@@ -70,22 +72,44 @@ function versions(s) {
   return use.map((v) => v.key)
 }
 
+/** Whether a look goes to this side's own spawn, or straight back towards it. */
+function homeward(v, side, at, p) {
+  const own = v.spawns.filter((x) => x.side === side).map((x) => x.at), foe = v.spawns.filter((x) => x.side !== side).map((x) => x.at)
+  if (!own.length || !foe.length) return false
+  const near = Math.min(...own.map((a) => gap(a, p)))
+  if (near < 300 && near < Math.min(...foe.map((a) => gap(a, p)))) return true
+  const turn = (a) => { const d = Math.abs(Math.atan2(a[1] - at[1], a[0] - at[0]) - Math.atan2(p[1] - at[1], p[0] - at[0])) * 180 / Math.PI; return d > 180 ? 360 - d : d }
+  return Math.min(...own.map(turn)) < 30 && Math.min(...foe.map(turn)) > 60 && Math.min(...v.zones.map((z) => gap(z.at, p))) > 150
+}
+
 /** Off the ground a tank can drive on, so routes.py finds no way there. */
 const UNREACHED = new Set(['avg_japan:2355,1950', 'avg_korea_lake:1725,524', 'avg_ireland:1010,573', 'avg_sector_montmedy:-3720,2350', 'avg_sector_montmedy_snow:-3720,2350'])
 const dropped = new Map(), drop = (why) => dropped.set(why, (dropped.get(why) ?? 0) + 1)
 const kept = []
-for (const raw of all.filter((s) => s.origin === 'player').sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn) || Number(!!(b.flank ?? b.beat)) - Number(!!(a.flank ?? a.beat)))) {
+for (const raw of all.filter((s) => s.origin === 'player').sort((a, b) => Number(!!b.drawn) - Number(!!a.drawn) || Number(!!b.seen) - Number(!!a.seen) || Number(!!(b.flank ?? b.beat)) - Number(!!(a.flank ?? a.beat)))) {
   const m = maps.get(raw.map)
   if (!m || !within(m, raw.at)) { drop('outside the map'); continue }
   if (UNREACHED.has(`${raw.map}:${Math.round(raw.at[0])},${Math.round(raw.at[1])}`)) { drop('no way there'); continue }
   if (!raw.drawn && !/^https:\/\//.test(raw.source?.url ?? '')) { drop('no source'); continue }
   // The maps were rebuilt since: a note from before 2022 may describe ground that is gone.
   if ((raw.source?.date ?? '9') < '2022') { drop('before 2022'); continue }
-  const { layout: _, ...s } = raw, at = versions(raw)
+  const { layout: _, fixed, ...s } = raw, at = versions(raw)
+  if (!s.side) delete s.side
+  if (!raw.drawn) {
+    const to = ground[`${s.map}:${Math.round(s.at[0])},${Math.round(s.at[1])}`]
+    if (to === null) { drop('no way there'); continue }
+    if (to) s.at = to
+  }
   if (!at.length) { drop('in no version of the map'); continue }
   for (const layout of at) {
-    if (!s.drawn && kept.some((k) => k.map === s.map && k.layout === layout && gap(k.at, s.at) < (k.kind === s.kind ? 110 : 60))) { drop('said twice'); continue }
-    kept.push(layout ? { ...s, layout } : s)
+    const o = { ...s, ...(layout ? { layout } : {}) }, v = (layouts[s.map] ?? []).find((x) => (x.key ?? undefined) === layout)
+    if (!s.drawn && s.looks && v) {
+      // Nobody guards his own spawn. A position both teams could have belongs to the one that looks away from home.
+      const bad = [1, 2].filter((side) => homeward(v, side, s.at, s.looks))
+      if (s.side && bad.includes(s.side)) { if (s.kind === 'spawn-watch') o.side = 3 - s.side; else delete o.looks } else if (!s.side && bad.length === 1) o.side = 3 - bad[0]
+    }
+    if (!s.drawn && kept.some((k) => k.map === s.map && k.layout === layout && gap(k.at, s.at) < (k.seen && !s.seen && s.precision > 60 ? 130 : k.kind === s.kind || !k.side || !o.side || k.side === o.side ? 90 : 60))) { drop('said twice'); continue }
+    kept.push(o)
   }
 }
 
@@ -110,16 +134,18 @@ for (const s of all.filter((q) => q.origin === 'terrain')) {
 for (const list of groups.values()) {
   const { map, layout, side } = list[0].s
   const told = kept.filter((k) => k.map === map && k.layout === layout && k.origin === 'player')
-  const room = Math.max(2, 5 - told.filter((k) => !k.side || k.side === side).length)
+  // What players use is worth more than what we can work out, so computed ones only stand in where a side has next to nothing.
+  const room = 2 - told.filter((k) => !k.side || k.side === side).length
   const mine = []
   for (const { s, score } of list.sort((a, b) => b.score - a.score)) {
+    if (ground[`${s.map}:${Math.round(s.at[0])},${Math.round(s.at[1])}`] !== undefined) { drop('no way there'); continue }
     // One that only watches a spawn exit is there to fill a side with nothing better.
     if (mine.length >= room || (score < -0.4 && mine.length >= 2)) { drop('better ones kept'); continue }
     if (mine.filter((k) => k.kind === s.kind).length >= 2 || kept.some((k) => k.map === map && k.layout === layout && gap(k.at, s.at) < 170)) { drop('same place as another'); continue }
     mine.push(s); kept.push(s)
   }
 }
-kept.sort((a, b) => a.map.localeCompare(b.map) || (a.layout ?? '').localeCompare(b.layout ?? '') || Number(!!b.drawn) - Number(!!a.drawn) || Number(b.origin === 'player') - Number(a.origin === 'player'))
+kept.sort((a, b) => a.map.localeCompare(b.map) || (a.layout ?? '').localeCompare(b.layout ?? '') || Number(!!b.drawn) - Number(!!a.drawn) || Number(!!b.seen) - Number(!!a.seen) || Number(b.origin === 'player') - Number(a.origin === 'player'))
 writeFileSync('public/data/spots.json.tmp', JSON.stringify(kept.map((s) => ({ ...s, title: heading(s.title), note: plain(s.note), ...(s.flank ? { flank: plain(s.flank) } : {}), ...(s.beat ? { beat: plain(s.beat) } : {}) })))); renameSync('public/data/spots.json.tmp', 'public/data/spots.json')
 const count = {}
 for (const s of kept) count[`${s.map}~${s.layout ?? ''}`] = (count[`${s.map}~${s.layout ?? ''}`] ?? 0) + 1

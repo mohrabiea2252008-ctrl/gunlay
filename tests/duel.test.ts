@@ -82,6 +82,25 @@ describe('known pairs', () => {
   })
 })
 
+describe('what players told us', () => {
+  const at = (a: string, b: string, r = 500) => go(a, b, r)
+  const said = (a: string, b: string, r = 500) => at(a, b, r).steps.join(' ')
+  it('never loads APCR when APHE does the job', () => {
+    for (const [a, b] of [['us_m4a3e8_76w_sherman', 'germ_pzkpfw_vi_ausf_b_tiger_iih'], ['us_m4a3e2_sherman_jumbo', 'germ_pzkpfw_vi_ausf_h1_tiger'], ['ussr_t_34_85_stp_s53', 'germ_pzkpfw_vi_ausf_b_tiger_iih']] as const) for (const r of [100, 250, 500, 900]) expect(said(a, b, r), `${a} ${b} ${r}`).not.toMatch(/M93|T45|BR-36[57]P/)
+  })
+  it('a 76 mm Sherman shoots a King Tiger in the side, never in the mantlet', () => {
+    for (const r of [100, 250, 500, 900]) expect(at('us_m4a3e8_76w_sherman', 'germ_pzkpfw_vi_ausf_b_tiger_iih', r).aim).toBe('hullSide')
+  })
+  it('a Sherman does not angle at any range', () => {
+    for (const a of ['us_m4a3e2_sherman_jumbo', 'us_m4a3e8_76w_sherman']) for (const r of [100, 500, 900, 1300]) expect(at(a, 'germ_pzkpfw_vi_ausf_h1_tiger', r).approach).not.toMatch(/angle|side-scrape/)
+  })
+  it('a Sherman does not angle, and knows about the cupola of a Tiger', () => {
+    for (const a of ['us_m4a3e2_sherman_jumbo', 'us_m4a3e8_76w_sherman', 'us_m4a1_1942_sherman']) expect(at(a, 'germ_pzkpfw_vi_ausf_h1_tiger').approach).not.toBe('angle')
+    expect(said('us_m4a3e2_sherman_jumbo', 'germ_pzkpfw_vi_ausf_h1_tiger')).toMatch(/cupola/)
+  })
+  it('BR-365 is enough for the side of a King Tiger', () => expect(said('ussr_t_34_85_stp_s53', 'germ_pzkpfw_vi_ausf_b_tiger_iih')).toMatch(/Load BR-365K?\./))
+  it('a T-34-85 does not go round an M-51 it gets through from the front', () => expect(at('ussr_t_34_85_stp_s53', 'il_m_51').approach).not.toBe('flank'))
+})
 describe('every vehicle', () => {
   // 1255 vehicles times 40 foes, split so that a failure names its nation.
   for (const nation of [...new Set(vehicles.map((v) => v.nation))]) {

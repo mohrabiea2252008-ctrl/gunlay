@@ -219,14 +219,15 @@ describe('how they fight', () => {
     expect(share(TIGER, SHERMAN, /angl/i)).toBeGreaterThan(0.6)
     expect(share(M18, TIGER, /angl/i)).toBe(0)
   })
-  it('an M18 goes round a Tiger H1, and a Tiger does not go round an M18', () => {
-    expect(share(M18, TIGER, /Going round/)).toBeGreaterThan(0.6)
+  it('an M18 gets through a Tiger H1 from the front, so neither has to go round', () => {
+    expect(share(M18, TIGER, /Going round/)).toBeLessThan(0.2)
     expect(share(TIGER, M18, /Going round/)).toBeLessThan(0.2)
   })
-  it('a Tiger H1 that cannot get through a Jumbo from the front shoots at its tracks and goes round', () => {
-    let tracks = 0
-    for (let seed = 1; seed <= 20; seed++) if (run(TIGER, JUMBO, 'open', seed).events.some((e) => e.by === 'me' && /at the tracks/.test(e.text))) tracks++
-    expect(tracks).toBeGreaterThan(10)
+  it('a Tiger H1 tries a Jumbo low or at the tracks, never at the thick upper plate, and goes round', () => {
+    let low = 0, high = 0
+    for (let seed = 1; seed <= 20; seed++) for (const e of run(TIGER, JUMBO, 'open', seed).events) if (e.by === 'me' && e.kind === 'fire') { if (/at the (tracks|lower front plate|hull side)/.test(e.text)) low++; if (/upper front plate/.test(e.text)) high++ }
+    expect(low).toBeGreaterThan(10)
+    expect(high).toBeLessThan(low / 5)
     expect(share(TIGER, JUMBO, /Going round/)).toBeGreaterThan(0.8)
   })
   it('a vehicle with nothing but anti-aircraft missiles never fires at a tank', () => {

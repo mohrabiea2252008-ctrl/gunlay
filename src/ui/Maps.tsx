@@ -60,6 +60,8 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
   const title = version?.name ?? map.name
   const marks = (kind === 'ground' ? { ...level, zones: version?.zones, spawns: version?.spawns } : map) as Partial<WideMap>
   const planOf = (q: Spot) => plansFor?.[spotKey(q)]
+  /** Blue or red when only that side uses the position, nothing when both do. */
+  const tone = (q: Spot) => { const s = q.side ?? (planOf(q)?.ways.length === 1 ? planOf(q)!.ways[0]!.side : 0); return s ? `side${s}` : '' }
   const all = useMemo(() => (kind === 'ground' ? spots ?? [] : []).filter((q) => q.map === map.id && (!q.layout || q.layout === version?.key)), [spots, map.id, kind, version])
   const here = useMemo(() => all.filter((q) => {
     const p = plansFor?.[spotKey(q)]
@@ -129,7 +131,7 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
           {here.map((s, i) => (
             <li key={`${s.at}${s.title}`} data-on={picked === i || undefined}>
               <button type="button" onClick={() => { setFull(false); setPicked(picked === i ? null : i) }} aria-expanded={picked === i}>
-                <b>{i + 1}</b><span>{s.title}</span><small>{(planOf(s)?.roles ?? []).map((r) => ROLES[r]).join(', ') || SPOT[s.kind]}{ground && gridRef(ground, s.at as [number, number]) ? `, ${gridRef(ground, s.at as [number, number])}` : ''}</small>
+                <b className={tone(s) || undefined}>{i + 1}</b><span>{s.title}</span><small>{(planOf(s)?.roles ?? []).map((r) => ROLES[r]).join(', ') || SPOT[s.kind]}{ground && gridRef(ground, s.at as [number, number]) ? `, ${gridRef(ground, s.at as [number, number])}` : ''}</small>
               </button>
               {picked === i && ground && <SpotCard spot={s} plan={planOf(s)} map={ground} passed={passed} next={onward(s)} />}
             </li>
@@ -159,7 +161,7 @@ export function Maps({ data, group, id: link, onOpen, onAim }: Props) {
             {!full && clear(spread(here.map((s) => at(s.at))), (version?.zones ?? []).map((z) => at(z.at))).map(([px, py], i) => { const s = here[i]!, [x, y] = at(s.at); const on = picked === i; return (
               <g key={`p${i}`} className={picked !== null && !on ? 'dimmed' : undefined}>
                 {Math.hypot(px - x, py - y) > 5 && <line className="pin-leg" x1={px} y1={py} x2={x} y2={y} />}
-                <g className="pin" data-on={on || undefined} transform={`translate(${px} ${py})`} role="button" tabIndex={0} aria-label={s.title} onClick={() => setPicked(on ? null : i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setPicked(on ? null : i) } }}>
+                <g className={`pin ${tone(s)}`} data-on={on || undefined} transform={`translate(${px} ${py})`} role="button" tabIndex={0} aria-label={s.title} onClick={() => setPicked(on ? null : i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setPicked(on ? null : i) } }}>
                   {planOf(s) && <path className="facing" d="M-6-10.5 0-18 6-10.5Z" transform={`rotate(${planOf(s)!.dir})`} />}
                   <circle r="12" /><text y="4.5" textAnchor="middle">{i + 1}</text>
                 </g>

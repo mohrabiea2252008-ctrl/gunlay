@@ -201,6 +201,15 @@ class Built(Ground):
     def rocks(self, x, z):
         return self._cell(self.rock, x, z)
 
+    def boulders(self, x, z):
+        """Rock fields: the rocks and the gaps between them that no tank fits through."""
+        if not hasattr(self, 'field'):
+            r = self.rock > 1.5
+            disc = np.hypot(*np.mgrid[-5:6, -5:6]) <= 5.3  # 10 m
+            dense = ndimage.uniform_filter(r.astype(np.float32), 17) > .22
+            self.field = (r | ndimage.binary_closing(r, disc) & dense).astype(np.uint8)
+        return self._cell(self.field, x, z) > 0
+
     def surface(self, x, z):
         return self.at(x, z) + np.maximum(np.maximum(self.houses(x, z), self.rocks(x, z)), 8 * self.drawn(x, z))
 

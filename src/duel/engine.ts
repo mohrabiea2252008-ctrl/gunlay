@@ -201,6 +201,8 @@ export function known(v: Vehicle, data: DuelData): Known3 {
     const behind = composite && ((z === 'hullFront' && mm < 100) || (z === 'turretFront' && mm < 100) || (z === 'hullLower' && mm < 60))
     out[z] = { mm, era: p.era, lean, ...(behind && { behind }) }
   }
+  // The mantlet hangs in front of the turret face, so a round has to get through at least as much steel there.
+  if (out.mantlet && out.turretFront && out.turretFront.ke === undefined && !out.turretFront.behind) out.mantlet.mm = Math.max(out.mantlet.mm, out.turretFront.mm)
   RAW.set(a, out)
   return out
 }
@@ -260,8 +262,33 @@ const DAMAGE: Record<string, number> = { APHE: 3, APFSDS: 2.5, HEATFS: 2, ATGM: 
 /** The most steel anywhere on the front or side, mm. */
 const thickest = (a: Known3) => Math.max(0, ...ZONES.map((z) => a[z]?.ke ?? a[z]?.mm ?? 0))
 
+/** Shells with a proper bang or a heavy core. When one of these gets through somewhere, APCR stays in the rack: it does too little inside. */
+const FULL = new Set(['APHE', 'AP', 'APDS', 'APFSDS', 'HEATFS'])
+
 /** The round to load against this armour at this range, and what it does to each zone. */
 export function bestShot(v: Vehicle, target: Vehicle, range: number, data: DuelData): Shot | null {
+  const full = choose(v, target, range, data, (s) => FULL.has(s.kind))
+  if (full?.reaches && full.zones.some((r) => r.result === 'through' || (r.result === 'maybe' && r.zone !== 'hullLower' && !r.zone.endsWith('Rear')))) {
+    const any = choose(v, target, range, data, (s) => s.kind !== 'APCR')
+    return any ?? full
+  }
+  return choose(v, target, range, data, () => true)
+}
+
+/** The round that does most behind one plate: of those that go through with a little to spare, the one with the most filler. */
+function loadFor(shot: Shot, v: Vehicle, target: Vehicle, zone: Zone, range: number, data: DuelData): Shot {
+  if (!['APHE', 'AP', 'APCR'].includes(shot.shell.kind)) return shot
+  const armour = known(target, data), all = v.guns[shot.gun]!.shells
+  const worth = (s: Shell) => (DAMAGE[s.kind] ?? 0) + Math.min(s.tnt ?? 0, 0.3) * 4
+  const fit = shot.weapon.shells.filter((s) => all.includes(s.id) && ['APHE', 'AP'].includes(s.kind) && s.pen?.length && (s.maxDistance === null || range <= s.maxDistance))
+    .map((s) => ({ s, row: judge(s, penAt(s, range) ?? 0, zone, armour) })).filter(({ row }) => row.result === 'through' && row.pen >= row.need * 1.08)
+    .sort((a, b) => worth(b.s) - worth(a.s))[0]
+  if (!fit || worth(fit.s) <= worth(shot.shell)) return shot
+  const pen = penAt(fit.s, range) ?? 0
+  return { ...shot, shell: fit.s, zones: ZONES.flatMap((z) => (armour[z] ? [judge(fit.s, pen, z, armour)] : [])) }
+}
+
+function choose(v: Vehicle, target: Vehicle, range: number, data: DuelData, may: (s: Shell) => boolean): Shot | null {
   const armour = known(target, data)
   const soft = thickest(armour) <= 20
   let best: (Shot & { score: number }) | null = null
@@ -271,7 +298,7 @@ export function bestShot(v: Vehicle, target: Vehicle, range: number, data: DuelD
     if (!weapon || (armed && (g.role === 'machinegun' || (g.role === 'coaxial' && weapon.kind === 'machinegun')))) return
     for (const id of g.shells) {
       const shell = weapon.shells.find((s) => s.id === id)
-      if (!shell || shell.kind === 'SMOKE' || !shell.pen?.length) continue
+      if (!shell || shell.kind === 'SMOKE' || !shell.pen?.length || !may(shell)) continue
       const pen = shell.maxDistance !== null && range > shell.maxDistance ? undefined : penAt(shell, range)
       const zones = ZONES.flatMap((z) => (armour[z] ? [judge(shell, pen ?? 0, z, armour)] : []))
       const goes = zones.reduce((n, r) => n + SCORE[r.result] * WEIGHT[r.zone]!, 0)
@@ -326,6 +353,12 @@ export function hullAngle(a: Known3, shell: Shell, pen: number): { deg: number; 
   return { deg: Math.min(from + 5, Math.round((from + limit) / 2), 40), limit }
 }
 
+/** Tanks with upright plates and thick sides. Only these gain from turning the hull. On a sloped front the side opens first. */
+const BOXY = /pzkpfw_vi_(ausf_[eh]|p)|vk_45_?01|(^|_)kv_(1|2|85|220)|churchill|matilda/
+export const boxy = (v: Vehicle) => BOXY.test(v.id)
+/** The game's wiki names the commander's cupola as a weak spot of both Tigers. */
+const CUPOLA = /pzkpfw_vi_(ausf_[beh]|b_)|tiger_ii|kungstiger/
+
 export const NAME: Record<Zone, string> = {
   hullFront: 'upper front plate', hullLower: 'lower front plate', hullSide: 'hull side', hullRear: 'hull rear',
   turretFront: 'turret front', mantlet: 'gun mantlet', turretSide: 'turret side', turretRear: 'turret rear', roof: 'roof',
@@ -335,9 +368,11 @@ const m = (n: number) => `${Math.round(n)} m`
 
 /** How to fight `foe` in `me`, both facing each other at `range` metres. */
 export function duel(me: Vehicle, foe: Vehicle, range: number, data: DuelData): DuelPlan {
-  const [mine, theirs] = [bestShot(me, foe, range, data), bestShot(foe, me, range, data)]
+  let mine = bestShot(me, foe, range, data)
+  const theirs = bestShot(foe, me, range, data)
+  const cupola = CUPOLA.test(foe.id) && mine?.weapon.kind === 'cannon' && mine.shell.caliber >= 0.07 && family(mine.shell) === 'kinetic'
   const [A, S, T] = [known(me, data), data.stats[me.id], data.stats[foe.id]]
-  const out = mine?.zones ?? []
+  let out = mine?.zones ?? []
   const back = theirs?.zones ?? []
   const unknownFoe = !out.length
   const unknownMe = !back.length
@@ -358,10 +393,12 @@ export function duel(me: Vehicle, foe: Vehicle, range: number, data: DuelData): 
 
   // Reload times belong to the main gun. Mine with a new crew, theirs with an aced one, so the window is never too long.
   const timed = (v: Vehicle, shot: Shot | null, s?: TankStats) => (shot && s?.reload && v.guns[shot.gun]!.role === 'main' && shot.weapon.kind === 'cannon' ? s.reload : undefined)
+  /** A sloped front that has a chance, with sides that have none. */
+  const sloped = hurt === 1 && !boxy(me) && !paper && !!A.hullFront && level(back, ['hullSide']) === 2
   const [reloadMine, reloadTheirs] = [timed(me, mine, S)?.[0], timed(foe, theirs, T)?.[1]]
 
   const penNow = theirs?.reaches ? (penAt(theirs.shell, range) ?? 0) : 0
-  const turn = theirs && hurt > 0 ? hullAngle(A, theirs.shell, penNow) : null
+  const turn = theirs && hurt > 0 && boxy(me) ? hullAngle(A, theirs.shell, penNow) : null
   const angle = turn?.deg ?? null
   const against = (z: Zone) => SCORE[back.find((r) => r.zone === z)?.result ?? 'through']
   const head = Math.max(against('turretFront'), A.mantlet ? against('mantlet') : 0)
@@ -390,17 +427,22 @@ export function duel(me: Vehicle, foe: Vehicle, range: number, data: DuelData): 
   let approach: DuelPlan['approach']
   if (!mine || (!front && !flank) || (antiAir && front < 2)) approach = 'avoid'
   else if (front === 0) approach = !flank ? 'avoid' : safeClose && !unknownMe ? 'close-in' : quick || faster ? 'flank' : 'avoid'
-  else if (paper) approach = flank && quick && nimble && (front < 2 || (S?.role === 'flanker' && range < 600 && thick)) ? 'flank' : 'peek-and-reverse'
+  else if (paper) approach = flank && quick && nimble && front < 2 ? 'flank' : 'peek-and-reverse'
   else if (missile) approach = 'peek-and-reverse'
   else if (safeClose && !unknownMe) approach = 'close-in'
   else if (angle !== null) approach = range <= 300 && A.turretFront && head < 2 ? 'side-scrape' : 'angle'
   else if (hullDown) approach = 'hull-down'
-  else if (S?.role === 'flanker' && faster && hurt === 2 && range <= 1000 && flank === 2 && thick && nimble && A.hullFront?.ke === undefined) approach = 'flank'
+  else if (front < 2 && hurt === 2 && flank === 2 && (quick || faster) && thick && nimble && range <= 1000) approach = 'flank'
   else approach = 'peek-and-reverse'
 
   const trusted = out.filter((r) => r.result !== 'maybe' || r.pen >= r.need * 0.75)
-  const target = approach === 'avoid' ? null : approach === 'flank' ? (weakest(trusted, ['hullSide', 'turretSide']) ?? weakest(trusted, FLANK)) : (weakest(trusted, FRONT) ?? weakest(trusted, FLANK))
+  let target = approach === 'avoid' ? null : approach === 'flank' ? (weakest(trusted, ['hullSide', 'turretSide']) ?? weakest(trusted, FLANK)) : (weakest(trusted, FRONT) ?? weakest(trusted, FLANK))
   const aim = target?.zone ?? null
+  // The plate is chosen, so load what does most behind it.
+  if (mine && aim) {
+    const load = loadFor(mine, me, foe, aim, range, data)
+    if (load !== mine) { mine = load; out = load.zones; target = out.find((r) => r.zone === aim) ?? target }
+  }
 
   return {
     range,
@@ -414,7 +456,7 @@ export function duel(me: Vehicle, foe: Vehicle, range: number, data: DuelData): 
   }
 
   function words(): Pick<DuelPlan, 'headline' | 'steps' | 'caveats'> {
-    const ammo = mine ? mine.shell.name : ''
+    const ammo = mine ? mine.shell.name.replace(/\.$/, '') : ''
     const zone = target ? NAME[target.zone] : ''
     const sure = target?.result === 'through'
     const guard = back.length ? weakest(back, FRONT) : null
@@ -447,6 +489,7 @@ export function duel(me: Vehicle, foe: Vehicle, range: number, data: DuelData): 
           const w = weakest(trusted, FLANK)!
           steps.push(`Only shoot if it shows you its ${NAME[w.zone]}: ${w.pen} mm of penetration against ${w.need} mm.`)
         }
+        if (cupola) steps.push('If it only shows its front, the commander’s cupola on top of the turret is the soft spot. Get close first.')
         steps.push(S?.smoke ? 'Drop smoke and break line of sight.' : 'Put a building or a ridge between you and it.')
         steps.push('Mark it on the map for your team and go and cap or find a softer target.')
         break
@@ -455,14 +498,15 @@ export function duel(me: Vehicle, foe: Vehicle, range: number, data: DuelData): 
         steps.push(hurt === 2 ? 'Don’t meet it head on. Its round goes through your front.' : 'Leave its front alone and go round.')
         steps.push(`Break line of sight and drive wide${S?.speed ? `, you do ${Math.round(S.speed)} km/h` : ''}. Come back in from the side.`)
         steps.push(shoot)
-        if (T?.turretTraverse !== undefined && T.turretTraverse < 15) steps.push(`Its turret turns ${Math.round(T.turretTraverse)} degrees a second, so keep moving round it.`)
+        if (cupola) steps.push('Can’t get round? Close in and hit the commander’s cupola on top of the turret.')
+        else if (T?.turretTraverse !== undefined && T.turretTraverse < 15) steps.push(`Its turret turns ${Math.round(T.turretTraverse)} degrees a second, so keep moving round it.`)
         else if (reloadTheirs !== undefined && reloadTheirs >= 3) steps.push(`If it fires and misses, you have about ${sec(reloadTheirs)} to cross open ground.`)
         steps.push('Leave the way you came once it turns towards you.')
         break
       }
       case 'close-in': {
         steps.push(`Point your front at it and keep it there. ${theirs?.shell.name ?? 'Its round'} doesn’t get through your front, even at 100 m.`)
-        if (level(back, ['hullSide']) > 0) steps.push('Don’t turn your side to it. That it can get through.')
+        if (level(back, ['hullSide']) > 0) steps.push('Don’t angle. It can’t get through your front, but it can get through your side.')
         if (front === 0) steps.push(`Drive up and round it. Its front holds against you, its ${zone} doesn’t.`)
         else if (nearer) steps.push(`Close to ${m(nearer)}, where your round does more.`)
         else steps.push('Push at your own pace and stop to shoot.')
@@ -496,7 +540,8 @@ export function duel(me: Vehicle, foe: Vehicle, range: number, data: DuelData): 
         else if (window) steps.push(window)
         if (further) steps.push(`Past ${m(further)} its round no longer goes through your front every time.${far ? '' : ' Keep that distance if you can.'}`)
         else if (nearer) steps.push(`Within ${m(nearer)} your round gets through more often.`)
-        if (pull) steps.push(pull)
+        if (sloped) steps.push('Don’t angle. Your front is stronger straight on, and turning only shows it your side.')
+        else if (pull) steps.push(pull)
         else steps.push(S?.reverse && S.reverse >= 20 ? `Reverse at up to ${Math.round(S.reverse)} km/h and come out somewhere else.` : 'Come out somewhere else for the next shot.')
       }
     }
@@ -521,6 +566,7 @@ export function duel(me: Vehicle, foe: Vehicle, range: number, data: DuelData): 
     if ([data.armour[me.id], data.armour[foe.id]].some((a) => a && Object.values(a).some((p) => p.era))) caveats.push('Each block of reactive armour works once. A second hit in the same place meets bare plate.')
     if (mine && family(mine.shell) === 'hesh') caveats.push('Side skirts and gaps in the armour stop this round. The data doesn’t show where they are.')
     if (theirs?.shell.kind === 'ATGM') caveats.push('Its missile may dive on the roof. That isn’t counted here.')
+    if (cupola && front < 2 && approach !== 'avoid' && !steps.some((s) => s.includes('cupola'))) steps.splice(Math.min(steps.findIndex((s) => s.startsWith('Load ')) + 1 || steps.length, 4), 0, 'If it keeps bouncing, go for the commander’s cupola on top of the turret.')
     return { headline, steps: steps.slice(0, 5), caveats }
   }
 }

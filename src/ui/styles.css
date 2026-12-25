@@ -401,13 +401,16 @@ input[type='range']::-moz-range-thumb { width: 12px; height: 28px; border: 0; bo
 .zone text, .pin text { font: 600 13px 'Archivo Variable', sans-serif; fill: var(--chalk); }
 .post-mark > * { stroke: var(--ink); stroke-width: 1.5; }
 .post-mark.side1 > * { fill: oklch(0.8 0.09 235); }
-.post-mark.side2 > * { fill: var(--signal); }
+.post-mark.side2 > * { fill: oklch(0.6 0.2 28); }
 .flight { fill: none; stroke: var(--chalk); stroke-width: 2.5; stroke-dasharray: 8 6; }
 .pin-leg { stroke: var(--chalk); stroke-width: 1.5; }
 .pin { cursor: pointer; outline: none; }
 .pin circle { fill: var(--ink); stroke: var(--chalk); stroke-width: 1.5; }
 .maps-side .guns { margin-top: 16px; }
-.pin[data-on] circle, .pin:focus-visible circle { fill: var(--accent); }
+.pin.side1 circle { fill: oklch(0.8 0.09 235); stroke: var(--ink); } .pin.side1 text { fill: var(--ink); }
+.pin.side2 circle { fill: oklch(0.6 0.2 28); stroke: var(--ink); }
+.pin[data-on] circle, .pin:focus-visible circle { stroke: var(--chalk); stroke-width: 3; }
+.spots b.side1 { color: oklch(0.8 0.09 235); } .spots b.side2 { color: oklch(0.72 0.17 28); }
 .dimmed { opacity: 0.4; transition: opacity var(--mid) var(--ease); }
 .dimmed:hover, .dimmed:focus-within { opacity: 1; }
 .ops-lines polyline, .ops-lines line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
@@ -419,7 +422,7 @@ input[type='range']::-moz-range-thumb { width: 12px; height: 28px; border: 0; bo
 .stop-mark circle { fill: var(--safe); stroke: var(--ink); stroke-width: 1.5; }
 .stop-mark.open circle { fill: var(--open); }
 .stop-mark.start1 circle { stroke: oklch(0.8 0.09 235); stroke-width: 3; }
-.stop-mark.start2 circle { stroke: var(--signal); stroke-width: 3; }
+.stop-mark.start2 circle { stroke: oklch(0.6 0.2 28); stroke-width: 3; }
 .stop-mark.hold circle { fill: oklch(0.12 0.01 var(--hue)); stroke: var(--chalk); stroke-width: 2; }
 .stop-mark.hold text { fill: var(--chalk); font-size: 12px; }
 .stop-mark text { font: 600 13px 'Archivo Variable', sans-serif; fill: var(--ink); }
@@ -436,7 +439,7 @@ input[type='range']::-moz-range-thumb { width: 12px; height: 28px; border: 0; bo
 .map-filters input { position: absolute; opacity: 0; pointer-events: none; }
 .map-filters label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
 .team1, .team2 { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: oklch(0.8 0.09 235); }
-.team2 { background: var(--signal); }
+.team2 { background: oklch(0.6 0.2 28); }
 .map-legend { position: absolute; bottom: 16px; left: calc(max(360px, 33.333%) + 16px); display: flex; gap: 16px; margin: 0; padding: 8px 14px; list-style: none; border-radius: 10px; background: oklch(0.215 0.016 var(--hue) / 0.92); font-size: 13px; line-height: 20px; color: var(--text-2); pointer-events: none; }
 .map-legend li { display: flex; align-items: center; gap: 8px; }
 .map-legend i { width: 16px; height: 3px; border-radius: 2px; background: var(--safe); }

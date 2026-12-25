@@ -136,6 +136,7 @@ def sightlines(plan, spot, up, aim=None, most=4, few=3):
     n = np.hypot(*d.T)
     turn = np.degrees(np.arctan2(d[:, 1], d[:, 0]))
     ok = (up[plan.track_cells] <= TOP - .7) & (n > 110) & (n < 1400)
+    ok &= ~np.array([homeward(plan.field.layout, plan.side, spot, p) for p in plan.tracks], bool)
     if aim is not None:
         ok &= np.abs((turn - np.degrees(np.arctan2(aim[1], aim[0])) + 540) % 360 - 180) < 80
     p, turn = plan.tracks[ok], turn[ok]
@@ -330,7 +331,7 @@ def look(plan, spot, i, looks, mine):
             seen_pts.append(a)
     if looks is None:
         # The nearest thing it can shoot at that it is not standing on, else the zone the enemy comes through.
-        far = [p for p in seen_pts if np.hypot(*(p - spot)) > 120]
+        far = [p for p in seen_pts if np.hypot(*(p - spot)) > 120 and not homeward(lay, plan.side, spot, p)]
         foe = min(plan.enemy, key=lambda p: np.hypot(*(p - spot)))
         ahead = [np.array(at) for _, at, _ in lay['zones'] if np.hypot(*(np.array(at) - spot)) > 120 and np.dot(np.array(at) - spot, foe - spot) > 0]
         target = min(far or ahead or [foe], key=lambda p: np.hypot(*(p - spot)))
@@ -496,6 +497,31 @@ def spoken_side(note, lay):
     return lay['spawns'][k][0], p[k]
 
 
+def solid(f, g):
+    """Rocks stop a tank, houses nearly always do. Roads through either stay open."""
+    house, rock = g.houses(f.x, f.z) > 1, g.boulders(f.x, f.z)
+    f.drive = f.drive & ~(rock & ~g.on_road(f.x, f.z))
+    f.cost = f.cost * np.where(house, 25, 1)
+    f.stand = f.stand & ~house & ~rock
+    f.graph = f._graph()
+
+
+def homeward(lay, side, spot, p):
+    """Whether p lies at this side's own spawn, or straight behind the position towards it."""
+    own = [np.array(a, float) for s, a in lay['spawns'] if s == side]
+    foe = [np.array(a, float) for s, a in lay['spawns'] if s != side]
+    p, spot = np.array(p, float), np.array(spot, float)
+    if not own or not foe:
+        return False
+    near = min(np.hypot(*(a - p)) for a in own)
+    if near < 300 and near < min(np.hypot(*(a - p)) for a in foe):
+        return True
+    def turn(a):
+        u, v = a - spot, p - spot
+        return np.degrees(np.arccos(np.clip(u @ v / max(np.hypot(*u) * np.hypot(*v), 1e-6), -1, 1)))
+    return min(turn(a) for a in own) < 30 and min(turn(a) for a in foe) > 60 and min(np.hypot(*(np.array(z[1]) - p)) for z in lay['zones']) > 150
+
+
 def one_map(job):
     entry, lays, args, water, spots = job
     g = Built(entry, args.public, args.game / 'levels' / f"{entry['id']}.bin", water)
@@ -505,10 +531,7 @@ def one_map(job):
         if li not in fields:
             f = Field(g, lays[li])
             fields[li] = f
-            house, rock = g.houses(f.x, f.z) > 1, g.rocks(f.x, f.z) > 2
-            f.cost = f.cost * np.where(house, 25, 1) * np.where(rock & ~g.on_road(f.x, f.z), 8, 1)
-            f.stand = f.stand & ~house
-            f.graph = f._graph()
+            solid(f, g)
         if (li, side) not in plans:
             plans[li, side] = Plan(fields[li], side)
         return plans[li, side]
@@ -528,6 +551,8 @@ def one_map(job):
         li = named[0] if named else min(usable, key=fits)
         told = spoken_side(s['note'], lays[li]) if s['origin'] == 'player' and 'side' not in s else None
         sides = [s['side']] if s.get('side') else [told[0]] if told else [1, 2]
+        if len(sides) == 2 and s.get('looks'):  # nobody guards his own spawn from here
+            sides = [x for x in sides if not homeward(lays[li], x, spot, s['looks'])] or sides
         routes = []
         for side in sides:
             p = plan(li, side)
@@ -552,11 +577,13 @@ def one_map(job):
         mine, side, p, i, _, _ = routes[0]
         here = spot if g.houses(*spot[:, None])[0] == 0 else np.array([p.field.x[i], p.field.z[i]])
         aim = s.get('looks')
-        if aim and np.hypot(aim[0] - here[0], aim[1] - here[1]) < 40:
+        if aim and (np.hypot(aim[0] - here[0], aim[1] - here[1]) < 40 or not s.get('drawn') and homeward(lays[li], side, here, aim)):
             aim = None
         seen, target, up = look(p, here, i, aim, mine)
         sights = s.get('sights') or sightlines(p, here, up, target - here)[0] or sightlines(p, here, up, target - here, 2, 1)[0] or sightlines(p, here, up, None, 2, 1)[0]
-        if not sights and max(seen['cone'][4:17]) > 140:  # no road in view: the longest view it has
+        if not sights and aim and s.get('seen'):  # the player shot that way
+            sights = [[round(float(v)) for v in aim]]
+        if not sights and max(seen['cone'][4:17]) > 90:  # no road in view: the longest view it has
             j = 4 + int(np.argmax(seen['cone'][4:17]))
             a, n = np.radians(seen['dir'] + 30 - 3 * j), min(seen['cone'][j], 900)
             b = lays[li]['bounds']

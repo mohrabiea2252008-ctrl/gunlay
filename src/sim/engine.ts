@@ -8,7 +8,7 @@
 import type { Shell, Vehicle, Weapon } from '../types'
 import type { DuelPlan } from '../types2'
 import { rangeTable } from '../engine'
-import { NAME, bestShot, duel, hullAngle, known, resistance, type Known3, type Zone } from '../duel/engine'
+import { NAME, bestShot, boxy, duel, hullAngle, known, resistance, type Known3, type Zone } from '../duel/engine'
 import { around, crestAhead, free, groundOf, pushOut, ridged, route, sees, wall, type Ground } from './ground'
 import { SCENARIOS } from './scenarios'
 import { FIRE_RATE, GUN_ARC } from './tables'
@@ -124,7 +124,7 @@ function gunOf(v: Vehicle, foe: Vehicle, data: SimInput['data'], range: number):
   let shell = shot.shell, most = 0
   for (const id of v.guns[shot.gun]!.shells) {
     const s = weapon.shells.find((x) => x.id === id)
-    if (!s?.pen?.length || s.kind === 'SMOKE') continue
+    if (!s?.pen?.length || s.kind === 'SMOKE' || (s.kind === 'APCR' && shot.shell.kind !== 'APCR')) continue
     const f = flight(s)
     let sum = 0
     for (const r of [0.4 * range, range]) if (r <= reachOf(f)) {
@@ -178,7 +178,7 @@ function kitOf(side: Side, input: Omit<SimInput, 'seed'>): Kit {
 export function prepare(input: Omit<SimInput, 'seed'>): Setup {
   const me = kitOf('me', input), foe = kitOf('foe', input)
   for (const [k, by] of [[me, foe], [foe, me]] as const) {
-    k.angles = PLAN_RANGES.map((r) => (by.gun && r <= reachOf(by.gun.flight) ? (hullAngle(k.armour, by.gun.shell, read(by.gun.flight.pen, r))?.deg ?? null) : null))
+    k.angles = PLAN_RANGES.map((r) => (by.gun && boxy(k.v) && r <= reachOf(by.gun.flight) ? (hullAngle(k.armour, by.gun.shell, read(by.gun.flight.pen, r))?.deg ?? null) : null))
   }
   for (const [k, by] of [[me, foe], [foe, me]] as const) {
     k.faces = PLAN_RANGES.map((r) => {
