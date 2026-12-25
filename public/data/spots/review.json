@@ -1,0 +1,1892 @@
+{
+ "avg_egypt_sinai~big:1906,2738:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_egypt_sinai~big:1679,2776:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_egypt_sinai~big:1985,2446:overwatch": {
+  "verdict": "real",
+  "why": "Video 5:34 to 5:40: tank stops at the rock just north of C and looks north-east; own spawns are the southern ones. It then drives on further north."
+ },
+ "avg_egypt_sinai~big:1424,1796:hull-down": {
+  "verdict": "real",
+  "why": "Video 6:15 to 6:30: tank stays on this dune, aims at B and A and scores hits; own spawns are the southern ones."
+ },
+ "avg_egypt_sinai~big:1770,2330:hull-down": {
+  "verdict": "real",
+  "why": "Video 8:25 to 8:35: tank stands on the hill at B, view cone over C and the ground to the north; own spawns are the southern ones."
+ },
+ "avg_egypt_sinai~big:840,2857:overwatch": {
+  "verdict": "real",
+  "why": "Video 10:30 to 10:45: tank stays here and looks south over A; own spawns are the northern ones."
+ },
+ "avg_egypt_sinai~big:842,2306:ambush": {
+  "verdict": "real",
+  "why": "Video 11:30 and 11:52: tank sits in the A point and aims south-east over open sand at 1700 m; own spawns are the northern ones."
+ },
+ "avg_egypt_sinai~big:1850,2400:hull-down": {
+  "verdict": "fix",
+  "why": "Video 13:45 to 14:28: tank stays 40 seconds just north-east of B, at about 1835,2475 on the minimap, with a kill. Own spawns are the northern ones. The point was 75 m too far south.",
+  "at": [
+   1835,
+   2475
+  ]
+ },
+ "avg_egypt_sinai~big:932,2355:hull-down": {
+  "verdict": "drop",
+  "why": "The guide only says 'use the dunes around A'. This point is dead centre on the capture point, not a dune, and the checked spot at 842,2306 already covers it."
+ },
+ "avg_egypt_sinai~big:1350,2350:spawn-watch": {
+  "verdict": "fix",
+  "why": "Forum post 225262 read: it names grid D4 for the line to the north-east spawn. Height data shows that line blocked at the marked point and clear in the upper left of D4.",
+  "at": [
+   1160,
+   2550
+  ]
+ },
+ "avg_egypt_sinai~big:1970,2018:overwatch": {
+  "verdict": "fix",
+  "why": "Video 0:45 to 1:20: tank stays at this place behind the rocks and shoots north towards B. Own spawns are the southern ones, so it belongs to the south team.",
+  "side": 2,
+  "source": {
+   "url": "https://www.youtube.com/watch?v=GtXn-LPQj6c&t=45s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2025-12-16"
+  }
+ },
+ "avg_egypt_sinai~small:2954,2333:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_egypt_sinai~small:2958,2523:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_egypt_sinai~small:3082,2309:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_egypt_sinai~small:2909,2094:hull-down": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_egypt_sinai~small:2804,2144:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_egypt_sinai~small:2918,1763:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_egypt_sinai~small:3599,2216:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the video mark this place on its map for this side."
+ },
+ "avg_egypt_sinai~small:3285,2314:overwatch": {
+  "verdict": "real",
+  "why": "Video 9:40 to 9:55: tank stays exactly here and scopes from B round to the east; own spawns are the northern ones."
+ },
+ "avg_egypt_sinai~small:3491,2386:hull-down": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the video mark this place on its map for this side."
+ },
+ "avg_egypt_sinai~small:2968,2003:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 11:21: tank exactly here with an enemy right in front of it, view cone on the south-west spawn, its team owns B."
+ },
+ "avg_egypt_sinai~small:2601,2542:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the video mark this place on its map for this side."
+ },
+ "avg_egypt_sinai~small:3151,2194:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the video mark this place on its map for this side."
+ },
+ "avg_egypt_sinai~small:3594,2149:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Doubtful: saved screenshots give the place 200 m west of C to the north team, and 3599,2216 already covers it. Probably drop."
+ },
+ "avg_egypt_sinai~small:3260,2431:overwatch": {
+  "verdict": "drop",
+  "why": "Video 9:20: the tank only drives past here (it is at 3320,2552 on the way out of the spawn). The place it stops at is the checked spot at 3285,2314."
+ },
+ "avg_egypt_sinai~small:2940,2820:overwatch": {
+  "verdict": "drop",
+  "why": "The guide does mention a hill behind the western spawn, but the place is 45 m from the own spawn point, so it is sitting in the own spawn."
+ },
+ "avg_sector_montmedy~big:-2291,2005:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_sector_montmedy~big:-2540,2187:hull-down": {
+  "verdict": "fix",
+  "why": "Video 2:45: tank exactly here, own spawns are the southern ones. In that match B is a different point far to the north, so 'the road into B' is not true for the version on the site.",
+  "note": "Harder to hold than the hill next to it, but you see more: the castle, the left hill and the open ground to the north. Always keep an eye on your left."
+ },
+ "avg_sector_montmedy~big:-2739,2659:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 5:03 to 5:18: tank stays exactly here, view cone over both northern spawns, its team owns B and C."
+ },
+ "avg_sector_montmedy~big:-1907,2850:overwatch": {
+  "verdict": "real",
+  "why": "Video 6:34 to 6:49: tank stays exactly here and scopes south-east past C; own spawns are the northern ones."
+ },
+ "avg_sector_montmedy~big:-2188,2659:overwatch": {
+  "verdict": "real",
+  "why": "Video 7:10 to 7:25: tank stays exactly here, fires and gets a kill, looks over B and towards the south; own spawns are the northern ones."
+ },
+ "avg_sector_montmedy~big:-2345,2198:hull-down": {
+  "verdict": "real",
+  "why": "Video 9:23 to 9:38: tank stays here beside B, view cone over the way to C; own spawns are the northern ones."
+ },
+ "avg_sector_montmedy~big:-2548,2018:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 10:53: tank exactly here, view cone over the south-west and the southern spawn; own spawns are the northern ones."
+ },
+ "avg_sector_montmedy~big:-1130,3125:overwatch": {
+  "verdict": "real",
+  "why": "Forum post read: 'from Red right spawn head up the hill to a small ridge that overlooks C'; the red bar on the post's map measures to about -1123,3127."
+ },
+ "avg_sector_montmedy~big:-2013,2273:ambush": {
+  "verdict": "real",
+  "why": "Forum post read: small ridge just outside the town for the blue right spawn; the blue line on the post's map ends between -2116,2324 and -1921,2148."
+ },
+ "avg_sector_montmedy~big:-2880,850:overwatch": {
+  "verdict": "real",
+  "why": "Forum post 115607/7 and its picture read: the thick line lies on the small hill left of the southern spawn, which is this place."
+ },
+ "avg_sector_montmedy~small:-1850,2850:overwatch": {
+  "verdict": "drop",
+  "why": "Forum post and its picture read: they are about the big version of the map only, nothing about the small one."
+ },
+ "avg_sector_montmedy~small:-2013,2273:ambush": {
+  "verdict": "drop",
+  "why": "Forum post and its picture read: they are about the big version of the map only, nothing about the small one."
+ },
+ "avg_sector_montmedy~small:-2317,2534:brawl": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_sector_montmedy_snow~small:-2170,2715:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_sector_montmedy_snow~small:-2410,2175:hull-down": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_fulda~big:2587,1607:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_fulda~big:2391,1137:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_fulda~big:2451,1871:overwatch": {
+  "verdict": "fix",
+  "why": "Old wiki page asks for a login, not read. A forum guide I read says to go to the castle, climb the stairs and camp there.",
+  "note": "Drive up into the castle, take the ramps to the top and shoot down from there. Expect fights at very short range inside the walls.",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ "avg_fulda~big:1654,1944:overwatch": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_fulda~small:2500,2222:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_fulda~small:1940,2290:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_fulda~small:1813,1765:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_fulda~small:2205,2215:hull-down": {
+  "verdict": "real",
+  "why": "Video 1:50 to 2:05: tank stays exactly here, looks over B and the left side; own spawns are the northern ones."
+ },
+ "avg_fulda~small:2290,2087:overwatch": {
+  "verdict": "real",
+  "why": "Video 3:10 to 3:25: tank stays within 35 m of this place and looks south-west over the fields; own spawns are the northern ones."
+ },
+ "avg_fulda~small:1915,1950:overwatch": {
+  "verdict": "real",
+  "why": "Video 7:10 to 7:25: tank stays exactly here and scopes the hill to the north-east; own spawns are the southern ones."
+ },
+ "avg_fulda~small:2220,2057:ambush": {
+  "verdict": "real",
+  "why": "Video 10:10: tank exactly here, looking at the castle on C; own spawns are the southern ones. The link starts 50 s early."
+ },
+ "avg_fulda~small:2597,2530:spawn-watch": {
+  "verdict": "fix",
+  "why": "Video 11:25 to 11:42: tank stays at about 2692,2582, just south of the northern spawns, own spawns are the southern ones. The point was 110 m off, on the drive up.",
+  "at": [
+   2692,
+   2582
+  ]
+ },
+ "avg_fulda~small:2451,1871:overwatch": {
+  "verdict": "fix",
+  "why": "The old wiki page now asks for a login, so I could not read it. A forum guide I did read says to go to the castle, climb the stairs and camp there.",
+  "note": "Drive up into the castle, take the ramps to the top and shoot down from there. It is a capture point, so expect fights at very short range inside the walls.",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ "avg_japan:1754,1990:hull-down": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_japan:1450,2575:overwatch": {
+  "verdict": "real",
+  "why": "Video 1:30 to 1:45: tank stands within 40 m of this place and looks south over A; own spawns are the northern ones."
+ },
+ "avg_japan:1283,2294:ambush": {
+  "verdict": "real",
+  "why": "Video 2:40 to 2:55: tank stays at the west edge by A, gets a kill, looks along the ways in from the south and east; own spawns are the northern ones."
+ },
+ "avg_japan:1298,1724:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 3:35: tank exactly here, enemies marked in front, looking at the southern spawn; own spawns are the northern ones."
+ },
+ "avg_japan:1777,2340:hull-down": {
+  "verdict": "real",
+  "why": "Video 4:50: tank exactly here on the hill, view cone over A and the south-west; own spawns are the northern ones."
+ },
+ "avg_japan:1647,1929:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 6:40 to 6:52: tank stays at this place with the gun on the southern spawn, its team owns A and B; own spawns are the northern ones."
+ },
+ "avg_japan:1495,2172:hull-down": {
+  "verdict": "real",
+  "why": "Video 9:30: tank parked at this place, looking north-east at the hill east of A; own spawns are the southern ones."
+ },
+ "avg_japan:1660,2040:overwatch": {
+  "verdict": "real",
+  "why": "Video 11:10: tank exactly here, scope on tanks at A; own spawns are the southern ones."
+ },
+ "avg_japan:2238,1444:spawn-watch": {
+  "verdict": "real",
+  "why": "Forum post read: rocks and a deep hole on the far right in grid G5, with a view of both southern spawns, third-person camera to peek. The G5 square on the post's map is this place."
+ },
+ "avg_japan:2422,2092:flank": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_japan:2449,1880:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_western_europe:176,-152:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_western_europe:140,-236:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_western_europe:-468,324:hull-down": {
+  "verdict": "real",
+  "why": "Video 1:13: tank exactly here with a kill, looking south-west down the west side; own spawns are the north-eastern ones."
+ },
+ "avg_western_europe:-566,414:overwatch": {
+  "verdict": "real",
+  "why": "Video 2:38: tank exactly here looking south; own spawns are the north-eastern ones."
+ },
+ "avg_western_europe:-593,-215:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 4:10: tank exactly here, west of the enemy south-west spawn, its team holds the points."
+ },
+ "avg_western_europe:-414,189:overwatch": {
+  "verdict": "real",
+  "why": "Video 8:34 to 8:42: tank stays within 40 m of here with a kill, looks over A and the middle; own spawns are the southern ones."
+ },
+ "avg_western_europe:-234,261:overwatch": {
+  "verdict": "real",
+  "why": "Video 9:14: tank here with a fresh kill right next to it, looking east past A; own spawns are the southern ones."
+ },
+ "avg_western_europe:-508,35:overwatch": {
+  "verdict": "real",
+  "why": "Video 10:01: tank within 45 m of here at the edge of the car park, looking east at A; own spawns are the southern ones. It drives on 15 s later."
+ },
+ "avg_western_europe:-193,-258:spawn-watch": {
+  "verdict": "real",
+  "why": "Forum post read: its map picture has a red dot at about -196,-262, south side of the big dark building, with an arrow from the south-west spawn and the north-east spawn marked as the target."
+ },
+ "avg_western_europe:-93,-137:spawn-watch": {
+  "verdict": "real",
+  "why": "Forum post read: heavy tank parked at the end of the long straight road beside A; the picture in the post draws the line of fire from exactly this place (about -90,-130) to the north-east spawn."
+ },
+ "avg_hurtgen~big:2333,2885:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 2:06 to 2:21: tank stays exactly here and has a kill, view west and south over the town; own spawn is the eastern one."
+ },
+ "avg_hurtgen~big:2416,1941:hull-down": {
+  "verdict": "real",
+  "why": "Video 8:28 to 8:43: tank stays exactly here on the big version, enemy destroyed on the slope near C; own spawn is the western one."
+ },
+ "avg_hurtgen~big:2575,1945:hull-down": {
+  "verdict": "real",
+  "why": "Video 4:25 to 4:41: tank stays exactly here and fights at C. The video shows the small version, but C, the eastern side and the ground are the same in both."
+ },
+ "avg_hurtgen~big:2239,3441:overwatch": {
+  "verdict": "open",
+  "why": "The wiki page could not be opened (login or missing page)."
+ },
+ "avg_hurtgen~small:2337,2887:overwatch": {
+  "verdict": "real",
+  "why": "Video 1:16 to 1:31: tank stays exactly here and shoots down into the houses; own spawn is the eastern one."
+ },
+ "avg_hurtgen~small:2582,1943:hull-down": {
+  "verdict": "real",
+  "why": "Video 4:26 to 4:41: tank stays exactly here and scopes the field towards C with enemies marked; own spawn is the eastern one."
+ },
+ "avg_hurtgen~small:2447,1929:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 6:12 to 6:27: tank stays exactly here behind the rocks and scopes the western spawn exit; its team holds the points."
+ },
+ "avg_hurtgen~small:2229,2188:hull-down": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_hurtgen~small:1605,3052:hull-down": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_korea_lake:1811,1094:overwatch": {
+  "verdict": "real",
+  "why": "Video 1:15: tank at the rocks north-east of C, scope on tanks at C; own spawns are the northern ones."
+ },
+ "avg_korea_lake:1815,823:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 2:30 to 2:38: tank at this place with kills burning in front of it, C is owned by its team, enemy spawn just south-west."
+ },
+ "avg_korea_lake:748,1175:overwatch": {
+  "verdict": "real",
+  "why": "Video 3:45 to 4:00: tank stays here and looks over A and the road east of it; own spawns are the northern ones."
+ },
+ "avg_korea_lake:901,1380:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Doubtful: in the part I saw earlier (5:00 to 5:15) the tank only drives over the bridge. Probably drop."
+ },
+ "avg_korea_lake:1601,909:overwatch": {
+  "verdict": "real",
+  "why": "Video 7:35 to 7:50: tank stays here, enemies marked and burning at C and the road; own spawns are the southern ones."
+ },
+ "avg_korea_lake:1749,1265:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 8:45 to 9:00: tank stays here and looks up the road to the north-east enemy spawn."
+ },
+ "avg_korea_lake:947,1088:ambush": {
+  "verdict": "fix",
+  "why": "Video 9:42 to 10:00: tank stays at about 936,1015, an enemy comes at it from A. Own spawns are the southern ones. The point was 75 m too far north.",
+  "at": [
+   936,
+   1015
+  ]
+ },
+ "avg_korea_lake:1398,1002:flank": {
+  "verdict": "real",
+  "why": "Forum guide read: the river around the B point is great for flanking, plenty of cover and few people use it. The spot is in that river next to B."
+ },
+ "avg_american_valley:1702,1722:ambush": {
+  "verdict": "real",
+  "why": "Video 0:52 and 1:07: the player's tank sits at this place on the minimap and shoots south down the road; own spawns are the northern ones."
+ },
+ "avg_american_valley:2016,1524:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 2:33 to 2:48: the tank drives up and stops here, gun pointing east at the enemy spawn. Own team is the northern one."
+ },
+ "avg_american_valley:1889,2105:ambush": {
+  "verdict": "real",
+  "why": "Video 3:27: tank sits in the park at the west edge of town and looks south down the road past A."
+ },
+ "avg_american_valley:2718,2166:overwatch": {
+  "verdict": "real",
+  "why": "Video 4:13: tank at the rocks on the east edge, looking north-west towards C. Own spawns are the southern ones (blue)."
+ },
+ "avg_american_valley:2379,2563:ambush": {
+  "verdict": "real",
+  "why": "Video 6:48 and 6:53: tank stands in the yards north of C, fires and has a kill in front of it."
+ },
+ "avg_american_valley:2587,2176:spawn-watch": {
+  "verdict": "open",
+  "why": "Only one moment of the video seen, with the tank here and the side fitting. No second look: YouTube now asks for a sign-in."
+ },
+ "avg_american_valley:1650,1870:flank": {
+  "verdict": "real",
+  "why": "Forum guide read: flank around A, especially good for the northern team. This is the outer side of A."
+ },
+ "avg_arctic~big:2860,3250:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_arctic~big:2530,2586:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_arctic~big:2930,3022:hull-down": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_arctic~big:2925,3523:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_arctic~small:3189,1789:flank": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_arctic~small:1915,1230:hull-down": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_arctic~small:1950,1050:flank": {
+  "verdict": "real",
+  "why": "Forum guide read: 'Arctic, polar base: flank around A (southwest side)'. This is that side of A."
+ },
+ "avg_soviet_range:1945,2137:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_soviet_range:1953,1924:ambush": {
+  "verdict": "real",
+  "why": "Video 2:52 to 3:00: marked as the best place for the north spawn, 'E4, 100 m S of B', from 150 replays, with footage of a tank firing there. Marker is exactly here."
+ },
+ "avg_soviet_range:2195,2093:ambush": {
+  "verdict": "real",
+  "why": "Video 3:42 to 3:50: marked as south spawn place number 3, 'D5, 200 m E of B', from 150 replays. Marker is exactly here."
+ },
+ "avg_soviet_range:2636,2300:flank": {
+  "verdict": "real",
+  "why": "Video 4:02: marked as south spawn place number 2, 'C7, 350 m NE of C', from 150 replays. Marker is exactly here."
+ },
+ "avg_soviet_range:1480,1710:hull-down": {
+  "verdict": "real",
+  "why": "Forum post read: the player goes hull down on the big hill that overlooks A from the south, with duels at 900 m, and looks for light tanks using the low ground to the west."
+ },
+ "avg_soviet_range:1360,2030:flank": {
+  "verdict": "real",
+  "why": "Forum guide read: the only viable route on this map is round A, camping behind hills. Another post says light tanks use the low ground west of A to flank."
+ },
+ "avg_abandoned_town:900,570:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_abandoned_town:267,307:brawl": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_abandoned_town:587,335:ambush": {
+  "verdict": "real",
+  "why": "Video 0:40 to 2:40: the tank stays at about 573,337 the whole time, fires and gets kills; the caption says it watches two routes the enemy uses. Own spawns are the western ones."
+ },
+ "avg_abandoned_town:763,419:flank": {
+  "verdict": "real",
+  "why": "Forum guide read: go to the outskirts south-west of the soccer field, still in cover, people in B look straight ahead. This is the street corner there."
+ },
+ "avg_abandoned_town:779,780:hull-down": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_karpaty_passage:1560,600:hull-down": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_karpaty_passage:834,1342:brawl": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: a saved screenshot shows the video circling this corner on its map."
+ },
+ "avg_karpaty_passage:749,1145:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_karpaty_passage:970,1350:spawn-watch": {
+  "verdict": "real",
+  "why": "Two forum posts read: you can farm the enemy spawn from A, whichever side you start on. This is the edge of A that faces the north-east spawns."
+ },
+ "avg_karpaty_passage:1436,742:overwatch": {
+  "verdict": "real",
+  "why": "Forum guide read: going to C is underused and you can cover both A and B from there."
+ },
+ "avg_aral_sea:1807,1445:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_aral_sea:1861,1789:overwatch": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_aral_sea:1149,2117:hull-down": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_aral_sea:1909,2093:overwatch": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_container_port:47,228:ambush": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_container_port:200,377:ambush": {
+  "verdict": "open",
+  "why": "Only one moment of the video seen, with the tank here and the side fitting. No second look: YouTube now asks for a sign-in."
+ },
+ "avg_container_port:12,20:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_container_port:451,27:flank": {
+  "verdict": "real",
+  "why": "Forum guide read: use the slanted road between B and C to flank round B. The spot is on that road."
+ },
+ "avg_lazzaro_italy_new_city:678,-600:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check. Not a verdict: saved screenshots of the same video, taken earlier by the finders, show the tank here with matching spawns."
+ },
+ "avg_lazzaro_italy_new_city:8,-3:brawl": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_lazzaro_italy_new_city:83,-1043:brawl": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_lazzaro_italy_new_city:53,-223:hull-down": {
+  "verdict": "open",
+  "why": "Found no player text for this place, and gameplay videos could not be searched because YouTube asks for a sign-in."
+ },
+ "avg_iberian_castle:2330,1990:spawn-watch": {
+  "verdict": "fix",
+  "why": "Forum post read: from the vineyards around A you can farm the southern spawns. The vineyard is the striped field about 90 m south of the marked houses.",
+  "at": [
+   2316,
+   1900
+  ]
+ },
+ "avg_iberian_castle:2140,2390:flank": {
+  "verdict": "real",
+  "why": "Forum guide read: the 'pac-man shaped road' is great for flanking, it hides you but gives no solid cover. That is the ring road round this field, and the spot is on it."
+ },
+ "avg_iberian_castle:2385,2347:flank": {
+  "verdict": "drop",
+  "why": "Same sentence of the same post as the spot on the ring road at 2140,2390. This point lies in the middle of the open field, not on the road the post means."
+ },
+ "avg_european_fortress:-505,-1455:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asks for a sign-in, so the video could not be opened for this check."
+ },
+ "avg_european_fortress:-560,-1857:ambush": {
+  "verdict": "open",
+  "why": "The wiki page could not be opened (login or missing page)."
+ },
+ "avg_krymsk:2640,1570:overwatch": {
+  "verdict": "real",
+  "why": "Forum post read: 'Kuban: E6 hill, enough said', in a list of places that decide a map. The rock-ringed hill in E6 is this place."
+ },
+ "avg_krymsk:2623,1314:flank": {
+  "verdict": "fix",
+  "why": "Forum guide read: 'flank around C, the area with the houses'. The point sat on the capture point itself; the houses are the block just east of it.",
+  "at": [
+   2745,
+   1360
+  ],
+  "title": "Houses east of C"
+ },
+ "avg_poland~big:2328,1200:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_poland~big:2162,1416:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_poland~big:1630,613:hull-down": {
+  "verdict": "real",
+  "why": "0:42 tank on the low hill at about [1625,592], blue spawns west; the guide opens here"
+ },
+ "avg_poland~big:2310,765:hull-down": {
+  "verdict": "real",
+  "why": "2:02 tank is nearly at the ditch by the three buildings; the guide calls it the second key position"
+ },
+ "avg_poland~big:1160,2476:hull-down": {
+  "verdict": "real",
+  "why": "7:30 tank on the hill at [1147,2487]; guide says use the nearest hill, not the further one"
+ },
+ "avg_poland~big:1888,3180:ambush": {
+  "verdict": "real",
+  "why": "10:04 tank at [1899,3181], gets a kill, guide says watch the right"
+ },
+ "avg_poland~big:2502,2274:overwatch": {
+  "verdict": "real",
+  "why": "11:10 tank at [2501,2280], sniping hill, blue spawns east"
+ },
+ "avg_poland~big:2245,2510:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_poland~big:2300,2056:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_poland~big:1729,2715:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_poland~small:2297,1167:ambush": {
+  "verdict": "real",
+  "why": "1:00 tank at [2294,1157], blue spawns east, checks the left first"
+ },
+ "avg_poland~small:2120,1120:spawn-watch": {
+  "verdict": "real",
+  "why": "2:05 tank at [2129,1110] firing at the lower west spawn"
+ },
+ "avg_poland~small:2425,1967:overwatch": {
+  "verdict": "real",
+  "why": "3:20 tank at [2401,1969], first kill of the match across the lake"
+ },
+ "avg_poland~small:1172,2450:hull-down": {
+  "verdict": "real",
+  "why": "4:12 tank at [1195,2435] behind the hill"
+ },
+ "avg_poland~small:2393,2374:spawn-watch": {
+  "verdict": "real",
+  "why": "5:51 tank at [2401,2376], view of the enemy spawn"
+ },
+ "avg_poland~small:1945,2203:brawl": {
+  "verdict": "real",
+  "why": "7:00 tank at [1959,2220] by A"
+ },
+ "avg_poland~small:2205,2100:spawn-watch": {
+  "verdict": "real",
+  "why": "8:20 tank at [2186,2125], church splits the view"
+ },
+ "avg_poland~small:2225,1373:spawn-watch": {
+  "verdict": "real",
+  "why": "Forum post 293756/609 says to take C because the hill there looks at both enemy spawns"
+ },
+ "avg_poland~small:2245,2510:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_poland~small:1729,2715:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_greece:-304,75:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_greece:47,-511:overwatch": {
+  "verdict": "real",
+  "why": "9:32 tank at [45,-519] shooting into B"
+ },
+ "avg_greece:-380,338:spawn-watch": {
+  "verdict": "real",
+  "why": "6:42 tank at [-380,330], both western exits marked"
+ },
+ "avg_greece:-750,155:flank": {
+  "verdict": "real",
+  "why": "8:22 tank at [-748,167] on the far west side"
+ },
+ "avg_greece:-253,306:overwatch": {
+  "verdict": "real",
+  "why": "11:46 tank at [-252,309] firing south"
+ },
+ "avg_greece:-217,97:overwatch": {
+  "verdict": "real",
+  "why": "13:54 tank at [-217,89], several kills around B"
+ },
+ "avg_greece:-103,-272:overwatch": {
+  "verdict": "real",
+  "why": "Author's marked map in forum thread 214840, converted to metres: blue route ends at [-101,-275]"
+ },
+ "avg_greece:-90,165:overwatch": {
+  "verdict": "real",
+  "why": "Author's marked map in forum thread 214840, converted to metres: red route ends at [-70,163]"
+ },
+ "avg_greece:600,30:ambush": {
+  "verdict": "real",
+  "why": "Author's marked map in forum thread 214840, converted to metres: blue arc runs behind the theatre and the text sends light vehicles there"
+ },
+ "avg_greece:-420,-480:spawn-watch": {
+  "verdict": "real",
+  "why": "Author's marked map in forum thread 214840, converted to metres: red arrow ends at [-419,-473], fourth tip"
+ },
+ "avg_greece:280,-453:spawn-watch": {
+  "verdict": "real",
+  "why": "Author's marked map in forum thread 214840, converted to metres: red arrow ends at [283,-442]"
+ },
+ "avg_greece:375,228:flank": {
+  "verdict": "real",
+  "why": "Author's marked map in forum thread 214840, converted to metres: main tank route of the southern team ends at [377,238]"
+ },
+ "avg_greece:422,-149:flank": {
+  "verdict": "real",
+  "why": "Author's marked map in forum thread 214840, converted to metres: main tank route of the northern team ends at [431,-158]"
+ },
+ "avg_greece:229,-229:ambush": {
+  "verdict": "real",
+  "why": "0:27 tank at [229,-257] by the large rock; guide says enemies cross side-on and to check behind"
+ },
+ "avg_greece:-222,-108:flank": {
+  "verdict": "fix",
+  "why": "Wrong side of the A to B line. At 5:33 the tank sits at [-196,97], north of it, and at 5:46 at [-252,97]; blue spawns south",
+  "at": [
+   -200,
+   97
+  ],
+  "side": 1,
+  "looks": [
+   0,
+   0
+  ],
+  "title": "Big rocks between A and B",
+  "note": "A push spot for the southern team. From these rocks you shoot into B and catch anyone heading for A. Clear the rocks before you drive over, the way in is the risky part."
+ },
+ "avg_syria:658,-353:overwatch": {
+  "verdict": "real",
+  "why": "0:42 tank stopped at [650,-354], both roads to B and C marked on screen"
+ },
+ "avg_syria:775,-1064:brawl": {
+  "verdict": "real",
+  "why": "3:24 tank at [759,-1082] pulling up to C, blue spawns west; guide says take this place and do not go near the building in front without B"
+ },
+ "avg_syria:1067,-1042:spawn-watch": {
+  "verdict": "real",
+  "why": "3:59 tank at [1020,-1058] rolling east past C, at 4:05 stopped a bit further on, firing north-east with C already won"
+ },
+ "avg_syria:473,-1085:overwatch": {
+  "verdict": "real",
+  "why": "4:56 tank at [468,-1089] behind the rocks; guide says fall back here or play a slow tank here"
+ },
+ "avg_syria:1429,-343:overwatch": {
+  "verdict": "open",
+  "why": "The guide text fits the note but names no square, and the frame did not load before YouTube asked for a sign-in"
+ },
+ "avg_syria:902,-1080:brawl": {
+  "verdict": "real",
+  "why": "8:42 tank at [908,-1071] at the destroyed building, blue spawns east; guide says watch left and the right side towards C"
+ },
+ "avg_syria:653,-1011:overwatch": {
+  "verdict": "open",
+  "why": "The guide text fits the note but names no square, and the frame did not load before YouTube asked for a sign-in"
+ },
+ "avg_syria:589,-8:spawn-watch": {
+  "verdict": "real",
+  "why": "Guide text 10:58 to 11:26: get past A3 to the rocks and shoot tanks on their own spawn; at 11:11 the tank is at [683,58] driving there. The final stop itself was not seen on the map"
+ },
+ "avg_syria:715,55:spawn-watch": {
+  "verdict": "real",
+  "why": "11:11 tank at [683,58] driving round the fuel tanks on the way to the north-west rocks"
+ },
+ "avg_syria:300,-781:overwatch": {
+  "verdict": "real",
+  "why": "0:17 tank at [297,-776] firing down the street, range 932 m; guide says leave after a kill or two"
+ },
+ "avg_syria:530,-436:overwatch": {
+  "verdict": "real",
+  "why": "Forum post 135167/18 names the rocks between A and B, either side; the map shows rock ridges here"
+ },
+ "avg_syria:967,-443:overwatch": {
+  "verdict": "real",
+  "why": "Forum post 135167/18 names the rocks between A and B, either side; the map shows rock ridges here"
+ },
+ "avg_syria:694,-758:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_syria:1016,-809:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_netherlands~big:97,86:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_netherlands~big:-55,216:overwatch": {
+  "verdict": "real",
+  "why": "0:12 tank at [-52,214], blue spawns north, looking down the canal side towards B"
+ },
+ "avg_netherlands~big:-52,55:ambush": {
+  "verdict": "real",
+  "why": "1:12 to 1:20 tank at [-52,68] beside the fuel tanks, kill on screen"
+ },
+ "avg_netherlands~big:317,-32:spawn-watch": {
+  "verdict": "real",
+  "why": "2:25 tank at [318,-29] by the road from the eastern spawn"
+ },
+ "avg_netherlands~big:-398,-8:ambush": {
+  "verdict": "real",
+  "why": "5:27 tank at [-397,-6], kill on screen"
+ },
+ "avg_netherlands~big:435,385:flank": {
+  "verdict": "real",
+  "why": "9:46 tank at [438,375], blue spawns south, kill on screen"
+ },
+ "avg_netherlands~big:452,165:overwatch": {
+  "verdict": "real",
+  "why": "10:38 tank at [445,228] falling back to C6; guide says support C from there"
+ },
+ "avg_netherlands~big:44,700:spawn-watch": {
+  "verdict": "real",
+  "why": "11:03 tank at about [34,723], enemy spawn level with it to the west"
+ },
+ "avg_netherlands~big:-600,-185:overwatch": {
+  "verdict": "real",
+  "why": "11:37 tank at [-554,-167] by the mall, watching the archway and the roads to A"
+ },
+ "avg_netherlands~big:212,-730:flank": {
+  "verdict": "real",
+  "why": "5:17 to 5:57 tank drives the canal and climbs out at about [220,-740]; guide says it hits tanks from the eastern spawn"
+ },
+ "avg_netherlands~small:-950,-50:flank": {
+  "verdict": "real",
+  "why": "Steam thread, 2024-04-20: the open field on the left is the flank and one player snipes from the fields"
+ },
+ "avg_netherlands~small:-163,-482:brawl": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_netherlands~small:-467,102:brawl": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_rheinland:3540,2108:ambush": {
+  "verdict": "real",
+  "why": "0:20 tank at [3545,2107] firing into A, guide warns of the crater behind"
+ },
+ "avg_rheinland:3398,1940:spawn-watch": {
+  "verdict": "real",
+  "why": "Guide text 2:59 to 3:23: push on to E3 when winning and shoot tanks leaving the enemy spawn. The point lies in E3. The frame itself did not load"
+ },
+ "avg_rheinland:3230,2231:overwatch": {
+  "verdict": "fix",
+  "why": "3:38 tank stands at [3272,2154] in D2, west of A; the spot was about 85 m too far north",
+  "at": [
+   3272,
+   2154
+  ],
+  "title": "Ruined corner west of A",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=f6S_Rcv-UaU&t=215s",
+   "site": "YouTube",
+   "date": "2026-05-18"
+  }
+ },
+ "avg_rheinland:3298,1970:hull-down": {
+  "verdict": "real",
+  "why": "6:55 tank at [3300,1972] behind the rubble, hit on screen"
+ },
+ "avg_rheinland:3227,2127:spawn-watch": {
+  "verdict": "real",
+  "why": "8:32 tank at [3216,2140], guide says move up here when winning to cut off the spawn"
+ },
+ "avg_rheinland:3448,2135:brawl": {
+  "verdict": "fix",
+  "why": "The point is the middle of A. The blog map circles the corners on the south edge of A for the southern team",
+  "at": [
+   3430,
+   2079
+  ],
+  "side": 1,
+  "looks": [
+   3440,
+   2182
+  ],
+  "title": "South corners of A"
+ },
+ "avg_rheinland:3620,2060:overwatch": {
+  "verdict": "real",
+  "why": "Blog map circles these central blocks for both teams; text says they cover A and the road between B and C"
+ },
+ "avg_rheinland:4055,1950:ambush": {
+  "verdict": "drop",
+  "why": "The blog only says the far right road has several ambush corners; it names no place, and nothing seen puts a tank at this point"
+ },
+ "avg_rheinland_snow:3529,1771:brawl": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_rheinland_snow:3469,2121:brawl": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_soviet_suburban:1333,1847:spawn-watch": {
+  "verdict": "real",
+  "why": "4:07 tank at [1334,1865] shooting at the spawn exits"
+ },
+ "avg_soviet_suburban:1280,1523:spawn-watch": {
+  "verdict": "real",
+  "why": "6:10 to 6:20 tank at [1277,1542], full view of the enemy spawn"
+ },
+ "avg_soviet_suburban:2212,1844:ambush": {
+  "verdict": "real",
+  "why": "7:58 tank at [2219,1855], covers two streets"
+ },
+ "avg_soviet_suburban:1324,1968:hull-down": {
+  "verdict": "real",
+  "why": "11:24 tank at [1327,1973] shooting at A"
+ },
+ "avg_soviet_suburban:1361,2417:spawn-watch": {
+  "verdict": "real",
+  "why": "13:48 tank at [1363,2424], three kills, warns about the hill to the east"
+ },
+ "avg_soviet_suburban:1589,1978:ambush": {
+  "verdict": "real",
+  "why": "15:05 tank at [1592,1986], light tank scouting A"
+ },
+ "avg_soviet_suburban:1297,2235:hull-down": {
+  "verdict": "real",
+  "why": "0:22 tank at [1298,2252], blue spawns north"
+ },
+ "avg_soviet_suburban_snow:1650,1967:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_soviet_suburban_snow:2580,1732:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_vlaanderen:1600,605:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_vlaanderen:1591,761:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_vlaanderen:461,1298:overwatch": {
+  "verdict": "real",
+  "why": "Forum picture in post 41481/62 marks the fields north of A as the northern team firing on A"
+ },
+ "avg_vlaanderen:200,1050:flank": {
+  "verdict": "real",
+  "why": "Forum post 41481/104: sneak to the north spawn along the west hills by the destroyed blimp"
+ },
+ "avg_vlaanderen:1022,810:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_vlaanderen:690,841:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_vlaanderen:1222,1010:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_vlaanderen:1022,1010:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_vlaanderen:767,767:overwatch": {
+  "verdict": "fix",
+  "why": "0:10 tank on the hill at [743,733], shooting, but it is the southern team that takes it (blue spawns south)",
+  "side": 1,
+  "looks": [
+   1512,
+   1025
+  ]
+ },
+ "avg_abandoned_factory:2376,1928:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_abandoned_factory:2620,1908:spawn-watch": {
+  "verdict": "fix",
+  "why": "Forum arrows start at [2620,1912], but the south-east exit is side 1's own spawn",
+  "note": "Drive out past A to the last yard on the east side and watch the north-east spawn exit. Tanks leaving it can shoot back, and the crowd fighting for A is just behind you."
+ },
+ "avg_abandoned_factory:2015,2080:overwatch": {
+  "verdict": "real",
+  "why": "Forum arrow starts at [2017,2078] and points at the north-east spawn"
+ },
+ "avg_abandoned_factory:1570,1939:flank": {
+  "verdict": "real",
+  "why": "Forum posts 210866/12 and /15: player drives down the 1 line past C and shoots the other spawn"
+ },
+ "avg_abandoned_factory:1911,1939:brawl": {
+  "verdict": "fix",
+  "why": "2:22 tank at [1881,1970] facing south, blue spawns north. C on the right and B on the left is only true for side 2",
+  "side": 2,
+  "looks": [
+   1872,
+   1440
+  ],
+  "source": {
+   "url": "https://www.youtube.com/watch?v=IydalTnbh18&t=140s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2025-03-16"
+  }
+ },
+ "avg_abandoned_factory:1740,2110:ambush": {
+  "verdict": "fix",
+  "why": "4:52 tank stands at [1650,2136], blue spawn north; the spot was about 95 m too far east",
+  "at": [
+   1650,
+   2136
+  ],
+  "side": 2,
+  "looks": [
+   1687,
+   1939
+  ]
+ },
+ "avg_abandoned_factory:1740,2282:flank": {
+  "verdict": "fix",
+  "why": "9:57 tank stands at [1538,2258] by the coal heap on the outer road, blue spawns south; the spot was 200 m too far east",
+  "at": [
+   1538,
+   2258
+  ],
+  "side": 1,
+  "looks": [
+   1880,
+   2448
+  ],
+  "title": "Coal heaps on the west edge",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=IydalTnbh18&t=590s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2025-03-16"
+  }
+ },
+ "avg_karelia_forest_a:5115,-905:hull-down": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_karelia_forest_a:4733,-820:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_karelia_forest_a:4750,-1040:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_karelia_forest_a:4700,-1155:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_karelia_forest_a:4965,-1044:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_karelia_forest_a:4660,-1010:flank": {
+  "verdict": "open",
+  "why": "The old wiki asks for a login (401), so the text could not be read"
+ },
+ "avg_karelia_forest_a:5311,-892:spawn-watch": {
+  "verdict": "fix",
+  "why": "Place is right (top row of E6 on the post's own grid), but the blue team in the post's picture starts north, so this is for side 1 looking at the north-east spawn",
+  "side": 1,
+  "looks": [
+   5695,
+   -779
+  ],
+  "title": "Top edge of centre hill",
+  "note": "From the top edge of the centre hill you can shoot into the north-east spawn. Tanks climbing to the point come up close behind you.",
+  "source": {
+   "url": "https://forum.warthunder.com/t/karelia-map-is-broken-entirely/327572",
+   "site": "War Thunder forum",
+   "date": "2026-05-21"
+  }
+ },
+ "avg_tunisia_desert~big:2134,1937:spawn-watch": {
+  "verdict": "real",
+  "why": "Forum post 135167/18 says B on the large Tunisia map lets you watch the spawns"
+ },
+ "avg_tunisia_desert~big:2021,1629:flank": {
+  "verdict": "drop",
+  "why": "The video is the small battle; it shows nothing about the large one"
+ },
+ "avg_tunisia_desert~small:2162,1621:hull-down": {
+  "verdict": "real",
+  "why": "0:22 to 0:45 tank at [2167,1636], first kill of the match, says 5 degrees of depression is enough"
+ },
+ "avg_tunisia_desert~small:2021,1629:flank": {
+  "verdict": "real",
+  "why": "2:20 tank at [2068,1627] moving left to the rocks in F1, enemies behind the northern rocks"
+ },
+ "avg_tunisia_desert~small:2035,2271:spawn-watch": {
+  "verdict": "fix",
+  "why": "4:35 tank is behind a rock at [1936,2257], 100 m further west",
+  "at": [
+   1936,
+   2257
+  ]
+ },
+ "avg_tunisia_desert~small:2703,2117:ambush": {
+  "verdict": "drop",
+  "why": "The post only says to stay around the open area at B; the point is the bare middle of the cap"
+ },
+ "avg_breslau:-154,-310:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_breslau:259,-305:ambush": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_breslau:566,-390:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_breslau:-234,122:spawn-watch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_breslau:-390,-80:ambush": {
+  "verdict": "real",
+  "why": "Forum post 135167/18: roads on the south-west side, stop early and wait for flankers"
+ },
+ "avg_port_novorossiysk~big:1245,946:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_port_novorossiysk~big:1050,760:brawl": {
+  "verdict": "real",
+  "why": "Forum post 135167/18 describes this place in words that match the map"
+ },
+ "avg_port_novorossiysk~small:1340,2480:ambush": {
+  "verdict": "real",
+  "why": "Forum post 135167/18 describes this place in words that match the map"
+ },
+ "avg_port_novorossiysk~small:1679,2338:overwatch": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_port_novorossiysk~small:1216,1906:overwatch": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_falklands:2427,3447:hull-down": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_falklands:1757,3202:overwatch": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_falklands:2682,2492:hull-down": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_falklands:2422,2592:overwatch": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_sweden:-46,192:overwatch": {
+  "verdict": "real",
+  "why": "8:54 tank at [-43,197], kill down the long street, warns about the two side alleys"
+ },
+ "avg_sweden:540,-498:spawn-watch": {
+  "verdict": "real",
+  "why": "1:51 tank at [548,-497] by the shore, view of the enemy spawn exit"
+ },
+ "avg_sweden:-650,100:flank": {
+  "verdict": "real",
+  "why": "Forum post 70470/227: always goes round A from outside, to the north, with a heavy tank"
+ },
+ "avg_sweden:159,-192:brawl": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_nuclear_incident:1785,1985:overwatch": {
+  "verdict": "real",
+  "why": "Forum post 135167/18: buildings between A and B, long line down the central road"
+ },
+ "avg_nuclear_incident:2015,1521:hull-down": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_nuclear_incident:2023,2393:overwatch": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_ireland:1013,1265:overwatch": {
+  "verdict": "open",
+  "why": "YouTube asked for a sign-in to prove we are no bot (2026-12-26), so the video could not be checked"
+ },
+ "avg_ireland:1059,1466:ambush": {
+  "verdict": "open",
+  "why": "No source. YouTube asked for a sign-in (2026-12-26), so no match video could be looked for"
+ },
+ "avg_snow_alps:1069,1329:flank": {
+  "verdict": "real",
+  "why": "Forum post 8139/68: north team sneaks through B4 and B5 to C, eastern spawn open from B4"
+ },
+ "avg_snow_alps:1027,1032:ambush": {
+  "verdict": "drop",
+  "why": "The point is 8 m from the middle of B, so it is no ambush north-east of B; no source either"
+ },
+ "avg_ardennes~big:1333,2372:hull-down": {
+  "verdict": "real",
+  "why": "Video 2:35 and 6:15: tank with own spawn in the north-east sits at 1322-1357,2366 for minutes, 7 kills, and says you shoot at the enemy spawn from here."
+ },
+ "avg_ardennes~big:1290,2245:overwatch": {
+  "verdict": "fix",
+  "why": "Video 9:30 and 11:30: the tank stops a bit higher, at about 1322-1345,2290, and says enemies rush to B in front of it.",
+  "at": [
+   1332,
+   2290
+  ]
+ },
+ "avg_ardennes~big:1444,2824:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 12:20, autumn map: tank stands at about 1425,2830 and he calls it the safer place to shoot tanks leaving their spawn."
+ },
+ "avg_ardennes~small:1113,2905:flank": {
+  "verdict": "real",
+  "why": "Checked on the map picture only: open field behind the houses north-west of C, reached round the west side of the town from the blue spawn. Note and side make sense."
+ },
+ "avg_ardennes~small:1410,1925:overwatch": {
+  "verdict": "real",
+  "why": "Video 1:08: tank with the south-west spawn stands at 1433,1919; he says to stop here and watch the buildings ahead."
+ },
+ "avg_ardennes~small:905,2115:ambush": {
+  "verdict": "real",
+  "why": "Video 3:06: tank stands at 909,2135 looking north-east; he says stay 10 to 15 seconds to catch tanks crossing, then move on."
+ },
+ "avg_ardennes~small:1114,1932:overwatch": {
+  "verdict": "real",
+  "why": "Video 4:08: tank stands at 1137,1950 in a match; he calls it the main spot for the first phase."
+ },
+ "avg_ardennes~small:1712,2602:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 5:57 and 6:14: tank stands at 1711,2610 with kills on screen; he says you see their spawn and helicopters find you easily."
+ },
+ "avg_ardennes~small:800,1900:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 10:37: tank with the north-east spawn is at 835,1864; he says from G3 you see the enemy spawn exit."
+ },
+ "avg_ardennes~small:650,2560:flank": {
+  "verdict": "real",
+  "why": "Forum post 18 says it plainly: on the city version, flank round the field on the west side. No exact spot given, so keep the wide precision."
+ },
+ "avg_ardennes_snow~big:1479,1727:flank": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_ardennes_snow~big:1327,2360:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 2:35, snow map: tank stands at 1322,2366 with its gun on the south-west spawn; he says you shoot their spawn from here."
+ },
+ "avg_ardennes_snow~big:572,2469:flank": {
+  "verdict": "fix",
+  "why": "Video 5:40 and 6:02: side right, but his tank stands on the far west edge, about 90 m from the mark, and he gets there along row A at the top, not through the town.",
+  "at": [
+   510,
+   2400
+  ],
+  "note": "Drive west along the top of the map from your spawn, then stop at the far west edge. You see the roads the enemy uses, and few people look here in low and mid tier."
+ },
+ "avg_ardennes_snow~big:1254,2137:overwatch": {
+  "verdict": "fix",
+  "why": "Video 10:00 he is still driving here. He stops at 9:30 and 11:30 (snow map) at about 1322-1345,2290, on the south side of the hill.",
+  "at": [
+   1332,
+   2290
+  ],
+  "title": "Low side of the middle hill",
+  "note": "Stop below the top of the hill and look north-east. You hit tanks on their way to B and to the hill by C. Check the town on your left.",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=xxAPMb7gIW0&t=569s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2025-05-22"
+  }
+ },
+ "avg_ardennes_snow~big:1439,2808:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 12:20: tank stands at about 1425,2830; he calls it the safer of two places to shoot tanks leaving the north-east spawn."
+ },
+ "avg_ardennes_snow~big:1682,2834:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 12:56, snow map: tank stands at about 1717,2857 looking at the enemy spawn; he says only do this late in the match and with good gun depression."
+ },
+ "avg_normandy~big:2070,2376:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_normandy~big:2006,2738:overwatch": {
+  "verdict": "real",
+  "why": "Forum post with map pictures: the church is circled at about 2017,2739, and he says the right side team spawn camps the upper left spawn from it."
+ },
+ "avg_normandy~big:2400,2150:flank": {
+  "verdict": "fix",
+  "why": "Forum post 18: a large dip east of B and A, for the east spawn. The terrain is lowest a bit further north, about 2400,2290 (49 m against 60 m at B).",
+  "at": [
+   2400,
+   2290
+  ]
+ },
+ "avg_normandy~big:2190,1340:hull-down": {
+  "verdict": "real",
+  "why": "Japanese wiki, read today: just east of the southern point a slightly sunken road runs, the eastern team jumps in there to hide and shoot at the houses. The map shows that road here."
+ },
+ "avg_normandy~big:1230,2890:spawn-watch": {
+  "verdict": "real",
+  "why": "Forum post names square A1 by the upper left spawn, on high ground above it; two more players in the thread confirm it, one in June 2026."
+ },
+ "avg_normandy~big:2802,2838:overwatch": {
+  "verdict": "fix",
+  "why": "Video 0:50: tank with the east spawn stands further north, at 2778,2910, looking west. The spot had no side.",
+  "at": [
+   2778,
+   2905
+  ],
+  "side": 1,
+  "looks": [
+   1880,
+   2840
+  ],
+  "title": "North-east corner, A7",
+  "note": "A strong place to start, close to your spawn. Look west along the north edge and at the buildings by A, and stop tanks that try to go round. The building on B can see you.",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=TIE4VsoYEyw&t=25s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2026-07-02"
+  }
+ },
+ "avg_normandy~big:2030,2838:spawn-watch": {
+  "verdict": "fix",
+  "why": "Video 5:45: tank from the east side stands at about 1928,2870 behind the hill in A4, in view of the enemy spawn exit. The spot had no side.",
+  "at": [
+   1928,
+   2870
+  ],
+  "side": 1,
+  "looks": [
+   1489,
+   2893
+  ],
+  "note": "Go here when your team is ahead. The hill is your cover and you see tanks leave the north-west spawn. Stop on the hill in A6 first and check the minimap.",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=TIE4VsoYEyw&t=320s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2026-07-02"
+  }
+ },
+ "avg_normandy~big:1516,2066:ambush": {
+  "verdict": "fix",
+  "why": "Video 12:15: tank from the west side stands at 1474,2142 looking east at the center. The spot had no side.",
+  "at": [
+   1474,
+   2142
+  ],
+  "side": 2,
+  "looks": [
+   2044,
+   2053
+  ],
+  "source": {
+   "url": "https://www.youtube.com/watch?v=TIE4VsoYEyw&t=716s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2026-07-02"
+  }
+ },
+ "avg_normandy~small:2265,3180:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_normandy~small:2040,2745:overwatch": {
+  "verdict": "real",
+  "why": "Video 3:04: his tank stands about 30 m from here by the ruined church, blue spawn in the east."
+ },
+ "avg_normandy~small:2492,3566:hull-down": {
+  "verdict": "real",
+  "why": "Video 4:48: his tank stands here and guards the beach; he names the wall as the only danger."
+ },
+ "avg_normandy~small:2227,3532:brawl": {
+  "verdict": "real",
+  "why": "Video 7:00: his tank stands behind this building and covers the centre and the beach."
+ },
+ "avg_normandy~small:1975,2799:overwatch": {
+  "verdict": "real",
+  "why": "Video 12:02: his tank stands here, own spawn in the west."
+ },
+ "avg_normandy~small:2014,3285:ambush": {
+  "verdict": "real",
+  "why": "Video 13:45: his tank stands about 30 m from here, own spawn in the west."
+ },
+ "avg_normandy~small:2340,2700:overwatch": {
+  "verdict": "real",
+  "why": "Video 1:36: his tank stands about 20 m from here, blue spawn in the east, watching the exits of the left enemy spawn."
+ },
+ "avg_eastern_europe~big:2804,2352:overwatch": {
+  "verdict": "real",
+  "why": "Forum post 18 names the windmills between the spawns on the right side, reachable by either team, with a view over much of the map. The map shows that small group of buildings here."
+ },
+ "avg_eastern_europe~big:1196,2040:hull-down": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_eastern_europe~big:1748,2128:ambush": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_eastern_europe~small-1:2003,1767:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_eastern_europe~small-1:2134,1647:ambush": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_eastern_europe~small-1:2068,2080:overwatch": {
+  "verdict": "real",
+  "why": "Video 1:50: tank with the north-east spawn stands at 2063,2086 in a match and he says to hold it against the short way to B."
+ },
+ "avg_eastern_europe~small-1:1931,1918:overwatch": {
+  "verdict": "fix",
+  "why": "Video 3:03: tank stands at 1919,1920. The place is right, but he says it is for the far bank, and that the ground hides you from the upper west spawn. The note said the opposite.",
+  "note": "Move up here when nothing comes at your flank. You see the far bank from an angle few people check, and the ground hides you from the upper west spawn.",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=iSDn3vim0V0&t=170s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2025-04-09"
+  }
+ },
+ "avg_eastern_europe~small-1:1555,2140:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 5:25: tank stands at 1564,2109 in a match, gun to the south; he says you see half the map and both enemy spawns."
+ },
+ "avg_eastern_europe~small-1:1856,1290:hull-down": {
+  "verdict": "real",
+  "why": "Video 8:10: tank with the west spawn stands at 1858,1313, blue team, and he says you can hold it all match."
+ },
+ "avg_eastern_europe~small-1:2449,1221:spawn-watch": {
+  "verdict": "fix",
+  "why": "Video 10:28: he stands a bit further north-east, at 2490,1290, and shoots at the roads out of the lower east spawn.",
+  "at": [
+   2490,
+   1290
+  ],
+  "source": {
+   "url": "https://www.youtube.com/watch?v=iSDn3vim0V0&t=619s",
+   "site": "YouTube, Wait For Me!",
+   "date": "2025-04-09"
+  }
+ },
+ "avg_eastern_europe~small-1:2050,2000:spawn-watch": {
+  "verdict": "real",
+  "why": "Forum post 32: you can shoot the enemy spawn from barely halfway north of B. This is 170 m north of B on the way to the north-east spawn."
+ },
+ "avg_eastern_europe~small-2:2528,1205:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_eastern_europe~small-2:1904,1301:overwatch": {
+  "verdict": "real",
+  "why": "Video iSDn3vim0V0 at 8:10: a tank from the west spawn fights at 1858,1313, 47 m from here, and he says you can hold it all match. That match was on the other small version, but the ground is the same."
+ },
+ "avg_mozdok~big:2313,3014:spawn-watch": {
+  "verdict": "drop",
+  "why": "The post and its map picture show the small layout only. On the big one there is no point here, and the spawns are elsewhere."
+ },
+ "avg_mozdok~big:538,2672:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_mozdok~big:2602,3328:hull-down": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_mozdok~big:2466,2824:hull-down": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_mozdok~small:1856,3228:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_mozdok~small:1812,3115:hull-down": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_mozdok~small:1890,3300:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_mozdok~small:2016,3002:hull-down": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_mozdok~small:1996,2343:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_mozdok~small:1811,3178:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_mozdok~small:1808,3582:flank": {
+  "verdict": "real",
+  "why": "Checked on the map picture only: just south of the road along the north edge, reached from the red north-east spawn, with a clear view south. Inside the border. Note and side make sense."
+ },
+ "avg_mozdok~small:2313,3014:spawn-watch": {
+  "verdict": "real",
+  "why": "Forum post 609 with a map picture: the top team can watch the enemy spawn from the eastern point (named A in the older layout), 'very common'."
+ },
+ "avg_northern_valley~big:343,-978:overwatch": {
+  "verdict": "real",
+  "why": "Video 1:34: tank on this rocky ridge, own team in the east. The player bar hid the arrow, but the distances on screen to both points (1.07 and 0.68 km) fit this place. At that moment he looks north-west."
+ },
+ "avg_northern_valley~big:-111,-918:ambush": {
+  "verdict": "real",
+  "why": "Video 2:54: his tank stands about 25 m from here, own spawn (green) in the east."
+ },
+ "avg_northern_valley~big:-181,-592:overwatch": {
+  "verdict": "real",
+  "why": "Video 1:18: his tank stands here looking southeast to C, own spawn in the west. The link opens a few seconds early, still in the hangar."
+ },
+ "avg_northern_valley~big:-144,-969:hull-down": {
+  "verdict": "open",
+  "why": "Half checked: the captions at 0:33 to 1:12 describe holding a hill to stop the first wave to C, but his minimap was hidden at 0:53, and YouTube blocked this browser before a second look at the place and side."
+ },
+ "avg_northern_valley~big:-23,-1041:overwatch": {
+  "verdict": "real",
+  "why": "Video 5:01: his tank stands here behind the large vehicle, looking at the road to C. Own spawn in the west."
+ },
+ "avg_northern_valley~big:462,-951:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 5:55: his tank stands on this hill and says you see tanks that just left their spawn."
+ },
+ "avg_northern_valley~big:-396,-996:overwatch": {
+  "verdict": "real",
+  "why": "Video 11:46: his tank stands here, own spawn in the east; he says tanks often do not look this way."
+ },
+ "avg_northern_valley~big:-539,-1023:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 12:16: his tank stands here; he only goes there when his team dominates."
+ },
+ "avg_northern_valley~big:-16,-1201:flank": {
+  "verdict": "real",
+  "why": "Forum post says to flank round the massive excavator and use the mounds of dirt there. The map picture shows the big machine at C with heaps all round it. The mark sits on the machine itself, so only the area is right. No side named."
+ },
+ "avg_northern_valley~small:-33,268:brawl": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_africa_desert~big:2285,2300:hull-down": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_africa_desert~big:1273,1327:hull-down": {
+  "verdict": "fix",
+  "why": "Forum post 9: the marker sat on the point itself. The post's own map picture (big version, blue team in the north-west) shows his tank on the dunes north-west of A, at about 956,1602, looking at A; he says Leopards excel around A.",
+  "at": [
+   956,
+   1602
+  ],
+  "side": 1,
+  "looks": [
+   1286,
+   1327
+  ],
+  "title": "Dunes north-west of A",
+  "note": "Leopards and other tanks that can lower the gun far do great here. Stay behind the crest, show only the turret and look down at A. A T-72 or T-80 has to show too much."
+ },
+ "avg_africa_desert~small:860,890:ambush": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_africa_desert~small:1083,950:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_africa_desert~small:1400,780:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_africa_desert~small:1515,740:hull-down": {
+  "verdict": "real",
+  "why": "Video 3:30: tank with the south-east spawn stands at 1521,751 in a match; 9 kills from this hill, he calls it dominant."
+ },
+ "avg_africa_desert~small:570,1555:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 7:45: tank stands at 542,1555, blue holds A, and he shoots tanks coming out of the northern spawn."
+ },
+ "avg_africa_desert~small:757,468:flank": {
+  "verdict": "real",
+  "why": "Video 10:04: tank with the north spawn stands at 757,472 in a match and calls it a flank the enemy almost never counters."
+ },
+ "avg_africa_desert~small:815,1030:ambush": {
+  "verdict": "real",
+  "why": "Video 12:46: tank with the north spawn stands at 812,1022 looking at B; he says low Soviet tanks do well here and that you get scouted."
+ },
+ "avg_vietnam_hills~big:-289,-1272:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 9:22: green arrow on his map ends at about -288,-1268 and his tank stands there; he says you can shoot the left-hand spawn from it."
+ },
+ "avg_vietnam_hills~big:623,-1062:hull-down": {
+  "verdict": "real",
+  "why": "Video 10:00: arrow at about 636,-1087 on the big version; he says it dominates everything between B and C."
+ },
+ "avg_vietnam_hills~big:140,-770:ambush": {
+  "verdict": "real",
+  "why": "Video 11:12: arrow at about 100,-710, within the stated 70 m; he says you sit in the rock pockets between B and C as the right-hand team."
+ },
+ "avg_vietnam_hills~big:-281,298:overwatch": {
+  "verdict": "real",
+  "why": "Video 11:52: arrow at about -251,291; he names it for the left-hand spawn, against tanks going round behind A."
+ },
+ "avg_vietnam_hills~big:4,518:overwatch": {
+  "verdict": "real",
+  "why": "Video 12:22: arrow at about 50,545 on the temple ruins in the far north; he says it watches the way behind A and the hill."
+ },
+ "avg_vietnam_hills~big:735,-1435:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 10:38: arrow at about 763,-1467; he says you look over the water into the south-east spawn and can clear anti air."
+ },
+ "avg_vietnam_hills~small:329,-1032:brawl": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_vietnam_hills~small:149,-282:ambush": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_vietnam_hills~small:99,-907:brawl": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_northern_india~version-1:-1926,-2880:spawn-watch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_northern_india~version-1:-1070,-2100:overwatch": {
+  "verdict": "fix",
+  "why": "The video tells the south team not to rush C. The forum post does describe this spot: near C above the railway, it locks down the north spawns while you stay hidden. Its picture shows C on the eastern hill.",
+  "source": {
+   "url": "https://forum.warthunder.com/t/fix-pradesh/300429/7",
+   "site": "War Thunder forum",
+   "date": "2026-01-14"
+  }
+ },
+ "avg_northern_india~version-1:-1044,-1972:overwatch": {
+  "verdict": "real",
+  "why": "Forum post 7 describes it: near C above the railway, and from the north team you cover the dam and the south team's rail path."
+ },
+ "avg_northern_india~version-1:-2188,-1108:overwatch": {
+  "verdict": "real",
+  "why": "Forum post names strong north sniping spots at B3/4 and B5/6. This mark lies in B3 next to B4 and has a clear line to the bowl. The post does not say which version."
+ },
+ "avg_northern_india~version-1:-2232,-2624:overwatch": {
+  "verdict": "real",
+  "why": "Forum post says the south only has F3/4 and that it is easily suppressed. The mark lies on the top edge of F3 with a clear line to the north sniping spot. The post does not say which version."
+ },
+ "avg_northern_india~version-2:-2188,-1108:overwatch": {
+  "verdict": "real",
+  "why": "Forum post names strong north sniping spots at B3/4 and B5/6. This mark lies in B3 next to B4 and has a clear line to the bowl. The post does not say which version. In this version it is only 180 m from the own spawn."
+ },
+ "avg_northern_india~version-2:-2232,-2624:overwatch": {
+  "verdict": "real",
+  "why": "Forum post says the south only has F3/4 and that it is easily suppressed. The mark lies on the top edge of F3 with a clear line to the north sniping spot. The post does not say which version."
+ },
+ "avg_northern_india~version-2:-2520,-2090:ambush": {
+  "verdict": "fix",
+  "why": "Video 3:14, on the version with these three points: he circles the low ground at about -2610,-1996, just east of A, and says it controls the way between A and B for both teams.",
+  "at": [
+   -2610,
+   -2000
+  ],
+  "source": {
+   "url": "https://www.youtube.com/watch?v=V1PVC7JJOvU&t=188s",
+   "site": "YouTube",
+   "date": "2023-06-30"
+  }
+ },
+ "avg_israel:1013,1952:ambush": {
+  "verdict": "real",
+  "why": "Video 1:10: his tank stands at this corner (about 1009,1954), own spawn in the south. He says few people check it."
+ },
+ "avg_israel:1089,2327:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 4:35: his tank stands on these rocks, tells you to break the fence and watches the spawn exits."
+ },
+ "avg_israel:1232,2084:overwatch": {
+  "verdict": "real",
+  "why": "Video 5:55: his tank stands within 25 m of here, still covering the spawn exits, with less cover."
+ },
+ "avg_israel:2429,2285:overwatch": {
+  "verdict": "real",
+  "why": "Video 7:30: his tank stops about 50 m from here and checks the beach before pushing. Own spawn in the north."
+ },
+ "avg_israel:2394,1196:spawn-watch": {
+  "verdict": "real",
+  "why": "Video 9:22 to 9:46: he describes this last stop, waiting for tanks to come out of the spawn. The Subscribe button covers his arrow, so the exact metre is not confirmed."
+ },
+ "avg_israel:2415,1608:overwatch": {
+  "verdict": "fix",
+  "why": "Video 8:41: his tank stands exactly here, side right. But he calls it a short, optional stop to hit snipers on the bridge, only for tanks with good gun depression.",
+  "note": "A quick stop on the way down the beach. You can hit snipers on the bridge, but only if your gun dips well, and don’t stay long."
+ },
+ "avg_israel:2065,1934:flank": {
+  "verdict": "real",
+  "why": "Forum post 18 names the park between B and C (Sun City), for looking onto both points or flanking them. The walled park on the map is here."
+ },
+ "avg_finland:1344,973:ambush": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_finland:1224,1044:overwatch": {
+  "verdict": "fix",
+  "why": "Video 4:08: circle at about 1229,1048 for the south team, called the best place on the map. But 12% of the team goes there, so 'few players go up here' is wrong.",
+  "note": "You're high up with rocks for cover and can shoot at both B and C. Plenty of players know it, so expect company.",
+  "source": {
+   "url": "https://www.youtube.com/watch?v=acX1Lm7y9-w&t=239s",
+   "site": "YouTube",
+   "date": "2026-11-30"
+  }
+ },
+ "avg_finland:1174,882:flank": {
+  "verdict": "real",
+  "why": "Video 2:19: circle for the north team at about 1190,854, 300 m south-east of B; only 2% go there, best score of all places."
+ },
+ "avg_finland:1486,645:overwatch": {
+  "verdict": "real",
+  "why": "Video 3:24: circle for the south team at 1486,648, named a sniper position with many trees."
+ },
+ "avg_finland:1570,1487:overwatch": {
+  "verdict": "drop",
+  "why": "The old wiki page now asks for a login. A 2026 analysis of 150 matches (4:45) names this area, about 350 m north of C, as a place where north players should not stay: only about 250 points on average."
+ },
+ "avg_finland:1300,1100:flank": {
+  "verdict": "fix",
+  "why": "The old wiki page now asks for a login, so I could not read it. Forum post 18 names the same hill between B and C as a good place to cover both, and a 2026 map analysis (4:05) says the same.",
+  "source": {
+   "url": "https://forum.warthunder.com/t/how-to-find-a-good-postion/135167/18",
+   "site": "War Thunder forum",
+   "date": "2024-07-31"
+  }
+ },
+ "avg_volokolamsk~big:-1595,430:hull-down": {
+  "verdict": "drop",
+  "why": "The wiki text is about the small version. On the big one no point is within 1300 m, and it looks at a point that only exists on the small map."
+ },
+ "avg_volokolamsk~big:-270,1480:flank": {
+  "verdict": "real",
+  "why": "Archived wiki, read today: use the low ground north of Bolshoe Nikolskoe to flank tanks in the town. The terrain here is 57 m against 61-66 m in the town."
+ },
+ "avg_volokolamsk~big:973,-1456:hull-down": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_volokolamsk~small:-1595,430:hull-down": {
+  "verdict": "real",
+  "why": "Archived wiki, read today: the small hills round the cluster of four buildings in the middle of Zhdanovo give hull-down places. The map shows those buildings here."
+ },
+ "avg_volokolamsk~small:-1811,394:ambush": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_volokolamsk~small:-955,530:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_kursk_villages~big:1815,2649:hull-down": {
+  "verdict": "real",
+  "why": "Video 5:08: tank with the north-west spawn stands at 1831,2681 between the rails, looking at B; he calls it his favorite place on the map and says to watch the hills on the left."
+ },
+ "avg_kursk_villages~big:2646,2068:overwatch": {
+  "verdict": "real",
+  "why": "Video 10:52 to 11:20: he marks this road just north of the south spawn and says it hides the whole tank and covers the way to C and B. The mark sits here."
+ },
+ "avg_kursk_villages~big:1112,700:hull-down": {
+  "verdict": "fix",
+  "why": "Video 12:08 to 12:45: the place is a small set of trenches, not a dip in the fields. On his minimap at 12:42 the tank stands beside them at about 1390,915, some 350 m from the mark. Side right.",
+  "at": [
+   1390,
+   915
+  ],
+  "title": "Trenches south-east of A",
+  "note": "Old trenches hide most of your hull while you watch all of A and the left side of B. The drive there from the south spawn is wide open, so go early or not at all."
+ },
+ "avg_kursk_villages~big:3075,3144:flank": {
+  "verdict": "real",
+  "why": "Forum post 18 (Fire Arc): drive through the river in the north-east and flank. The river on the map runs through this place."
+ },
+ "avg_kursk_villages~small:2456,2109:spawn-watch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_berlin:2018,989:ambush": {
+  "verdict": "real",
+  "why": "Video 1:47 to 2:20: first key position on his map picture is these buildings, reached from the south spawn. He names the camping place next to it."
+ },
+ "avg_berlin:2117,1112:overwatch": {
+  "verdict": "real",
+  "why": "Video 2:25 to 2:45: second key position is point A, with side shots at C and at tanks that camp the south spawn."
+ },
+ "avg_berlin:2421,1143:overwatch": {
+  "verdict": "real",
+  "why": "Video 5:00 to 5:15 (south team) and 7:58 to 8:10 (north team): key position at B in the water, cover and side shots. Works for both sides, so no side is right."
+ },
+ "avg_berlin:2810,1062:flank": {
+  "verdict": "real",
+  "why": "Video 7:20 to 7:40: key position 2 behind the Reichstag on his map picture, reached from the north spawn along the river."
+ },
+ "avg_guadalcanal:1001,3114:overwatch": {
+  "verdict": "real",
+  "why": "Video 0:55: tank with the east spawns stands at 1002,3089 looking north over the beach at A."
+ },
+ "avg_guadalcanal:927,2986:overwatch": {
+  "verdict": "real",
+  "why": "Video 3:28: tank stands at 924,2976 looking south; he says you see part of C and the roads from the lower spawn."
+ },
+ "avg_guadalcanal:924,3073:overwatch": {
+  "verdict": "real",
+  "why": "Video 5:32: tank with the west spawns stands at 924,3046 looking at B. He adds that it needs good gun depression."
+ },
+ "avg_guadalcanal:912,2190:hull-down": {
+  "verdict": "real",
+  "why": "Forum post 281 names the raised ground at the southernmost tip, hull-down, for side shots on tanks pushing C. The terrain has a 12 m rise here with a view to C."
+ },
+ "avg_alaska_town:1727,1809:ambush": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could open the video."
+ },
+ "avg_alaska_town:1775,1978:overwatch": {
+  "verdict": "real",
+  "why": "Forum post 18: the area between the buildings between A and B has a great line down the middle road. This place is between A and B on that road."
+ },
+ "avg_alaska_town:2031,2393:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_stalingrad_factory:3200,2050:overwatch": {
+  "verdict": "open",
+  "why": "The old wiki page answers 401 and will not open, so I could not read what it says about the rail yard."
+ },
+ "avg_stalingrad_factory:3608,2515:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_stalingrad_factory:3040,1915:overwatch": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ },
+ "avg_red_desert:3000,2045:flank": {
+  "verdict": "real",
+  "why": "Forum post 18: he plays round the river on the east side. The river on the map runs through this place. It is only a general area."
+ },
+ "avg_red_desert:1196,2188:hull-down": {
+  "verdict": "open",
+  "why": "Not checked: YouTube blocked this browser with a bot check before I could look for gameplay here. Nobody has vouched for this spot yet."
+ }
+}

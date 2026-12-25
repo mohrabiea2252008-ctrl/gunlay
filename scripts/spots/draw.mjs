@@ -138,7 +138,7 @@ for (const [id, versions] of Object.entries(layouts)) {
       const caps = match.zones.length, name = `${caps} cap${caps > 1 ? 's' : ''}`, nth = (seen[name] = (seen[name] ?? 0) + 1), many = matches.filter((x) => x.zones.length === caps).length > 1
       const edge = [at([match.sw[0], match.ne[1]]), at([match.ne[0], match.sw[1]])], dim = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${PX}" height="${PX}"><path fill="#000" fill-opacity=".42" fill-rule="evenodd" d="M0 0H${PX}V${PX}H0ZM${edge[0].map(f1).join(' ')}H${f1(edge[1][0])}V${f1(edge[1][1])}H${f1(edge[0][0])}Z"/></svg>`)
       const roofs = await houses(m, sw, side)
-      const base = await picture.clone().extract({ left, top, width: px, height: px }).resize(PX, PX, { kernel: 'lanczos3' }).sharpen({ sigma: Math.min(Math.max(PX / px / 1.6, 0.6), 2.2) }).modulate({ brightness: LIFT[id] ?? 1.04, saturation: 1.08 }).toColourspace('srgb').png({ compressionLevel: 1 }).toBuffer()
+      const base = await picture.clone().extract({ left, top, width: px, height: px }).resize(PX, PX, { kernel: 'lanczos3' }).sharpen({ sigma: Math.min(Math.max(PX / px / 1.6, 0.6), 2.2) }).linear(LIFT[id] ?? 1.04, 0).modulate({ saturation: 1.08 }).toColourspace('srgb').png({ compressionLevel: 1 }).toBuffer()
       await sharp(base).composite([...(roofs ? [{ input: roofs }] : []), { input: dim }, { input: Buffer.from(drawing(`${id}${v.key}${n}`, match, list, at, k)) }]).jpeg({ quality: 84, mozjpeg: true }).toFile(`${folder}/${name}${many ? ` (${nth})` : ''}.jpg`)
       count++
     }
