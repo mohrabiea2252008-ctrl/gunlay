@@ -371,6 +371,12 @@ input[type='range']::-moz-range-thumb { width: 12px; height: 28px; border: 0; bo
 .plan { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: start; }
 .chapter .call { font-size: clamp(30px, 3.4vw, 48px); line-height: 1.08; }
 .plan .secondary { margin-top: 20px; }
+.chances { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 24px; align-items: end; }
+.chances p { display: grid; gap: 4px; font-size: 16px; line-height: 22px; color: var(--text-2); } .chances p + p { text-align: right; }
+.chances b { font-size: clamp(40px, 4.6vw, 64px); line-height: 1; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
+.chances i { position: relative; grid-column: 1 / -1; height: 12px; background: var(--hair); overflow: hidden; } .chances i::before, .chances i::after { content: ''; position: absolute; inset: 0; transition: transform 500ms var(--ease); }
+.chances i::before { background: oklch(0.86 0.07 235); transform: scaleX(var(--me)); transform-origin: left; } .chances i::after { background: oklch(0.72 0.17 35); transform: scaleX(var(--foe)); transform-origin: right; }
+.chances small { grid-column: 1 / -1; font-size: 14px; line-height: 20px; color: var(--text-2); }
 .zones tr[data-result='through'] td:nth-child(2) { color: var(--good); font-weight: 600; }
 .zones tr[data-result='no'] td:nth-child(2) { color: var(--accent); font-weight: 600; }
 
@@ -839,7 +845,6 @@ input[type='range']::-moz-range-thumb { width: 12px; height: 28px; border: 0; bo
 /* Duel */
 .versus { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 40px; }
 .versus > div > p { margin-bottom: 12px; color: var(--text-2); } .versus > div > p b { color: var(--text); font-weight: 600; }
-.reach-say { margin-top: -12px; font-size: 17px; line-height: 26px; color: var(--text-2); }
 .reach-bars { display: grid; grid-template-columns: minmax(96px, max-content) minmax(0, 1fr) 64px; gap: 8px 16px; align-items: center; margin-top: 24px; }
 .reach-bars > span, .reach-bars > label { font-size: 15px; color: var(--text-2); }
 .reach-bars > div { display: flex; gap: 2px; height: 28px; grid-column: 2 / -1; } .reach-bars > span, .reach-bars > label { grid-column: 1; }

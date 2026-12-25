@@ -8,7 +8,7 @@ import type { Answer, Ask } from '../sim/worker'
 import type { Vehicle } from '../types'
 import { Field, type Reel } from './Field'
 
-interface Props { me: Vehicle; foe: Vehicle; data: SimInput['data'] }
+interface Props { me: Vehicle; foe: Vehicle; data: SimInput['data']; /** All situations together, once every fight is counted. */ onOdds: (o: Pick<Odds, 'me' | 'foe' | 'none' | 'runs'> | null) => void }
 const RUNS = 100
 /** Fights looked through for a rare win, in parts, and how many of them make a good choice. */
 const DEEP = 1500, PART = 50, ENOUGH = 6
@@ -19,7 +19,7 @@ const ids = Object.keys(SCENARIOS) as ScenarioId[]
 const share = (o: Odds) => Math.round((o.me / o.runs) * 100)
 
 /** Two real vehicles fight it out in seven situations. The rules decide, so another fight can end another way. */
-export function Battle({ me, foe, data }: Props) {
+export function Battle({ me, foe, data, onOdds }: Props) {
   const [picked, setPicked] = useState<ScenarioId | null>(null)
   const [seed, setSeed] = useState(dice)
   const [on, setOn] = useState(false)
@@ -74,6 +74,10 @@ export function Battle({ me, foe, data }: Props) {
   }, [want, here, fits.length, scenario, me, foe, small])
 
   const done = ids.filter((id) => chance[id]).length === ids.length
+  useEffect(() => {
+    const all = ids.map((id) => chance[id]), sum = (k: 'me' | 'foe' | 'none' | 'runs') => all.reduce((n, o) => n + (o?.[k] ?? 0), 0)
+    onOdds(all.every(Boolean) ? { me: sum('me'), foe: sum('foe'), none: sum('none'), runs: sum('runs') } : null)
+  }, [chance, onOdds])
   const best = done ? [...ids].sort((a, b) => share(chance[b]!) - share(chance[a]!))[0]! : null
   const worst = done ? [...ids].sort((a, b) => share(chance[a]!) - share(chance[b]!))[0]! : null
   const events = run.events.filter((e) => e.kind !== 'decide')
